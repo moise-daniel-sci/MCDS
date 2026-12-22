@@ -1,0 +1,1275 @@
+{
+  "status": "exploratory finite-dimensional trajectories; stationarity is a numerical criterion, not a proof",
+  "parameters": {
+    "kappa": 6500.0,
+    "mode_counts": [
+      6,
+      8
+    ],
+    "fractions": [
+      0.5,
+      0.9,
+      0.95,
+      0.98,
+      0.99
+    ],
+    "durations": [
+      4.0,
+      8.0,
+      16.0
+    ],
+    "sample_step": 0.001,
+    "amplitude": 0.005,
+    "rtol": 1e-07,
+    "precision": 50,
+    "requested_quadrature_order": 80,
+    "stationarity_tolerance_D_eff_entropy": 0.001,
+    "stationarity_rule": "last two successive duration shifts below tolerance; last three tails valid",
+    "observable": "total diagonal modal energy: mass kinetic plus bending",
+    "tail": "last quarter of [0,T]"
+  },
+  "cases": {
+    "A_N6_f0.5": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.5,
+      "nu": 1.4692959670915644,
+      "upper_threshold": 2.758477724397376,
+      "distance_to_upper_threshold": 1.2891817573058115,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 1.9286865877908423,
+          "tail_mean_entropy": 0.7701565737565943,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 350.16863375423446,
+          "integrated_balance_relative_residual": 3.540851848033892e-07,
+          "nfev": 165697
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.9205938550736392,
+          "tail_mean_entropy": 0.7656632534219987,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 13224.876133645686,
+          "integrated_balance_relative_residual": 9.368264137865243e-07,
+          "nfev": 425287
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9218332889148906,
+          "tail_mean_entropy": 0.7662635127787281,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7287.281823123631,
+          "integrated_balance_relative_residual": 9.290258645829943e-07,
+          "nfev": 941925
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.008092732717203122,
+          "absolute_delta_entropy": 0.004493320334595596
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0012394338412513584,
+          "absolute_delta_entropy": 0.0006002593567293601
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N6_f0.9": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.9,
+      "nu": 2.500641372936214,
+      "upper_threshold": 2.758477724397376,
+      "distance_to_upper_threshold": 0.2578363514611621,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0060030518294227,
+          "tail_mean_entropy": 0.8137228470533433,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 273.332826431739,
+          "integrated_balance_relative_residual": 8.771959146670492e-06,
+          "nfev": 76753
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.9885008568669895,
+          "tail_mean_entropy": 0.8035547845946033,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 205.9549829994352,
+          "integrated_balance_relative_residual": 1.8100018727208037e-06,
+          "nfev": 195973
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9786116121045838,
+          "tail_mean_entropy": 0.7976539949834642,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 183.4485768514077,
+          "integrated_balance_relative_residual": 1.7439534322466548e-07,
+          "nfev": 512010
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.017502194962433215,
+          "absolute_delta_entropy": 0.010168062458740024
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.009889244762405713,
+          "absolute_delta_entropy": 0.005900789611139046
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N6_f0.95": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.95,
+      "nu": 2.6295595486667946,
+      "upper_threshold": 2.758477724397376,
+      "distance_to_upper_threshold": 0.12891817573058129,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.003859565178552,
+          "tail_mean_entropy": 0.812123018314228,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 3.1686897082338343,
+          "integrated_balance_relative_residual": 1.5342895359537059e-06,
+          "nfev": 67448
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.001848990419602,
+          "tail_mean_entropy": 0.8112073386946412,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 331.3885490123927,
+          "integrated_balance_relative_residual": 2.8797496953802095e-06,
+          "nfev": 147464
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9930400778388675,
+          "tail_mean_entropy": 0.8059103621684833,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 138.25433508503394,
+          "integrated_balance_relative_residual": 3.113654745697947e-07,
+          "nfev": 375241
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0020105747589496126,
+          "absolute_delta_entropy": 0.0009156796195867178
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.008808912580734685,
+          "absolute_delta_entropy": 0.005296976526157904
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N6_f0.98": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.98,
+      "nu": 2.7069104541051434,
+      "upper_threshold": 2.758477724397376,
+      "distance_to_upper_threshold": 0.051567270292232514,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0033636414882126,
+          "tail_mean_entropy": 0.8118474497047876,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.21534042177242,
+          "integrated_balance_relative_residual": 4.105835603853387e-07,
+          "nfev": 70196
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0030951796886547,
+          "tail_mean_entropy": 0.8116384892002614,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 15.030169315605852,
+          "integrated_balance_relative_residual": 2.374551881724212e-06,
+          "nfev": 139922
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.00103714512902,
+          "tail_mean_entropy": 0.8105709395346863,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 40.4744316126804,
+          "integrated_balance_relative_residual": 2.0854935667118697e-06,
+          "nfev": 291391
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.000268461799557862,
+          "absolute_delta_entropy": 0.00020896050452623438
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.002058034559634603,
+          "absolute_delta_entropy": 0.001067549665575096
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N6_f0.99": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.99,
+      "nu": 2.7326940892512597,
+      "upper_threshold": 2.758477724397376,
+      "distance_to_upper_threshold": 0.025783635146116257,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0018799714023965,
+          "tail_mean_entropy": 0.8109517578872754,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.376219813759167,
+          "integrated_balance_relative_residual": 3.3574823909679345e-06,
+          "nfev": 73548
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0009144799401506,
+          "tail_mean_entropy": 0.8104958175064303,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 9.862265708259791,
+          "integrated_balance_relative_residual": 9.229989785104625e-07,
+          "nfev": 145829
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.001558841362063,
+          "tail_mean_entropy": 0.8107831186699361,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 22.674629474514337,
+          "integrated_balance_relative_residual": 7.90450371023458e-07,
+          "nfev": 292405
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0009654914622458932,
+          "absolute_delta_entropy": 0.0004559403808450657
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0006443614219122651,
+          "absolute_delta_entropy": 0.00028730116350583756
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": true,
+      "validated_D_eff": 2.001558841362063,
+      "validated_entropy": 0.8107831186699361
+    },
+    "B_N6_f0.5": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.5,
+      "nu": 1.4791853333235434,
+      "upper_threshold": 2.781545356028344,
+      "distance_to_upper_threshold": 1.3023600227048007,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.005833991333845,
+          "tail_mean_entropy": 0.8154594781053298,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 280267.3247438398,
+          "integrated_balance_relative_residual": 9.874155596015778e-06,
+          "nfev": 93605
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.979579836083332,
+          "tail_mean_entropy": 0.8009050603907379,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 411077.444903806,
+          "integrated_balance_relative_residual": 1.3857164549346709e-06,
+          "nfev": 260364
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9795913075873797,
+          "tail_mean_entropy": 0.8009093029390227,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 682301.348131949,
+          "integrated_balance_relative_residual": 6.047882699385554e-07,
+          "nfev": 595844
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.02625415525051311,
+          "absolute_delta_entropy": 0.014554417714591872
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 1.1471504047566583e-05,
+          "absolute_delta_entropy": 4.24254828479409e-06
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N6_f0.9": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.9,
+      "nu": 2.521073351487384,
+      "upper_threshold": 2.781545356028344,
+      "distance_to_upper_threshold": 0.2604720045409601,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0053179934807472,
+          "tail_mean_entropy": 0.8133493453465958,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 377.0892846398205,
+          "integrated_balance_relative_residual": 1.3843923492661995e-06,
+          "nfev": 62029
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0063079356951095,
+          "tail_mean_entropy": 0.8137659842666369,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 26831.592685511783,
+          "integrated_balance_relative_residual": 8.79318171040838e-06,
+          "nfev": 125253
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9963696749400612,
+          "tail_mean_entropy": 0.8085847917360367,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 455669.8676214343,
+          "integrated_balance_relative_residual": 7.407610925001765e-07,
+          "nfev": 357199
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.000989942214362216,
+          "absolute_delta_entropy": 0.0004166389200411791
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.009938260755048223,
+          "absolute_delta_entropy": 0.0051811925306002315
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N6_f0.95": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.95,
+      "nu": 2.651309353757864,
+      "upper_threshold": 2.781545356028344,
+      "distance_to_upper_threshold": 0.13023600227048027,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0058232350850425,
+          "tail_mean_entropy": 0.8131647293668816,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 22.168158412260247,
+          "integrated_balance_relative_residual": 5.8803150540744695e-06,
+          "nfev": 60944
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.003343105511868,
+          "tail_mean_entropy": 0.8118828689733872,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 162.43223781140418,
+          "integrated_balance_relative_residual": 5.737123804896373e-06,
+          "nfev": 119752
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.003127653768247,
+          "tail_mean_entropy": 0.8117810789381315,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7046.260786732608,
+          "integrated_balance_relative_residual": 4.275112542691689e-06,
+          "nfev": 245630
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.002480129573174672,
+          "absolute_delta_entropy": 0.0012818603934943162
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.00021545174362058717,
+          "absolute_delta_entropy": 0.00010179003525578878
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N6_f0.98": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.98,
+      "nu": 2.729450955120152,
+      "upper_threshold": 2.781545356028344,
+      "distance_to_upper_threshold": 0.052094400908192284,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.002380134951049,
+          "tail_mean_entropy": 0.8111996600447942,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.505546599406128,
+          "integrated_balance_relative_residual": 4.233930093203934e-06,
+          "nfev": 62912
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0015935868194,
+          "tail_mean_entropy": 0.8108107331310843,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 21.591428666525267,
+          "integrated_balance_relative_residual": 2.2446240926191004e-06,
+          "nfev": 123736
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.0026308768688486,
+          "tail_mean_entropy": 0.8113326768065909,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 166.41085441309204,
+          "integrated_balance_relative_residual": 9.430078206210381e-07,
+          "nfev": 245450
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0007865481316491341,
+          "absolute_delta_entropy": 0.00038892691370984167
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.001037290049448636,
+          "absolute_delta_entropy": 0.0005219436755066198
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N6_f0.99": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.99,
+      "nu": 2.755498155574248,
+      "upper_threshold": 2.781545356028344,
+      "distance_to_upper_threshold": 0.026047200454096142,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0002571163223526,
+          "tail_mean_entropy": 0.8100860098284259,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 1.9570687007879641,
+          "integrated_balance_relative_residual": 4.262593552741213e-06,
+          "nfev": 67860
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.001436144723985,
+          "tail_mean_entropy": 0.8105989494434932,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.8007374735067573,
+          "integrated_balance_relative_residual": 1.5348926024518154e-06,
+          "nfev": 133674
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.0023432324574966,
+          "tail_mean_entropy": 0.8111046010645299,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 6.409162049642826,
+          "integrated_balance_relative_residual": 8.494778953622847e-07,
+          "nfev": 265294
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0011790284016321984,
+          "absolute_delta_entropy": 0.0005129396150672649
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.00090708773351178,
+          "absolute_delta_entropy": 0.0005056516210366624
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N8_f0.5": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.5,
+      "nu": 1.4700537282108317,
+      "upper_threshold": 2.759941791156094,
+      "distance_to_upper_threshold": 1.2898880629452623,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 1.9335021311517426,
+          "tail_mean_entropy": 0.7775591249176557,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 579.7654205258989,
+          "integrated_balance_relative_residual": 1.3136598190573755e-06,
+          "nfev": 206818
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.9251852477426172,
+          "tail_mean_entropy": 0.7731879236372938,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10175.089603495968,
+          "integrated_balance_relative_residual": 8.578254915943117e-07,
+          "nfev": 505004
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9264920940775148,
+          "tail_mean_entropy": 0.7738603368067527,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 14565.891770831897,
+          "integrated_balance_relative_residual": 8.164526713896499e-07,
+          "nfev": 1101275
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.008316883409125397,
+          "absolute_delta_entropy": 0.004371201280361836
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0013068463348975268,
+          "absolute_delta_entropy": 0.0006724131694588742
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N8_f0.9": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.9,
+      "nu": 2.5019641785670417,
+      "upper_threshold": 2.759941791156094,
+      "distance_to_upper_threshold": 0.2579776125890523,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.00608914039495,
+          "tail_mean_entropy": 0.8149051353612966,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 286.90227025006413,
+          "integrated_balance_relative_residual": 7.908916456676375e-06,
+          "nfev": 100241
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.989438829820934,
+          "tail_mean_entropy": 0.8056299820598118,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 140.22148589406578,
+          "integrated_balance_relative_residual": 6.718614541127401e-07,
+          "nfev": 276416
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9798228015550077,
+          "tail_mean_entropy": 0.8002512704635156,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 443.5646023621319,
+          "integrated_balance_relative_residual": 3.3061768730586964e-07,
+          "nfev": 699907
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.016650310574016114,
+          "absolute_delta_entropy": 0.009275153301484762
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.009616028265926335,
+          "absolute_delta_entropy": 0.005378711596296215
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N8_f0.95": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.95,
+      "nu": 2.6309529848615676,
+      "upper_threshold": 2.759941791156094,
+      "distance_to_upper_threshold": 0.12898880629452636,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0043866566049715,
+          "tail_mean_entropy": 0.813517590480072,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.209288196119014,
+          "integrated_balance_relative_residual": 1.8785278601963254e-06,
+          "nfev": 91310
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0021369945109133,
+          "tail_mean_entropy": 0.8124992129913506,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 344.5919724772201,
+          "integrated_balance_relative_residual": 1.7804927748668448e-06,
+          "nfev": 200310
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9937747611505736,
+          "tail_mean_entropy": 0.8077283753336085,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 431.92950081535224,
+          "integrated_balance_relative_residual": 1.17769249212252e-06,
+          "nfev": 538913
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0022496620940581913,
+          "absolute_delta_entropy": 0.001018377488721356
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0083622333603397,
+          "absolute_delta_entropy": 0.004770837657742111
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N8_f0.98": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.98,
+      "nu": 2.7083462686382833,
+      "upper_threshold": 2.759941791156094,
+      "distance_to_upper_threshold": 0.05159552251781063,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0036131965377466,
+          "tail_mean_entropy": 0.8131192950481464,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.203015232627548,
+          "integrated_balance_relative_residual": 1.3777924513971123e-06,
+          "nfev": 86562
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.003232414571463,
+          "tail_mean_entropy": 0.8128801119196996,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 17.655355127786084,
+          "integrated_balance_relative_residual": 2.140170931245282e-06,
+          "nfev": 175505
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.001353979826649,
+          "tail_mean_entropy": 0.8118894202953244,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 17.665421243224873,
+          "integrated_balance_relative_residual": 1.560069149380386e-06,
+          "nfev": 374528
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0003807819662835499,
+          "absolute_delta_entropy": 0.00023918312844684042
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0018784347448139727,
+          "absolute_delta_entropy": 0.0009906916243751507
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "A_N8_f0.99": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.99,
+      "nu": 2.734144029897189,
+      "upper_threshold": 2.759941791156094,
+      "distance_to_upper_threshold": 0.025797761258905094,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.001994161057055,
+          "tail_mean_entropy": 0.8121716847219785,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.107589366277063,
+          "integrated_balance_relative_residual": 4.269444235240309e-06,
+          "nfev": 85378
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.001068232454105,
+          "tail_mean_entropy": 0.8117227662302418,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 9.38638152687037,
+          "integrated_balance_relative_residual": 1.573852414763868e-06,
+          "nfev": 170852
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.001838032201884,
+          "tail_mean_entropy": 0.8120926741001142,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 24.904799743569246,
+          "integrated_balance_relative_residual": 2.235178247861285e-07,
+          "nfev": 348609
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0009259286029501546,
+          "absolute_delta_entropy": 0.0004489184917367828
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0007697997477791318,
+          "absolute_delta_entropy": 0.0003699078698724545
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": true,
+      "validated_D_eff": 2.001838032201884,
+      "validated_entropy": 0.8120926741001142
+    },
+    "B_N8_f0.5": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.5,
+      "nu": 1.4799423355989256,
+      "upper_threshold": 2.783023490356508,
+      "distance_to_upper_threshold": 1.3030811547575822,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0062067616508847,
+          "tail_mean_entropy": 0.8165689380494898,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 218142.62987019136,
+          "integrated_balance_relative_residual": 8.943358543794507e-06,
+          "nfev": 100136
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 1.9799638636294339,
+          "tail_mean_entropy": 0.8021780072454461,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 249931.39764822187,
+          "integrated_balance_relative_residual": 1.1425297797056335e-06,
+          "nfev": 282920
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9799507988088676,
+          "tail_mean_entropy": 0.8021708940796242,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 303875.09963556123,
+          "integrated_balance_relative_residual": 4.381904195405946e-07,
+          "nfev": 627001
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.026242898021450856,
+          "absolute_delta_entropy": 0.014390930804043744
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 1.306482056628866e-05,
+          "absolute_delta_entropy": 7.113165821914791e-06
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N8_f0.9": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.9,
+      "nu": 2.5224072594049916,
+      "upper_threshold": 2.783023490356508,
+      "distance_to_upper_threshold": 0.2606162309515163,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.005422006293684,
+          "tail_mean_entropy": 0.8144532188130537,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 371.6729593493952,
+          "integrated_balance_relative_residual": 2.699093871711654e-06,
+          "nfev": 69513
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0065326002316866,
+          "tail_mean_entropy": 0.8149530060251897,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 29176.245713723838,
+          "integrated_balance_relative_residual": 7.2205890559341365e-06,
+          "nfev": 141898
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 1.9964595636787938,
+          "tail_mean_entropy": 0.8097431377670722,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 390491.6858246878,
+          "integrated_balance_relative_residual": 1.3404447016881676e-06,
+          "nfev": 415266
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.001110593938002502,
+          "absolute_delta_entropy": 0.0004997872121360603
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.010073036552892711,
+          "absolute_delta_entropy": 0.005209868258117534
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N8_f0.95": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.95,
+      "nu": 2.6527153748807497,
+      "upper_threshold": 2.783023490356508,
+      "distance_to_upper_threshold": 0.13030811547575816,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0061083777979087,
+          "tail_mean_entropy": 0.814418065373449,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 24.360423239400703,
+          "integrated_balance_relative_residual": 5.6578839815105354e-06,
+          "nfev": 63486
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.003679679265293,
+          "tail_mean_entropy": 0.8131538644497934,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 121.49632718329535,
+          "integrated_balance_relative_residual": 5.438826890178808e-06,
+          "nfev": 124711
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.003626551172487,
+          "tail_mean_entropy": 0.8131150381950611,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 2615.8046140709835,
+          "integrated_balance_relative_residual": 2.6213203651350275e-06,
+          "nfev": 262492
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0024286985326158472,
+          "absolute_delta_entropy": 0.001264200923655534
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 5.3128092805998506e-05,
+          "absolute_delta_entropy": 3.882625473228263e-05
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N8_f0.98": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.98,
+      "nu": 2.7309002441662047,
+      "upper_threshold": 2.783023490356508,
+      "distance_to_upper_threshold": 0.052123246190303174,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.0024306034999837,
+          "tail_mean_entropy": 0.8123521737508212,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.0056061415664495,
+          "integrated_balance_relative_residual": 4.943647000944647e-06,
+          "nfev": 69576
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.00174459215969,
+          "tail_mean_entropy": 0.8120040204341962,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 19.20932278183655,
+          "integrated_balance_relative_residual": 2.7496768343663622e-06,
+          "nfev": 136664
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.002897930820919,
+          "tail_mean_entropy": 0.8125791965771662,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 141.82355856054235,
+          "integrated_balance_relative_residual": 1.792224093560897e-06,
+          "nfev": 271097
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.0006860113402935575,
+          "absolute_delta_entropy": 0.0003481533166250772
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0011533386612287977,
+          "absolute_delta_entropy": 0.0005751761429699798
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    },
+    "B_N8_f0.99": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.99,
+      "nu": 2.756961867261356,
+      "upper_threshold": 2.783023490356508,
+      "distance_to_upper_threshold": 0.02606162309515181,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "runs": [
+        {
+          "duration": 4.0,
+          "tail_mean_D_eff": 2.000455554737025,
+          "tail_mean_entropy": 0.8113094150910857,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 1.6684232142213011,
+          "integrated_balance_relative_residual": 4.70952912013527e-06,
+          "nfev": 62400
+        },
+        {
+          "duration": 8.0,
+          "tail_mean_D_eff": 2.0019727802629568,
+          "tail_mean_entropy": 0.8119825607725977,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.4706627649668083,
+          "integrated_balance_relative_residual": 1.3892462272880057e-06,
+          "nfev": 122253
+        },
+        {
+          "duration": 16.0,
+          "tail_mean_D_eff": 2.002542513535389,
+          "tail_mean_entropy": 0.8123328950254192,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 11.46746094428972,
+          "integrated_balance_relative_residual": 1.0925688259556446e-06,
+          "nfev": 242028
+        }
+      ],
+      "successive_duration_deltas": [
+        {
+          "from_duration": 4.0,
+          "to_duration": 8.0,
+          "absolute_delta_D_eff": 0.00151722552593192,
+          "absolute_delta_entropy": 0.0006731456815119996
+        },
+        {
+          "from_duration": 8.0,
+          "to_duration": 16.0,
+          "absolute_delta_D_eff": 0.0005697332724321491,
+          "absolute_delta_entropy": 0.00035033425282149366
+        }
+      ],
+      "stationarity_tolerance_D_eff_entropy": 0.001,
+      "stationarity_validated": false,
+      "validated_D_eff": null,
+      "validated_entropy": null
+    }
+  },
+  "paired_family_gaps": {
+    "N6_f0.5": {
+      "nu_A": 1.4692959670915644,
+      "nu_B": 1.4791853333235434,
+      "absolute_D_eff_gap_at_max_duration": 0.057758018672489086,
+      "both_stationary_validated": false
+    },
+    "N6_f0.9": {
+      "nu_A": 2.500641372936214,
+      "nu_B": 2.521073351487384,
+      "absolute_D_eff_gap_at_max_duration": 0.01775806283547743,
+      "both_stationary_validated": false
+    },
+    "N6_f0.95": {
+      "nu_A": 2.6295595486667946,
+      "nu_B": 2.651309353757864,
+      "absolute_D_eff_gap_at_max_duration": 0.0100875759293797,
+      "both_stationary_validated": false
+    },
+    "N6_f0.98": {
+      "nu_A": 2.7069104541051434,
+      "nu_B": 2.729450955120152,
+      "absolute_D_eff_gap_at_max_duration": 0.0015937317398284634,
+      "both_stationary_validated": false
+    },
+    "N6_f0.99": {
+      "nu_A": 2.7326940892512597,
+      "nu_B": 2.755498155574248,
+      "absolute_D_eff_gap_at_max_duration": 0.0007843910954337119,
+      "both_stationary_validated": false
+    },
+    "N8_f0.5": {
+      "nu_A": 1.4700537282108317,
+      "nu_B": 1.4799423355989256,
+      "absolute_D_eff_gap_at_max_duration": 0.053458704731352835,
+      "both_stationary_validated": false
+    },
+    "N8_f0.9": {
+      "nu_A": 2.5019641785670417,
+      "nu_B": 2.5224072594049916,
+      "absolute_D_eff_gap_at_max_duration": 0.016636762123786175,
+      "both_stationary_validated": false
+    },
+    "N8_f0.95": {
+      "nu_A": 2.6309529848615676,
+      "nu_B": 2.6527153748807497,
+      "absolute_D_eff_gap_at_max_duration": 0.009851790021913276,
+      "both_stationary_validated": false
+    },
+    "N8_f0.98": {
+      "nu_A": 2.7083462686382833,
+      "nu_B": 2.7309002441662047,
+      "absolute_D_eff_gap_at_max_duration": 0.0015439509942698493,
+      "both_stationary_validated": false
+    },
+    "N8_f0.99": {
+      "nu_A": 2.734144029897189,
+      "nu_B": 2.756961867261356,
+      "absolute_D_eff_gap_at_max_duration": 0.0007044813335048694,
+      "both_stationary_validated": false
+    }
+  }
+}

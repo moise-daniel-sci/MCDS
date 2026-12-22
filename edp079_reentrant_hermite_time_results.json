@@ -1,0 +1,44 @@
+{
+  "hermite_time": [
+    {
+      "M": 40,
+      "N": 4,
+      "nu": 0.2,
+      "duration": 60.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.37076511733082834,
+      "linear_rightmost": [
+        0.06515712364017379,
+        138.8773358845072
+      ],
+      "tail_amplitude": 0.0642825900631673,
+      "previous_amplitude": 0.06391025209853678,
+      "tail_peak_count": 662,
+      "peak_frequency": 22.061277618316534,
+      "period_relative_std": 0.01035978046418422,
+      "steps": 1121757,
+      "max_abs_probe": 0.07519671509700818,
+      "tail_relative_change": 0.0057922053897431726
+    },
+    {
+      "M": 40,
+      "N": 8,
+      "nu": 0.2,
+      "duration": 60.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.37076511733082834,
+      "linear_rightmost": [
+        0.05379860509806034,
+        138.63031641829684
+      ],
+      "tail_amplitude": 0.05821608349534378,
+      "previous_amplitude": 0.05757495759220575,
+      "tail_peak_count": 661,
+      "peak_frequency": 22.027902009211665,
+      "period_relative_std": 0.010777583146454892,
+      "steps": 1609568,
+      "max_abs_probe": 0.07463381689090637,
+      "tail_relative_change": 0.011012865597344886
+    }
+  ]
+}

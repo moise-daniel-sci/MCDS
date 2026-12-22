@@ -1,0 +1,64 @@
+{
+  "tail_probe": {
+    "kappa": 6500.0,
+    "nu": 0.1,
+    "lambda_real": 0.8774599692463618,
+    "lambda_imag": 150.32542952190812,
+    "quadrature_order": 240,
+    "decimal_precision": 110,
+    "background_fourier_coefficient_4pi": -0.00862377589287531,
+    "background_fourier_closed_form": -0.008623775892875293,
+    "maximum_mass_orthogonality_error": 4.994642641382412e-15,
+    "maximum_bending_orthogonality_error": 1.9632041705793913e-13,
+    "samples": [
+      {
+        "N": 4,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 1.077611809570827,
+        "partial_pencil_residual_dual_norm": 1.0776346995515507,
+        "partial_induration_dual_norm": 0.011886197086633923,
+        "induration_four_mode_coupling": -0.011122858756735923
+      },
+      {
+        "N": 8,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 0.18927332644760334,
+        "partial_pencil_residual_dual_norm": 0.18928055573233157,
+        "partial_induration_dual_norm": 0.010244621924906591,
+        "induration_four_mode_coupling": -0.00954527143450452
+      },
+      {
+        "N": 12,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 0.06420029964112381,
+        "partial_pencil_residual_dual_norm": 0.06420367697429291,
+        "partial_induration_dual_norm": 0.00975411188755937,
+        "induration_four_mode_coupling": -0.009095743169231457
+      },
+      {
+        "N": 16,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 0.03014287235302354,
+        "partial_pencil_residual_dual_norm": 0.03014475549361129,
+        "partial_induration_dual_norm": 0.009545425419348967,
+        "induration_four_mode_coupling": -0.008908920943364085
+      },
+      {
+        "N": 24,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 0.013048079839550449,
+        "partial_pencil_residual_dual_norm": 0.013048754366259858,
+        "partial_induration_dual_norm": 0.009376170022994975,
+        "induration_four_mode_coupling": -0.008759843606433176
+      },
+      {
+        "N": 32,
+        "tail_count": 12,
+        "partial_residual_dual_norm": 0.010120858982179433,
+        "partial_pencil_residual_dual_norm": 0.010121110542530285,
+        "partial_induration_dual_norm": 0.009310914326665394,
+        "induration_four_mode_coupling": -0.008703069997712936
+      }
+    ]
+  }
+}

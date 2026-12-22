@@ -1,0 +1,258 @@
+[
+  {
+    "modes": 8,
+    "harmonics": 3,
+    "probe_x": 0.36870593981424826,
+    "crossing": "upper",
+    "linear_threshold": 2.7599417912698225,
+    "linear_omega": 129.52904023206474,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.009999898603265472,
+        "nu": 2.7579592944303815,
+        "omega": 129.53883944684412,
+        "frequency": 20.616746620352643,
+        "scaled_retained_residual": 6.805262752343049e-18,
+        "scaled_omitted_rms_relative_to_amplitude": 1.9991317701179817e-07,
+        "ratio_A2_over_delta_nu": -0.05044041941765884
+      },
+      {
+        "first_harmonic_amplitude": 0.02,
+        "peak_to_peak_half_amplitude": 0.01999918647702232,
+        "nu": 2.7520045474433728,
+        "omega": 129.56823056445302,
+        "frequency": 20.621424362003093,
+        "scaled_retained_residual": 4.30955335145809e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 1.601458203439402e-06,
+        "ratio_A2_over_delta_nu": -0.05039122754549577
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.029997247022321122,
+        "nu": 2.7420555448559463,
+        "omega": 129.61719450774189,
+        "frequency": 20.62921721561079,
+        "scaled_retained_residual": 6.081322129213023e-16,
+        "scaled_omitted_rms_relative_to_amplitude": 5.417055789849292e-06,
+        "ratio_A2_over_delta_nu": -0.05030875724825394
+      },
+      {
+        "first_harmonic_amplitude": 0.04,
+        "peak_to_peak_half_amplitude": 0.03999343844762133,
+        "nu": 2.7280748127646395,
+        "omega": 129.68570116655272,
+        "frequency": 20.640120388995243,
+        "scaled_retained_residual": 3.340950717517329e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 1.2880821159504903e-05,
+        "ratio_A2_over_delta_nu": -0.05019224268794504
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.04998707851404195,
+        "nu": 2.7100081556647098,
+        "omega": 129.77371201912806,
+        "frequency": 20.65412775122834,
+        "scaled_retained_residual": 7.833273729912973e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 2.525970645940011e-05,
+        "ratio_A2_over_delta_nu": -0.050040578621780726
+      }
+    ],
+    "branch_side": "below",
+    "loglog_exponent": 0.4988545635833749,
+    "loglog_prefactor": 0.22311661276405753,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  },
+  {
+    "modes": 8,
+    "harmonics": 5,
+    "probe_x": 0.36870593981424826,
+    "crossing": "upper",
+    "linear_threshold": 2.7599417912698225,
+    "linear_omega": 129.52904023206474,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.00999989860675934,
+        "nu": 2.7579592944303215,
+        "omega": 129.53883944684426,
+        "frequency": 20.616746620352668,
+        "scaled_retained_residual": 2.064517913632161e-18,
+        "scaled_omitted_rms_relative_to_amplitude": 1.783710803572775e-11,
+        "ratio_A2_over_delta_nu": -0.05044041945138028
+      },
+      {
+        "first_harmonic_amplitude": 0.02,
+        "peak_to_peak_half_amplitude": 0.019999186586588967,
+        "nu": 2.752004547439552,
+        "omega": 129.56823056446106,
+        "frequency": 20.621424362004376,
+        "scaled_retained_residual": 4.263047783138796e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 5.699867027957363e-10,
+        "ratio_A2_over_delta_nu": -0.05039122807337997
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.02999724782455236,
+        "nu": 2.742055544813253,
+        "omega": 129.61719450782562,
+        "frequency": 20.629217215624116,
+        "scaled_retained_residual": 6.160504462361384e-16,
+        "scaled_omitted_rms_relative_to_amplitude": 4.318340675342176e-09,
+        "ratio_A2_over_delta_nu": -0.05030875981903401
+      },
+      {
+        "first_harmonic_amplitude": 0.04,
+        "peak_to_peak_half_amplitude": 0.03999344166919827,
+        "nu": 2.728074812531434,
+        "omega": 129.6857011669596,
+        "frequency": 20.64012038906,
+        "scaled_retained_residual": 3.343176658642315e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 1.813971805570701e-08,
+        "ratio_A2_over_delta_nu": -0.05019225040686894
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.049987087673786804,
+        "nu": 2.7100081548088393,
+        "omega": 129.7737120203635,
+        "frequency": 20.654127751424966,
+        "scaled_retained_residual": 8.091550868079301e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 5.5138046571740094e-08,
+        "ratio_A2_over_delta_nu": -0.05004059610317525
+      }
+    ],
+    "branch_side": "below",
+    "loglog_exponent": 0.49885460955877603,
+    "loglog_prefactor": 0.22311666954328377,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  },
+  {
+    "modes": 12,
+    "harmonics": 3,
+    "probe_x": 0.36870593981424826,
+    "crossing": "upper",
+    "linear_threshold": 2.7603845745102897,
+    "linear_omega": 129.52672104832652,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.009999900219757302,
+        "nu": 2.7584084364897117,
+        "omega": 129.53648405074196,
+        "frequency": 20.616371747420047,
+        "scaled_retained_residual": 2.8758819496480925e-18,
+        "scaled_omitted_rms_relative_to_amplitude": 1.9919502139575396e-07,
+        "ratio_A2_over_delta_nu": -0.050602743008735254
+      },
+      {
+        "first_harmonic_amplitude": 0.02,
+        "peak_to_peak_half_amplitude": 0.01999919925023124,
+        "nu": 2.7524733112036643,
+        "omega": 129.56576447133793,
+        "frequency": 20.621031871093702,
+        "scaled_retained_residual": 4.2507210059939226e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 1.594975723017218e-06,
+        "ratio_A2_over_delta_nu": -0.05055677647784663
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.029997289209266642,
+        "nu": 2.7425588309033686,
+        "omega": 129.6145371259965,
+        "frequency": 20.62879428017033,
+        "scaled_retained_residual": 6.014713814633285e-16,
+        "scaled_omitted_rms_relative_to_amplitude": 5.3910678942448575e-06,
+        "ratio_A2_over_delta_nu": -0.050479653457767046
+      },
+      {
+        "first_harmonic_amplitude": 0.04,
+        "peak_to_peak_half_amplitude": 0.03999353580260267,
+        "nu": 2.728630239024756,
+        "omega": 129.6827620449339,
+        "frequency": 20.63965261326126,
+        "scaled_retained_residual": 3.2978592160443154e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 1.2805765352862863e-05,
+        "ratio_A2_over_delta_nu": -0.05037053622875304
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.04998726205837675,
+        "nu": 2.71063712487287,
+        "omega": 129.7703875345021,
+        "frequency": 20.653598643066886,
+        "scaled_retained_residual": 7.663354560066705e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 2.507992117958692e-05,
+        "ratio_A2_over_delta_nu": -0.050228230518440595
+      }
+    ],
+    "branch_side": "below",
+    "loglog_exponent": 0.49893102539474327,
+    "loglog_prefactor": 0.22357286518365832,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  },
+  {
+    "modes": 12,
+    "harmonics": 5,
+    "probe_x": 0.36870593981424826,
+    "crossing": "upper",
+    "linear_threshold": 2.7603845745102897,
+    "linear_omega": 129.52672104832652,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.009999900221792916,
+        "nu": 2.758408436489697,
+        "omega": 129.5364840507415,
+        "frequency": 20.616371747419972,
+        "scaled_retained_residual": 6.915710212743123e-18,
+        "scaled_omitted_rms_relative_to_amplitude": 1.6629562955797638e-11,
+        "ratio_A2_over_delta_nu": -0.05060274302896174
+      },
+      {
+        "first_harmonic_amplitude": 0.02,
+        "peak_to_peak_half_amplitude": 0.01999919931241595,
+        "nu": 2.7524733112023894,
+        "omega": 129.56576447131022,
+        "frequency": 20.621031871089293,
+        "scaled_retained_residual": 4.315097318245986e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 5.302493033432418e-10,
+        "ratio_A2_over_delta_nu": -0.05055677678409732
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.029997289644441462,
+        "nu": 2.742558830889739,
+        "omega": 129.61453712567143,
+        "frequency": 20.628794280118594,
+        "scaled_retained_residual": 5.955072186017245e-16,
+        "scaled_omitted_rms_relative_to_amplitude": 4.0030315523459434e-09,
+        "ratio_A2_over_delta_nu": -0.05047965488380098
+      },
+      {
+        "first_harmonic_amplitude": 0.04,
+        "peak_to_peak_half_amplitude": 0.03999353742708145,
+        "nu": 2.72863023895513,
+        "omega": 129.68276204303223,
+        "frequency": 20.6396526129586,
+        "scaled_retained_residual": 3.3078334713142913e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 1.673380445443798e-08,
+        "ratio_A2_over_delta_nu": -0.0503705402102629
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.049987266149134235,
+        "nu": 2.7106371246427137,
+        "omega": 129.77038752687687,
+        "frequency": 20.653598641853293,
+        "scaled_retained_residual": 7.670151326860555e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 5.055864327141967e-08,
+        "ratio_A2_over_delta_nu": -0.05022823850701498
+      }
+    ],
+    "branch_side": "below",
+    "loglog_exponent": 0.4989310469666242,
+    "loglog_prefactor": 0.22357289206360667,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  }
+]

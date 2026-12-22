@@ -1,0 +1,42 @@
+{
+  "time": [
+    {
+      "N": 4,
+      "nu": 0.2,
+      "duration": 60.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.36870593981424826,
+      "linear_rightmost": [
+        0.06516571304247165,
+        138.8774356195246
+      ],
+      "tail_amplitude": 0.0632379628418673,
+      "previous_amplitude": 0.06287206631159184,
+      "tail_peak_count": 662,
+      "peak_frequency": 22.061277618316534,
+      "period_relative_std": 0.010359780464185736,
+      "steps": 1122357,
+      "max_abs_probe": 0.07554340641312063,
+      "tail_relative_change": 0.005786026523188719
+    },
+    {
+      "N": 8,
+      "nu": 0.2,
+      "duration": 60.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.36870593981424826,
+      "linear_rightmost": [
+        0.05380611661904133,
+        138.63040314439016
+      ],
+      "tail_amplitude": 0.057258307996167004,
+      "previous_amplitude": 0.05664719239347153,
+      "tail_peak_count": 661,
+      "peak_frequency": 22.027902009211665,
+      "period_relative_std": 0.010777583146452855,
+      "steps": 1607493,
+      "max_abs_probe": 0.07499059755929789,
+      "tail_relative_change": 0.010672959507227872
+    }
+  ]
+}

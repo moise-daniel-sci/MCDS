@@ -1,0 +1,432 @@
+{
+  "modes": 12,
+  "harmonics": 5,
+  "probe_x": 0.37,
+  "lower_threshold": 0.18014101314201458,
+  "upper_threshold": 2.7603845745102897,
+  "samples": [
+    {
+      "nu": 0.2,
+      "first_harmonic_amplitude": 0.058118058900340025,
+      "peak_to_peak_half_amplitude": 0.05816082490584336,
+      "omega": 138.3948783437876,
+      "frequency": 22.026228987015298,
+      "scaled_retained_residual": 3.2570106476132723e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 5.4903740212088416e-06,
+      "floquet": {
+        "phase_multiplier_error": 2.6967483801598746e-10,
+        "max_transverse_multiplier": 0.995459168009045,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.3,
+      "first_harmonic_amplitude": 0.13595378703259717,
+      "peak_to_peak_half_amplitude": 0.1360650260109324,
+      "omega": 137.59494622861905,
+      "frequency": 21.898915836748266,
+      "scaled_retained_residual": 2.604525113463678e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001401871942596642,
+      "floquet": {
+        "phase_multiplier_error": 5.784086005711231e-07,
+        "max_transverse_multiplier": 0.9781520025513984,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.4,
+      "first_harmonic_amplitude": 0.17229588170809465,
+      "peak_to_peak_half_amplitude": 0.1721719696095144,
+      "omega": 137.14677714762925,
+      "frequency": 21.827587512167785,
+      "scaled_retained_residual": 6.816572572288017e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0002364536268034447,
+      "floquet": {
+        "phase_multiplier_error": 1.4661001851434818e-06,
+        "max_transverse_multiplier": 0.9645101881772138,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.5,
+      "first_harmonic_amplitude": 0.19426879076193013,
+      "peak_to_peak_half_amplitude": 0.19380651531571963,
+      "omega": 136.83287911808463,
+      "frequency": 21.777629089138955,
+      "scaled_retained_residual": 3.4221775181172804e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0002758565230913806,
+      "floquet": {
+        "phase_multiplier_error": 1.7304146555652267e-06,
+        "max_transverse_multiplier": 0.9524596044079381,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.6000000000000001,
+      "first_harmonic_amplitude": 0.20855395933805984,
+      "peak_to_peak_half_amplitude": 0.20774588503972463,
+      "omega": 136.5778107776272,
+      "frequency": 21.737033701928908,
+      "scaled_retained_residual": 9.948291620823444e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0002823508584634491,
+      "floquet": {
+        "phase_multiplier_error": 1.5896376318602634e-06,
+        "max_transverse_multiplier": 0.9415026581094107,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.7000000000000002,
+      "first_harmonic_amplitude": 0.21805058579561648,
+      "peak_to_peak_half_amplitude": 0.2169329474506489,
+      "omega": 136.3488945200331,
+      "frequency": 21.70060054797871,
+      "scaled_retained_residual": 3.104904444180328e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0002712018092497701,
+      "floquet": {
+        "phase_multiplier_error": 1.3074643039345801e-06,
+        "max_transverse_multiplier": 0.93149325666704,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.8000000000000003,
+      "first_harmonic_amplitude": 0.2242640810806375,
+      "peak_to_peak_half_amplitude": 0.22289310790988628,
+      "omega": 136.12978466779234,
+      "frequency": 21.665728131914456,
+      "scaled_retained_residual": 6.762456715075377e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00025112858263939787,
+      "floquet": {
+        "phase_multiplier_error": 1.0174896930559285e-06,
+        "max_transverse_multiplier": 0.9223975933210582,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 0.9000000000000001,
+      "first_harmonic_amplitude": 0.22805934063126704,
+      "peak_to_peak_half_amplitude": 0.22649863451694685,
+      "omega": 135.91143076213737,
+      "frequency": 21.630976028486046,
+      "scaled_retained_residual": 1.448744435642872e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00022708553548717264,
+      "floquet": {
+        "phase_multiplier_error": 7.689255749898649e-07,
+        "max_transverse_multiplier": 0.9142257055652826,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.0000000000000002,
+      "first_harmonic_amplitude": 0.22996765804049515,
+      "peak_to_peak_half_amplitude": 0.22828085053180702,
+      "omega": 135.68842512275634,
+      "frequency": 21.595483578641186,
+      "scaled_retained_residual": 1.9605953493541832e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00020187263139077877,
+      "floquet": {
+        "phase_multiplier_error": 5.712710220429074e-07,
+        "max_transverse_multiplier": 0.907007384580149,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.1000000000000003,
+      "first_harmonic_amplitude": 0.23033071470916774,
+      "peak_to_peak_half_amplitude": 0.22857733229661317,
+      "omega": 135.45733806674804,
+      "frequency": 21.558704931392914,
+      "scaled_retained_residual": 1.746497195347885e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001770503847472283,
+      "floquet": {
+        "phase_multiplier_error": 4.191956322063817e-07,
+        "max_transverse_multiplier": 0.9007825871845127,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.2000000000000004,
+      "first_harmonic_amplitude": 0.22937469582856707,
+      "peak_to_peak_half_amplitude": 0.2276077915678129,
+      "omega": 135.21588694358744,
+      "frequency": 21.520276791626813,
+      "scaled_retained_residual": 2.0836168283228816e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00015346595979623544,
+      "floquet": {
+        "phase_multiplier_error": 3.038592448767474e-07,
+        "max_transverse_multiplier": 0.8955973396427777,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.3000000000000005,
+      "first_harmonic_amplitude": 0.22725099938046076,
+      "peak_to_peak_half_amplitude": 0.2255161349847572,
+      "omega": 134.96249063042015,
+      "frequency": 21.47994751582498,
+      "scaled_retained_residual": 2.8252800208678736e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00013155499416772694,
+      "floquet": {
+        "phase_multiplier_error": 2.1707354114219868e-07,
+        "max_transverse_multiplier": 0.8915019492948052,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.4000000000000004,
+      "first_harmonic_amplitude": 0.2240595901633543,
+      "peak_to_peak_half_amplitude": 0.22239462934965462,
+      "omega": 134.696016353629,
+      "frequency": 21.437536817466828,
+      "scaled_retained_residual": 1.7190926316350787e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001115140511078142,
+      "floquet": {
+        "phase_multiplier_error": 1.522979253820722e-07,
+        "max_transverse_multiplier": 0.8885502782182997,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.5000000000000004,
+      "first_harmonic_amplitude": 0.21986265941825459,
+      "peak_to_peak_half_amplitude": 0.21829801713463481,
+      "omega": 134.41562857586246,
+      "frequency": 21.39291171665273,
+      "scaled_retained_residual": 7.88207451549282e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 9.339995635119194e-05,
+      "floquet": {
+        "phase_multiplier_error": 1.0451160803448545e-07,
+        "max_transverse_multiplier": 0.8867995578111724,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.6000000000000005,
+      "first_harmonic_amplitude": 0.21469243767742408,
+      "peak_to_peak_half_amplitude": 0.21325143582575723,
+      "omega": 134.12069487859608,
+      "frequency": 21.34597156084842,
+      "scaled_retained_residual": 3.07801099733042e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 7.718843106721451e-05,
+      "floquet": {
+        "phase_multiplier_error": 6.983807276927934e-08,
+        "max_transverse_multiplier": 0.8863105176593783,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.7000000000000004,
+      "first_harmonic_amplitude": 0.2085551066595887,
+      "peak_to_peak_half_amplitude": 0.2072546220612564,
+      "omega": 133.81072505840515,
+      "frequency": 21.296638331755727,
+      "scaled_retained_residual": 5.654909972483812e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 6.280987274567814e-05,
+      "floquet": {
+        "phase_multiplier_error": 4.522045260468843e-08,
+        "max_transverse_multiplier": 0.8871477310983278,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.8000000000000005,
+      "first_harmonic_amplitude": 0.20143168462630065,
+      "peak_to_peak_half_amplitude": 0.20028274140955143,
+      "omega": 133.48533027986429,
+      "frequency": 21.244850144294656,
+      "scaled_retained_residual": 1.6529736842644989e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 5.017183940716807e-05,
+      "floquet": {
+        "phase_multiplier_error": 2.8206538771335943e-08,
+        "max_transverse_multiplier": 0.8893801420900375,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 1.9000000000000006,
+      "first_harmonic_amplitude": 0.19327601021784388,
+      "peak_to_peak_half_amplitude": 0.19228431174954985,
+      "omega": 133.14419469470084,
+      "frequency": 21.190556729651348,
+      "scaled_retained_residual": 4.854522714839949e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 3.917342086537087e-05,
+      "floquet": {
+        "phase_multiplier_error": 1.6820898895986147e-08,
+        "max_transverse_multiplier": 0.8930817726005055,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.0000000000000004,
+      "first_harmonic_amplitude": 0.18400919877275332,
+      "peak_to_peak_half_amplitude": 0.18317566268211422,
+      "omega": 132.7870549770288,
+      "frequency": 21.133716178209394,
+      "scaled_retained_residual": 1.163606475107246e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.971449646836619e-05,
+      "floquet": {
+        "phase_multiplier_error": 9.488872798613102e-09,
+        "max_transverse_multiplier": 0.8983326330552507,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.1000000000000005,
+      "first_harmonic_amplitude": 0.17350882866963266,
+      "peak_to_peak_half_amplitude": 0.1728301993661503,
+      "omega": 132.4136849451019,
+      "frequency": 21.07429249202585,
+      "scaled_retained_residual": 2.663027603965069e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.1701748820301272e-05,
+      "floquet": {
+        "phase_multiplier_error": 4.982912860107547e-09,
+        "max_transverse_multiplier": 0.9052198782108662,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.2000000000000006,
+      "first_harmonic_amplitude": 0.1615889223037364,
+      "peak_to_peak_half_amplitude": 0.1610580561994287,
+      "omega": 132.02388344335301,
+      "frequency": 21.012253656197874,
+      "scaled_retained_residual": 6.47247945658253e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 1.5052565021079341e-05,
+      "floquet": {
+        "phase_multiplier_error": 2.374301866225892e-09,
+        "max_transverse_multiplier": 0.9138392709206866,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.3000000000000007,
+      "first_harmonic_amplitude": 0.1479616323008008,
+      "peak_to_peak_half_amplitude": 0.1475679623552721,
+      "omega": 131.61746425767942,
+      "frequency": 20.947570033830537,
+      "scaled_retained_residual": 2.9405531856915824e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 9.69723492907052e-06,
+      "floquet": {
+        "phase_multiplier_error": 9.832589187297458e-10,
+        "max_transverse_multiplier": 0.924297039615866,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.4000000000000004,
+      "first_harmonic_amplitude": 0.1321573555557494,
+      "peak_to_peak_half_amplitude": 0.13188707282886547,
+      "omega": 131.19424720042818,
+      "frequency": 20.880212947168197,
+      "scaled_retained_residual": 1.834474544727489e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 5.578871343883789e-06,
+      "floquet": {
+        "phase_multiplier_error": 3.273374904466664e-10,
+        "max_transverse_multiplier": 0.9367122445616034,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.5000000000000004,
+      "first_harmonic_amplitude": 0.11333255428315181,
+      "peak_to_peak_half_amplitude": 0.11316873825470357,
+      "omega": 130.75404972214415,
+      "frequency": 20.810153342562707,
+      "scaled_retained_residual": 4.828205633814159e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.6487903101711516e-06,
+      "floquet": {
+        "phase_multiplier_error": 7.46547268448694e-11,
+        "max_transverse_multiplier": 0.9512198063111417,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.6000000000000005,
+      "first_harmonic_amplitude": 0.08968147003632015,
+      "peak_to_peak_half_amplitude": 0.08960365334387005,
+      "omega": 130.29667853902467,
+      "frequency": 20.737360457941453,
+      "scaled_retained_residual": 1.2245055055801485e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 8.513815441637782e-07,
+      "floquet": {
+        "phase_multiplier_error": 7.870371021567735e-12,
+        "max_transverse_multiplier": 0.9679744016024534,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.7000000000000006,
+      "first_harmonic_amplitude": 0.05545074183011094,
+      "peak_to_peak_half_amplitude": 0.055433139880774265,
+      "omega": 129.8219208388099,
+      "frequency": 20.66180042318133,
+      "scaled_retained_residual": 4.3098298239807514e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 8.068218187296545e-08,
+      "floquet": {
+        "phase_multiplier_error": 7.494005416219807e-14,
+        "max_transverse_multiplier": 0.9871555032783562,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.74,
+      "first_harmonic_amplitude": 0.032311439772272424,
+      "peak_to_peak_half_amplitude": 0.03230801985122336,
+      "omega": 129.62709655313793,
+      "frequency": 20.63079317508229,
+      "scaled_retained_residual": 1.31687356630858e-17,
+      "scaled_omitted_rms_relative_to_amplitude": 5.543517815671392e-09,
+      "floquet": {
+        "phase_multiplier_error": 1.3322676295501878e-15,
+        "max_transverse_multiplier": 0.9955533562951238,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    },
+    {
+      "nu": 2.75,
+      "first_harmonic_amplitude": 0.023078584004334976,
+      "peak_to_peak_half_amplitude": 0.023077340874377683,
+      "omega": 129.57794785745276,
+      "frequency": 20.622970917217476,
+      "scaled_retained_residual": 5.522373020003722e-18,
+      "scaled_omitted_rms_relative_to_amplitude": 1.0366373363842155e-09,
+      "floquet": {
+        "phase_multiplier_error": 3.3306690738754696e-16,
+        "max_transverse_multiplier": 0.9977204348884302,
+        "rtol": 2e-08,
+        "atol": 2e-10
+      }
+    }
+  ],
+  "note": "Numerical continuation; no existence or stability theorem.",
+  "discretization": "clamped biharmonic modes",
+  "hermite_elements": null
+}

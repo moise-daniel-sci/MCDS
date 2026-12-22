@@ -1,0 +1,24 @@
+{
+  "hermite_time": [
+    {
+      "M": 20,
+      "N": 38,
+      "nu": 0.2,
+      "duration": 10.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.3690345203479201,
+      "linear_rightmost": [
+        0.053775503356087384,
+        138.6264658925382
+      ],
+      "tail_amplitude": 0.0406686775483093,
+      "previous_amplitude": 0.03794800441620171,
+      "tail_peak_count": 110,
+      "peak_frequency": 22.046925566343038,
+      "period_relative_std": 0.01056824472298767,
+      "steps": 273654,
+      "max_abs_probe": 0.07498751443128449,
+      "tail_relative_change": 0.0668984903400355
+    }
+  ]
+}

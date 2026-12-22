@@ -1,0 +1,264 @@
+{
+  "modes": 12,
+  "harmonics": 5,
+  "probe_x": 0.37,
+  "lower_threshold": 0.18014349360835039,
+  "upper_threshold": 2.760364576864394,
+  "samples": [
+    {
+      "nu": 0.2,
+      "first_harmonic_amplitude": 0.058113747541333756,
+      "peak_to_peak_half_amplitude": 0.05815650206203489,
+      "omega": 138.3948259816735,
+      "frequency": 22.026220653326007,
+      "scaled_retained_residual": 3.2352601180952517e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 5.4871127081725045e-06
+    },
+    {
+      "nu": 0.3,
+      "first_harmonic_amplitude": 0.13595055904361333,
+      "peak_to_peak_half_amplitude": 0.13606178892303167,
+      "omega": 137.59489743404063,
+      "frequency": 21.898908070849913,
+      "scaled_retained_residual": 2.570590879715481e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001401556332994784
+    },
+    {
+      "nu": 0.4,
+      "first_harmonic_amplitude": 0.1722924232106717,
+      "peak_to_peak_half_amplitude": 0.1721685280612475,
+      "omega": 137.14672996707648,
+      "frequency": 21.827580003149595,
+      "scaled_retained_residual": 6.656989482702989e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00023641272231089564
+    },
+    {
+      "nu": 0.5,
+      "first_harmonic_amplitude": 0.1942650930300384,
+      "peak_to_peak_half_amplitude": 0.19380285975904166,
+      "omega": 136.83283283034348,
+      "frequency": 21.777621722216146,
+      "scaled_retained_residual": 3.4432302508631625e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00027581532409287027
+    },
+    {
+      "nu": 0.6000000000000001,
+      "first_harmonic_amplitude": 0.20855006721478245,
+      "peak_to_peak_half_amplitude": 0.20774205355992048,
+      "omega": 136.57776497629894,
+      "frequency": 21.737026412421113,
+      "scaled_retained_residual": 9.94393899827327e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00028231276795826176
+    },
+    {
+      "nu": 0.7000000000000002,
+      "first_harmonic_amplitude": 0.21804654276773539,
+      "peak_to_peak_half_amplitude": 0.21692897603632427,
+      "omega": 136.34884892451444,
+      "frequency": 21.700593291226532,
+      "scaled_retained_residual": 3.1075570607278814e-13,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0002711680931954393
+    },
+    {
+      "nu": 0.8000000000000003,
+      "first_harmonic_amplitude": 0.22425992354370702,
+      "peak_to_peak_half_amplitude": 0.2228890269303114,
+      "omega": 136.1297390643029,
+      "frequency": 21.66572087389369,
+      "scaled_retained_residual": 6.751960679404974e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00025109958071874156
+    },
+    {
+      "nu": 0.9000000000000001,
+      "first_harmonic_amplitude": 0.22805509841708668,
+      "peak_to_peak_half_amplitude": 0.22649446959800928,
+      "omega": 135.91138497933946,
+      "frequency": 21.63096874192745,
+      "scaled_retained_residual": 1.455540808425072e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00022706112595266778
+    },
+    {
+      "nu": 1.0000000000000002,
+      "first_harmonic_amplitude": 0.22996335562836587,
+      "peak_to_peak_half_amplitude": 0.22827662358563322,
+      "omega": 135.68837901946551,
+      "frequency": 21.59547624107456,
+      "scaled_retained_residual": 1.9596432715319807e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00020185244346252783
+    },
+    {
+      "nu": 1.1000000000000003,
+      "first_harmonic_amplitude": 0.23032637223537109,
+      "peak_to_peak_half_amplitude": 0.22857306209733866,
+      "omega": 135.45729152477503,
+      "frequency": 21.558697524007847,
+      "scaled_retained_residual": 1.7573715465014878e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001770339180159125
+    },
+    {
+      "nu": 1.2000000000000004,
+      "first_harmonic_amplitude": 0.22937032980427485,
+      "peak_to_peak_half_amplitude": 0.227603494054531,
+      "omega": 135.2158398630834,
+      "frequency": 21.520269298531872,
+      "scaled_retained_residual": 2.0662165460104126e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001534526621273914
+    },
+    {
+      "nu": 1.3000000000000005,
+      "first_harmonic_amplitude": 0.22724662315865726,
+      "peak_to_peak_half_amplitude": 0.22551182338107933,
+      "omega": 134.96244292657192,
+      "frequency": 21.479939923521727,
+      "scaled_retained_residual": 2.9057529531262224e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 0.0001315443146598285
+    },
+    {
+      "nu": 1.4000000000000004,
+      "first_harmonic_amplitude": 0.22405521419782162,
+      "peak_to_peak_half_amplitude": 0.22239031420142344,
+      "omega": 134.69596795413338,
+      "frequency": 21.437529114447855,
+      "scaled_retained_residual": 1.7234420958512116e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 0.00011150547494655432
+    },
+    {
+      "nu": 1.5000000000000004,
+      "first_harmonic_amplitude": 0.21985829133733065,
+      "peak_to_peak_half_amplitude": 0.21829370624180577,
+      "omega": 134.41557941886938,
+      "frequency": 21.392903893074294,
+      "scaled_retained_residual": 8.647659986249895e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 9.339302629851749e-05
+    },
+    {
+      "nu": 1.6000000000000005,
+      "first_harmonic_amplitude": 0.21468808217080632,
+      "peak_to_peak_half_amplitude": 0.21324713397205436,
+      "omega": 134.12064491094839,
+      "frequency": 21.345963608250294,
+      "scaled_retained_residual": 3.1197694879971955e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 7.718275955883208e-05
+    },
+    {
+      "nu": 1.7000000000000004,
+      "first_harmonic_amplitude": 0.20855076514795892,
+      "peak_to_peak_half_amplitude": 0.2072503307307848,
+      "omega": 133.8106742340745,
+      "frequency": 21.296630242812274,
+      "scaled_retained_residual": 5.480911258890779e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 6.280514758387723e-05
+    },
+    {
+      "nu": 1.8000000000000005,
+      "first_harmonic_amplitude": 0.20142735464310746,
+      "peak_to_peak_half_amplitude": 0.2002784580814474,
+      "omega": 133.48527855853803,
+      "frequency": 21.244841912589916,
+      "scaled_retained_residual": 1.6007740819617514e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 5.0167824856544934e-05
+    },
+    {
+      "nu": 1.9000000000000006,
+      "first_harmonic_amplitude": 0.19327168436535924,
+      "peak_to_peak_half_amplitude": 0.19228002898561786,
+      "omega": 133.14414204050982,
+      "frequency": 21.190548349476572,
+      "scaled_retained_residual": 4.789272457173609e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 3.916995491056704e-05
+    },
+    {
+      "nu": 2.0000000000000004,
+      "first_harmonic_amplitude": 0.18400486298815602,
+      "peak_to_peak_half_amplitude": 0.18317136635367276,
+      "omega": 132.78700135743952,
+      "frequency": 21.133707644386718,
+      "scaled_retained_residual": 1.1296767094713772e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.9711484270785935e-05
+    },
+    {
+      "nu": 2.1000000000000005,
+      "first_harmonic_amplitude": 0.17350445927523542,
+      "peak_to_peak_half_amplitude": 0.17282586568299443,
+      "omega": 132.41363033002756,
+      "frequency": 21.074283799766803,
+      "scaled_retained_residual": 2.6782516365865498e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.1699152078e-05
+    },
+    {
+      "nu": 2.2000000000000006,
+      "first_harmonic_amplitude": 0.16158448071870468,
+      "peak_to_peak_half_amplitude": 0.16105364645897807,
+      "omega": 132.0238278045689,
+      "frequency": 21.012244801010354,
+      "scaled_retained_residual": 6.190384771847196e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 1.5050386972454341e-05
+    },
+    {
+      "nu": 2.3000000000000007,
+      "first_harmonic_amplitude": 0.14795705476351328,
+      "peak_to_peak_half_amplitude": 0.14756341271077675,
+      "omega": 131.6174075686671,
+      "frequency": 20.947561011494006,
+      "scaled_retained_residual": 2.5903830592614755e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 9.69550109734222e-06
+    },
+    {
+      "nu": 2.4000000000000004,
+      "first_harmonic_amplitude": 0.13215253065340926,
+      "peak_to_peak_half_amplitude": 0.13188227172503686,
+      "omega": 131.19418943681526,
+      "frequency": 20.88020375380367,
+      "scaled_retained_residual": 3.740939430671484e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 5.577606730731684e-06
+    },
+    {
+      "nu": 2.5000000000000004,
+      "first_harmonic_amplitude": 0.1133272642512709,
+      "peak_to_peak_half_amplitude": 0.11316346772864985,
+      "omega": 130.7539908629039,
+      "frequency": 20.81014397482367,
+      "scaled_retained_residual": 2.675967923562012e-14,
+      "scaled_omitted_rms_relative_to_amplitude": 2.647994549906269e-06
+    },
+    {
+      "nu": 2.6000000000000005,
+      "first_harmonic_amplitude": 0.08967518352547087,
+      "peak_to_peak_half_amplitude": 0.08959738158746182,
+      "omega": 130.29661856886054,
+      "frequency": 20.737350913393392,
+      "scaled_retained_residual": 1.2212427269314177e-15,
+      "scaled_omitted_rms_relative_to_amplitude": 8.510044778670636e-07
+    },
+    {
+      "nu": 2.7000000000000006,
+      "first_harmonic_amplitude": 0.05544116059979466,
+      "peak_to_peak_half_amplitude": 0.05542356742009428,
+      "omega": 129.8218597518511,
+      "frequency": 20.661790700889878,
+      "scaled_retained_residual": 4.3302189521816904e-16,
+      "scaled_omitted_rms_relative_to_amplitude": 8.06028355503528e-08
+    },
+    {
+      "nu": 2.74,
+      "first_harmonic_amplitude": 0.03229536276737173,
+      "peak_to_peak_half_amplitude": 0.03229194787180219,
+      "omega": 129.6270350209568,
+      "frequency": 20.630783381931504,
+      "scaled_retained_residual": 1.2098241618087285e-17,
+      "scaled_omitted_rms_relative_to_amplitude": 5.5290139863624475e-09
+    },
+    {
+      "nu": 2.75,
+      "first_harmonic_amplitude": 0.02305619401935184,
+      "peak_to_peak_half_amplitude": 0.023054954479307145,
+      "omega": 129.5778862143289,
+      "frequency": 20.62296110640961,
+      "scaled_retained_residual": 1.6974920472569097e-17,
+      "scaled_omitted_rms_relative_to_amplitude": 1.031480069350792e-09
+    }
+  ],
+  "note": "Numerical continuation; no existence or stability theorem.",
+  "discretization": "Hermite projected onto bending modes",
+  "hermite_elements": 40
+}

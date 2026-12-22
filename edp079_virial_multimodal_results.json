@@ -1,0 +1,56 @@
+[
+  {
+    "modes": 2,
+    "starts": 40,
+    "seed": 2026,
+    "candidate_minimum": 0.4859295307498623,
+    "normalized_coefficients": [
+      -1.0,
+      -3.4712113651981447e-09
+    ],
+    "converged_starts": 22,
+    "eigenvalues": [
+      504.0,
+      3960.0
+    ],
+    "note": "The optimizer is numerical; this is not a certified global minimum."
+  },
+  {
+    "modes": 3,
+    "starts": 40,
+    "seed": 2026,
+    "candidate_minimum": 0.46237395646208596,
+    "normalized_coefficients": [
+      0.9911419200928703,
+      9.302903242272581e-10,
+      0.13280698112154404
+    ],
+    "converged_starts": 1,
+    "eigenvalues": [
+      500.58468068266166,
+      3959.9999999999955,
+      16289.815319317333
+    ],
+    "note": "The optimizer is numerical; this is not a certified global minimum."
+  },
+  {
+    "modes": 4,
+    "starts": 40,
+    "seed": 2026,
+    "candidate_minimum": 0.4623739564620859,
+    "normalized_coefficients": [
+      -0.9911419213424368,
+      2.664258104735483e-09,
+      0.13280697179599626,
+      -4.076691177297144e-10
+    ],
+    "converged_starts": 0,
+    "eigenvalues": [
+      500.58468068266166,
+      3806.0571454447777,
+      16289.815319317333,
+      49233.94285455524
+    ],
+    "note": "The optimizer is numerical; this is not a certified global minimum."
+  }
+]

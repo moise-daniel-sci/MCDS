@@ -1,0 +1,44 @@
+[
+  {
+    "N": 8,
+    "tail_count": 16,
+    "quadrature_order": 200,
+    "precision": 80,
+    "nu": 0.2,
+    "lambda": [
+      0.053806118199071065,
+      138.63040316702566
+    ],
+    "normalized_curvature": 1.0,
+    "numerical_graph_norm": 68.63418051988289,
+    "numerical_strong_residual_norm": 105.85570913438876,
+    "numerical_partial_dual_residual": 0.08732404179355603,
+    "numerical_low_dual_residual": 4.608200194359898e-09,
+    "numerical_dual_upper_proxy": 0.11884128249080493,
+    "max_low_mode_moment": 1.8048998479370123e-07,
+    "conditional_graph_bound": 2976.085494134972,
+    "conditional_dual_bound": 477.6433509105511,
+    "note": "Numerical diagnostics; analytic bounds rely on stated hypotheses and are not interval certificates."
+  },
+  {
+    "N": 12,
+    "tail_count": 16,
+    "quadrature_order": 200,
+    "precision": 80,
+    "nu": 0.2,
+    "lambda": [
+      0.05388073924931076,
+      138.6279758033097
+    ],
+    "normalized_curvature": 1.0,
+    "numerical_graph_norm": 68.95366584156176,
+    "numerical_strong_residual_norm": 60.10960895448971,
+    "numerical_partial_dual_residual": 0.023602901742622102,
+    "numerical_low_dual_residual": 1.0029370277681263e-08,
+    "numerical_dual_upper_proxy": 0.03341770495224822,
+    "max_low_mode_moment": 4.5038118986095913e-07,
+    "conditional_graph_bound": 2976.008247084137,
+    "conditional_dual_bound": 228.92371131416442,
+    "note": "Numerical diagnostics; analytic bounds rely on stated hypotheses and are not interval certificates."
+  }
+]
