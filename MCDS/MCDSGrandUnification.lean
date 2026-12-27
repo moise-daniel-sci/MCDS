@@ -8,6 +8,7 @@ import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
 import MCDS.EDP079LandauerRegularizationBridge
 import MCDS.EDP079SaturationHorizonPillarXLVI
+import MCDS.EDP079PostSaturationClampingPillarXLVII
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1369,3 +1370,17 @@ export MCDS.EDP079SaturationHorizonPillarXLVI (mcds_pillar_xlvi_saturation_horiz
 #print axioms mcds_pillar_xlvi_saturation_horizon_certificate
 
 end ExtensionPillarXLVI
+
+-- ============================================================================
+-- EXPORT DU PILIER XLVII : REGIME POST-SATURATION & PLATEAU STATIONNAIRE
+-- ============================================================================
+
+namespace ExtensionPillarXLVII
+
+open MCDS.EDP079PostSaturationClampingPillarXLVII
+
+export MCDS.EDP079PostSaturationClampingPillarXLVII (mcds_pillar_xlvii_post_saturation_certificate)
+
+#print axioms mcds_pillar_xlvii_post_saturation_certificate
+
+end ExtensionPillarXLVII

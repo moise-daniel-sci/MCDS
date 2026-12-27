@@ -109,3 +109,4 @@ import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
 import MCDS.EDP079LandauerRegularizationBridge
 import MCDS.EDP079SaturationHorizonPillarXLVI
+import MCDS.EDP079PostSaturationClampingPillarXLVII
