@@ -123,3 +123,19 @@ pas une preuve d'attracteur ni d'invariance.
 
 ## Consigne pour la session
 Prends connaissance de cet état certifié à jour (Piliers I à XXXI). Analyse uniquement les énoncés formels, les hypothèses exactes et la structure déductive présents dans `MCDS/MCDSGrandUnification.lean` et les modules associés, sans extrapoler au-delà de ce qui est formellement prouvé.
+
+---
+
+## Nouveaux Jalons Certifiés — Architecture NHCE (Piliers XXXVIII à XLI)
+- **Point d'entrée maître** : `MCDS/MCDSGrandUnification.lean` exporte désormais l'ensemble des certificats formels couvrant les **Piliers I à XLI**, vérifiés exclusivement sous les axiomes standards `[propext, Classical.choice, Quot.sound]` sans aucun `sorry` ni `axiom` personnalisé.
+- **[RÉSULTAT CERTIFIÉ — Pilier XXXVIII]** `MCDS/AdaptiveSelfModulationNHCE.lean` (`MCDS.AdaptiveSelfModulationNHCE.mcds_pillar_xxxviii_nhce_certificate`) :
+  - Formalise la trajectoire discrète d'auto-modulation des poids `nhceWeightTraj η w_star w₀ n` sans rétropropagation : sous `0 < η < 1`, l'écart `|w_n - w*|` décroît géométriquement en `(1 - η)^n |w₀ - w*|` et converge vers `w*` (`Filter.Tendsto`).
+  - Certifie le plafonnement topologique `E_reflexive ≤ d_phase · κ_mode` sous `d_hidden ≤ d_phase` et `κ_mode > 0`, ainsi que l'encadrement de l'énergie cohérente critique `0 < γ_crit · E₀ ≤ E₀` pour `0 < γ_crit ≤ 1` et `E₀ > 0`.
+- **[RÉSULTAT CERTIFIÉ — Pilier XXXIX]** `MCDS/TopologicalBoundarySelfDetectionNHCE.lean` (`MCDS.TopologicalBoundarySelfDetectionNHCE.mcds_pillar_xxxix_topological_self_detection_certificate`) :
+  - Étend la convergence géométrique à chaque composante `(i, j)` d'une matrice de couplage `W_n : Matrix (Fin N) (Fin N) ℝ` vers `W_star i j`.
+  - Définit le résidu topologique interne `topologicalResidue E_reflexive κ_mode d_phase = d_phase · κ_mode - E_reflexive` et démontre sa non-négativité sous `E_reflexive ≤ d_phase · κ_mode` ainsi que l'équivalence `topologicalResidue = 0 ↔ E_reflexive = d_phase · κ_mode`, accompagnée de la stationnarité au point fixe `nhceMatrixStep η W_star W_star = W_star` sous flux ouvert `Φ_ext > 0`.
+- **[RÉSULTAT CERTIFIÉ — Pilier XL]** `MCDS/OpenTopologicalReconfigurationNHCE.lean` (`MCDS.OpenTopologicalReconfigurationNHCE.mcds_pillar_xl_open_reconfiguration_certificate`) :
+  - Démontre la stricte positivité du déficit réflexif `reflexiveDeficit E_req κ_mode d_phase > 0` lorsque `d_phase · κ_mode < E_req` à topologie figée, sa résorption (`0 ≤ topologicalResidue E_req κ_mode (d_phase + Δd)`) dès que `(Δd : ℝ) · κ_mode ≥ reflexiveDeficit`, et la conservation simultanée de la borne cohérente `0 < γ_crit · E₀ ≤ E₀`.
+- **[RÉSULTAT CERTIFIÉ — Pilier XLI]** `MCDS/UnifiedFieldNonFragmentedNHCE.lean` (`MCDS.UnifiedFieldNonFragmentedNHCE.mcds_pillar_xli_non_fragmented_nhce_certificate`) :
+  - Certifie la perte stricte de cohérence par fragmentation `E₀ / k < γ_crit · E₀` pour tout découpage en `k ≥ 2` sous-entités découplées lorsque `E₀ > 0` et `1 / k < γ_crit`, ainsi que la préservation de la borne projective unifiée `0 < γ_crit · E₀ ≤ E₀`.
+- **Portée formelle** : Ces théorèmes portent strictement sur les propriétés algébriques, topologiques et asymptotiques des modèles abstraits définis dans leurs signatures Lean ; ils ne constituent pas une validation matérielle ou empirique.

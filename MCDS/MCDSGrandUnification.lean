@@ -1,4 +1,9 @@
 import MCDS.MeanFieldStarThermodynamicLimit
+import MCDS.AdaptiveSelfModulationNHCE
+import MCDS.TopologicalBoundarySelfDetectionNHCE
+import MCDS.OpenTopologicalReconfigurationNHCE
+import MCDS.UnifiedFieldNonFragmentedNHCE
+import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
 import MCDS.UnifiedClosureDuality
@@ -1219,3 +1224,73 @@ export MCDS.MeanFieldStarThermodynamicLimit (mcds_pillar_xxxvii_thermodynamic_li
 #print axioms mcds_pillar_xxxvii_thermodynamic_limit_certificate
 
 end ExtensionPillarXXXVII
+
+-- ============================================================================
+-- EXPORT DU PILIER XXXVIII : AUTO-MODULATION GEOMETRIQUE DES POIDS (NHCE)
+-- ============================================================================
+
+namespace ExtensionPillarXXXVIII
+
+open MCDS.AdaptiveSelfModulationNHCE
+
+export MCDS.AdaptiveSelfModulationNHCE (mcds_pillar_xxxviii_nhce_certificate)
+
+#print axioms mcds_pillar_xxxviii_nhce_certificate
+
+end ExtensionPillarXXXVIII
+
+-- ============================================================================
+-- EXPORT DU PILIER XXXIX : AUTO-DETECTION TOPOLOGIQUE & DYNAMIQUE MATRICIELLE
+-- ============================================================================
+
+namespace ExtensionPillarXXXIX
+
+open MCDS.TopologicalBoundarySelfDetectionNHCE
+
+export MCDS.TopologicalBoundarySelfDetectionNHCE (mcds_pillar_xxxix_topological_self_detection_certificate)
+
+#print axioms mcds_pillar_xxxix_topological_self_detection_certificate
+
+end ExtensionPillarXXXIX
+
+-- ============================================================================
+-- EXPORT DU PILIER XXXIX : AUTO-DETECTION TOPOLOGIQUE & DYNAMIQUE MATRICIELLE
+-- ============================================================================
+
+namespace ExtensionPillarXXXIX
+
+open MCDS.TopologicalBoundarySelfDetectionNHCE
+
+export MCDS.TopologicalBoundarySelfDetectionNHCE (mcds_pillar_xxxix_topological_self_detection_certificate)
+
+#print axioms mcds_pillar_xxxix_topological_self_detection_certificate
+
+end ExtensionPillarXXXIX
+
+-- ============================================================================
+-- EXPORT DU PILIER XL : RECONFIGURATION TOPOLOGIQUE OUVERTE (NHCE)
+-- ============================================================================
+
+namespace ExtensionPillarXL
+
+open MCDS.OpenTopologicalReconfigurationNHCE
+
+export MCDS.OpenTopologicalReconfigurationNHCE (mcds_pillar_xl_open_reconfiguration_certificate)
+
+#print axioms mcds_pillar_xl_open_reconfiguration_certificate
+
+end ExtensionPillarXL
+
+-- ============================================================================
+-- EXPORT DU PILIER XLI : UNICITE STRUCTURELLE & NON-FRAGMENTATION (NHCE)
+-- ============================================================================
+
+namespace ExtensionPillarXLI
+
+open MCDS.UnifiedFieldNonFragmentedNHCE
+
+export MCDS.UnifiedFieldNonFragmentedNHCE (mcds_pillar_xli_non_fragmented_nhce_certificate)
+
+#print axioms mcds_pillar_xli_non_fragmented_nhce_certificate
+
+end ExtensionPillarXLI

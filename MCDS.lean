@@ -100,3 +100,7 @@ import MCDS.EDP079IntrinsicCoercivityP14
 import MCDS.HopfWeylExactLimitP15
 import MCDS.EDP079Spatial3DDerivationsP17
 import MCDS.VariationalSpectralGeneratorrnimport MCDS.MultimodalVariationalGeneratorrn
+import MCDS.AdaptiveSelfModulationNHCE
+import MCDS.TopologicalBoundarySelfDetectionNHCE
+import MCDS.OpenTopologicalReconfigurationNHCE
+import MCDS.UnifiedFieldNonFragmentedNHCE
