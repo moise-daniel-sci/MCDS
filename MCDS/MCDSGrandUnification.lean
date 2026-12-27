@@ -7,6 +7,7 @@ import MCDS.SpectralLandauerPrinciple
 import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
 import MCDS.EDP079LandauerRegularizationBridge
+import MCDS.EDP079SaturationHorizonPillarXLVI
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1354,3 +1355,17 @@ export MCDS.EDP079LandauerRegularizationBridge (mcds_pillar_xlv_edp079_landauer_
 #print axioms mcds_pillar_xlv_edp079_landauer_bridge_certificate
 
 end ExtensionPillarXLV
+
+-- ============================================================================
+-- EXPORT DU PILIER XLVI : HORIZON TEMPOREL EXPLICITE DE SATURATION (t_max)
+-- ============================================================================
+
+namespace ExtensionPillarXLVI
+
+open MCDS.EDP079SaturationHorizonPillarXLVI
+
+export MCDS.EDP079SaturationHorizonPillarXLVI (mcds_pillar_xlvi_saturation_horizon_certificate)
+
+#print axioms mcds_pillar_xlvi_saturation_horizon_certificate
+
+end ExtensionPillarXLVI
