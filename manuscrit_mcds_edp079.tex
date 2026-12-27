@@ -1,0 +1,846 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,french]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,array}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={EDP 079 : analyse fonctionnelle et lois d'échelle certifiées sous Lean 4},
+  pdfauthor={Moïse DANIEL},
+  pdfsubject={Résultats mathématiques conditionnels et cinq benchmarks cosmologiques exploratoires}
+}
+\newcommand{\certifie}{\textbf{[RÉSULTAT CERTIFIÉ]}}
+\newcommand{\exploratoire}{\textbf{[PISTE EXPLORATOIRE --- MODÉLISATION COSMOLOGIQUE]}}
+\newcommand{\lean}[1]{\path{#1}}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\versionlogicielle}{\texttt{v2.2-zenodo-25150208}}
+\setlength{\emergencystretch}{3em}
+\title{EDP 079 : analyse fonctionnelle et lois d'échelle certifiées sous Lean 4,\\
+avec cinq benchmarks cosmologiques exploratoires}
+\author{Moïse DANIEL\\
+\small Chercheur indépendant --- Cadre Unifié Structurel CSU/MCDS}
+\date{Prépublication préparée le 13 décembre 2026}
+
+\begin{document}
+\maketitle
+\begin{center}
+\textbf{English title:} EDP 079: Lean 4-certified functional analysis and scaling laws,
+with five exploratory cosmological benchmarks.
+\end{center}
+\noindent Instantané local de synchronisation : \versionlogicielle.
+Publication logicielle associée :
+\href{https://doi.org/10.5281/zenodo.25150208}{Zenodo v2, DOI 10.5281/zenodo.25150208},
+publiée le 13 décembre 2026. Commit du socle logiciel antérieur :
+\lean{6b46fe87a64d5557fb7c897b37eadf78f87d3186}.
+Aucun identifiant HAL n'est attribué à ce manuscrit.
+
+\begin{abstract}
+Nous présentons une articulation reproductible entre des résultats mathématiques
+formalisés sous Lean 4 et cinq expériences numériques phénoménologiques.
+La première partie décrit un cadre faible dissipatif d'ordre quatre, un complété
+de courbure, des estimations de Galerkin, un potentiel cubique de poutre,
+des identités spectrales conditionnelles et des lois d'échelle algébriques.
+L'audit de 135 déclarations des trois modules principaux, incluant deux alias
+maîtres, ne fait apparaître que \lean{propext}, \lean{Classical.choice} et
+\lean{Quot.sound}. La seconde partie traite séparément un seuil monopolaire,
+une condensation angulaire, une relation d'accélération radiale de vingt disques,
+une croissance précoce à saturation prescrite et un raccord calibré d'expansion.
+Les hypothèses et résultats négatifs sont conservés. Aucune dérivation cosmologique,
+validation observationnelle ou résolution de problème astrophysique n'est revendiquée.
+Les équations, paramètres, tableaux et cinq figures permettent une reproduction indépendante.
+\end{abstract}
+\noindent\textbf{Mots-clés :} EDP d'ordre quatre ; analyse fonctionnelle ; Galerkin ;
+théorie spectrale ; Lean 4 ; lois d'échelle conditionnelles ; modélisation exploratoire.
+
+\begin{otherlanguage}{english}
+\section*{Abstract}
+We present a reproducible separation between machine-checked mathematical results
+and five phenomenological numerical experiments. Part I describes a weak fourth-order
+dissipative equation, a curvature-completion framework, Galerkin energy estimates,
+a cubic beam potential, conditional spectral identities, and exact algebraic
+scaling statements. An audit of 135 declarations from the three main modules,
+including two master aliases, yields only \lean{propext}, \lean{Classical.choice},
+and \lean{Quot.sound}. Part II independently studies a monopole mass threshold,
+angular-mode condensation, a radial acceleration relation for twenty synthetic
+disks, prescribed early growth with quartic saturation, and a calibrated expansion
+correction. Negative findings and modeling assumptions are retained. No observational
+fit, cosmological derivation, or resolution of the corresponding astrophysical
+problems is claimed. Equations, parameters, numerical tables, software and five
+figures are specified for independent reproduction.
+
+\noindent\textbf{Keywords:} fourth-order PDE; functional analysis; Galerkin approximation;
+spectral theory; Lean 4; conditional scaling laws; exploratory cosmological modeling;
+reproducibility.
+\end{otherlanguage}
+
+\tableofcontents
+\section{Introduction et règles de lecture}
+Une preuve formelle établit une proposition dans un modèle, sous les hypothèses
+de sa signature. Elle ne valide pas l'identification du modèle à un système physique.
+Nous distinguons \certifie{} et \exploratoire{} sans transfert implicite entre
+ces statuts. Les termes \og vide actif\fg{}, \og fenêtre\fg{} et \og attracteur\fg{}
+désignent des définitions ou des interprétations proposées, non des observations.
+Les références astronomiques donnent le contexte, non un catalogue utilisé pour
+ajuster les calculs. Aucune vraisemblance SPARC, JWST ou CMB n'est évaluée.
+
+Le manuscrit est autonome pour les équations, hypothèses essentielles, méthodes
+et résultats exposés. Les sources Lean restent la spécification complète des types,
+conditions techniques et preuves. Tous les énoncés du module maître ne sont pas des
+théorèmes d'existence de solutions d'EDP.
+
+\part{Analyse fonctionnelle, théorie spectrale et lois d'échelle certifiées sous Lean 4}
+\noindent\certifie
+\section{Cadre fonctionnel et formulation faible}
+\subsection{Espaces et équation de la famille B}
+Sur $I=[0,L]$, $L>0$, les représentants appropriés satisfont les conditions encastrées
+$u=u_x=0$ aux extrémités. Le complété de courbure $H$ possède des applications linéaires
+continues $J:H\to L^2(I)$ et $S:H\to L^2(I)$ représentant valeur et pente.
+La norme de $H$ représente la courbure en $L^2$ et $\norm{Su}_2\le L\norm{u}_H$.
+La mesure est la mesure de Lebesgue restreinte à l'intervalle.
+Dans Lean, il s'agit de \lean{edp079H02CurvatureCompletion} et des applications
+\lean{edp079H02CurvatureCompletionToValueLp} et
+\lean{edp079H02CurvatureCompletionToSlopeLp}.
+
+La formulation faible non forcée de B est
+\begin{align}
+0={}&\rho\langle Ju_{tt},J\phi\rangle+\varepsilon\langle u,\phi\rangle_H
++\nu\langle Su_t,S\phi\rangle+\gamma\langle Ju_t,J\phi\rangle \notag\\
+&+\kappa\langle Su,J\phi\rangle+c\norm{Su}_2^2\langle Su,S\phi\rangle .
+\label{eq:weak}
+\end{align}
+Elle est imposée aux trajectoires modales de Galerkin. Le transport $\kappa u_x$
+n'est pas une tension $-\kappa u_{xx}$. La famille A a une induration quartique
+locale différente du potentiel global de B. Les coefficients sont mathématiques ;
+aucune conversion cosmologique n'est certifiée.
+
+\subsection{Référence spectrale et théorèmes maîtres}
+La référence biharmonique encastrée a $\lambda_k=\beta_k^4>0$ et
+$\omega_k=\sqrt{\varepsilon/\rho}\,\beta_k^2$, pour $\rho,\varepsilon>0$.
+Les familles spectrales et projections sont celles des signatures formelles.
+Les observables canoniques du module maître sont définies à partir des fréquences
+et amortissements théoriques, avec erreurs nulles, sous
+$L,\rho,\varepsilon>0$, $\gamma,\nu\ge0$. Leur cohérence n'est pas un accord avec
+des mesures externes.
+
+Sous les ponts et réalisations fournis, les théorèmes maîtres regroupent les spectres
+finis exacts $\{0,2\}$, $\{0,6\}$ et $\{0,4-2\sqrt3,4+2\sqrt3\}$ des Jacobiennes
+spécifiées, le rapport $7+4\sqrt3$ sous le pont de taux prescrit,
+la cohérence des différences et stencils quartiques, et les conséquences modales
+et spectrales. Les fréquences de référence satisfont, pour $k\ge1$,
+\begin{equation}
+\left(\frac{k+1}{2}\right)^2<\frac{\omega_k}{\omega_0}<
+\left(\frac{k+2}{3/2}\right)^2.
+\end{equation}
+Une fonction de Friedmann couplée définie dans le modèle a aussi une dérivée à
+l'origine inférieure à $3\Omega_m$, sous sa relation critique et ses hypothèses
+de non-annulation. Les ponts et réalisations faibles fournis en entrée ne deviennent
+pas des conclusions d'existence inconditionnelles. L'unification est logique, non physique.
+
+\subsection{Invariant et bilan supposé}
+Pour des modes dénombrables,
+\begin{equation}
+\Phi(t)=\sum_m\psi(\lambda_m)a_m(t)^2\ge0
+\end{equation}
+si les poids sont non négatifs. La structure \lean{DissipativeSpectralLaw}
+contient comme hypothèse $\Phi'(t)=-D(t)$, $D(t)\ge0$.
+Alors \lean{universal_spectral_dissipation_theorem} prouve $\Phi'\le0$ et l'antitonie.
+Il ne dérive pas ce bilan pour toute solution faible. Les séries utilisent la somme
+\lean{tsum} ; une interprétation en énergie finie exige la sommabilité appropriée.
+Le transfert \lean{canonical_invariant_transfer_across_pdes} suppose une bijection
+préservant spectre et amplitudes ; il n'en démontre pas l'existence entre systèmes physiques.
+
+Le modèle diagonal tension--flexion supposé, distinct de \eqref{eq:weak}, est
+\begin{equation}
+\rho q_k''+(\gamma+\nu g_k)q_k'+(\kappa g_k+\varepsilon\lambda_k)q_k=0,
+\qquad \Gamma_k=\frac{\gamma+\nu g_k}{2\rho}.
+\end{equation}
+L'identification de $\Gamma_k$ requiert une forme canonique compatible et une vitesse
+non constante. Sous les dérivabilités requises,
+$E_k'=-(\gamma+\nu g_k)(q_k')^2\le0$.
+Pour $\kappa>0,\varepsilon\ge0$,
+\begin{equation}
+\left(\frac{\omega_k^{\rm hyb}}{\omega_0^{\rm hyb}}\right)^2
+=\frac{g_k+(\varepsilon/\kappa)\lambda_k}{g_0+(\varepsilon/\kappa)\lambda_0}.
+\end{equation}
+Ce rapport est encadré par $g_k/g_0$ et $\lambda_k/\lambda_0$ sous l'ordre relatif
+supposé. La sommabilité des inverses requiert une borne de Weyl
+$\lambda_k\ge c_{\rm W}(k+1)^4$, $c_{\rm W}>0$ ; elle ne quantifie pas le vide.
+
+\section{Famille B : potentiel, énergie et accélération duale}
+\subsection{Force cubique}
+\begin{equation}
+V_B(u)=\frac c4\norm{Su}_2^4,\qquad
+F_B(u)[\phi]=c\norm{Su}_2^2\langle Su,S\phi\rangle.
+\end{equation}
+Lean certifie la dérivée directionnelle de $V_B$ et $F_B(u)[u]=4V_B(u)$.
+Pour $c\ge0$, potentiel et viriel sont non négatifs. La borne est
+\begin{equation}
+|F_B(u)[\phi]|\le |c|L^4\norm{u}_H^3\norm{\phi}_H,\qquad
+\norm{F_B(u)}_{H'}\le |c|L^4\norm{u}_H^3.
+\end{equation}
+Aucune norme $H^4$ du déplacement n'est requise.
+
+\subsection{Bilan et constantes uniformes}
+Pour $v=u_t$,
+\begin{align}
+E_B&=\frac{\rho}{2}\norm{Jv}_2^2+\frac{\varepsilon}{2}\norm{u}_H^2+V_B(u),\\
+E_B'&=-\nu\norm{Sv}_2^2-\gamma\norm{Jv}_2^2
+-\kappa\langle Su,Jv\rangle+\langle f,Jv\rangle.
+\end{align}
+Le travail abstrait $f$ figure dans le bilan faible, mais la chaîne modale finale
+est non forcée. Le transport n'est pas réputé dissipatif.
+Si $E_B\le E_0$, $\rho,\varepsilon>0$, $c\ge0$, alors
+$\norm{Jv}_2^2\le2E_0/\rho$ et $\norm{u}_H^2\le2E_0/\varepsilon$.
+
+Pour $L>0,T\ge0,\rho,\varepsilon,\nu>0,\gamma,c\ge0$, des trajectoires modales
+satisfaisant l'équation et une borne initiale uniforme $E_{\rm init}\ge0$, poser
+\begin{equation}
+K=|\kappa|\norm{S}(1/\varepsilon+1/\rho),\quad
+E_0=E_{\rm init}e^{KT},\quad D=(E_{\rm init}+KTE_0)/\nu.
+\end{equation}
+Lean prouve $E_{B,N}(t)\le E_0$ et
+$\int_0^T\norm{Sv_N}_2^2\,dt\le D$, uniformément en $N$, par contrôle du transport
+et Grönwall. Si les accélérations modales sont continues, définir
+\begin{align}
+U&=\sqrt{2E_0/\varepsilon},\quad V=\sqrt{2E_0/\rho},\quad C_1=|\nu|\norm{S},\\
+C_0&=|\varepsilon|U+|\gamma|\norm{J}V+
+|\kappa|\norm{S}\norm{J}U+|c|L^4U^3.
+\end{align}
+Il existe $B\ge0$, indépendant de $N$, tel que
+\begin{equation}
+\int_0^T\norm{\rho J^*a_N(t)}_{H'}^2\,dt\le B\le2TC_0^2+2C_1^2D.
+\end{equation}
+Ici $J^*a_N$ signifie $\phi\mapsto\langle a_N,J\phi\rangle$.
+C'est une accélération duale, non une borne ponctuelle.
+Le résultat est \lean{edp079_cubic_beam_acceleration_curvature_dual_uniform_L2_from_initial_energy}.
+Il ne prouve pas, à lui seul, existence globale ou convergence forte de toutes
+les non-linéarités.
+
+La famille A possède un autre résultat uniforme exposé par l'alias maître
+\lean{edp079_unifie_familyA_acceleration_uniform_L2}.
+Il conserve ses hypothèses de potentiel, de trajectoire, d'énergie, de continuité
+et de petitesse virielle $4|c|LU C_{\rm vir}<\varepsilon$, où $U$ est la borne
+de courbure quadratique correspondante. Cette condition ne doit pas être omise
+pour A ni transférée à B.
+
+\section{Induration et lois d'échelle algébriques}
+\subsection{Contrôle intégré et pente}
+Les résultats suivants sont dans \lean{EDP079GalacticScalingP10.lean}.
+Pour $\mathcal I=\int_Iu_x^2u_{xx}^2\,dx$ et
+$E_{\rm mech}=\norm{X}^2/2+c\mathcal I/2$, si $c>0$ et $E_{\rm mech}\le E_0$,
+\begin{equation}
+\mathcal I\le2E_0/c.
+\end{equation}
+La borne $6E_0/c$ pour $E_0>0$ est plus faible.
+Sous $\varepsilon>0,E_0\ge0,\varepsilon\norm{u_{xx}}_2^2/2\le E_0$,
+le représentant continu de pente encastrée satisfait
+\begin{equation}
+|u_x(x)|\le\sqrt{2LE_0/\varepsilon},\qquad
+|u_x(y)-u_x(x)|\le\sqrt{2E_0/\varepsilon}\sqrt{|y-x|}.
+\end{equation}
+Ni l'induration intégrée ni le module de pente ne bornent ponctuellement la courbure.
+
+\subsection{Racine quatrième et enveloppe}
+Pour $\alpha,\beta>0$, $v,M\ge0$, l'hypothèse $\alpha v^4=\beta M$ implique
+\begin{equation}
+v=\sqrt{\sqrt{(\beta/\alpha)M}},\qquad v(rM)=\sqrt{\sqrt r}\,v(M)\quad(r>0).
+\end{equation}
+Le bilan n'est pas dérivé de la gravitation. Pour la fonction définie
+\begin{equation}
+W(\nu)=\frac{2\nu}{1+\nu^2},
+\end{equation}
+Lean prouve, pour $\nu>0$, $0\le W\le1$, $W=1\iff\nu=1$, et
+\begin{equation}
+W\ge1/\sqrt2\iff\sqrt2-1\le\nu\le\sqrt2+1,\qquad W\le2\nu,\quad W\le2/\nu.
+\end{equation}
+Les limites en zéro et à $+\infty$ sont certifiées.
+Les seuils sont $0,4142135624\ldots$ et $2,4142135624\ldots$.
+La demi-puissance signifie $W^2\ge1/2$ ; hors bande $W$ n'est pas nul pour
+$\nu>0$ fini.
+
+\subsection{Seuil de masse et dimension}
+Sous $G,a_0,R>0$, $M\ge0$, définir
+\begin{equation}
+\nu_M=\sqrt{GM/(a_0R^2)},\qquad M_{\rm crit}=(3-2\sqrt2)a_0R^2/G.
+\end{equation}
+Le facteur vaut $0,1715728753\ldots$ et
+$\nu_M<\sqrt2-1\iff M<M_{\rm crit}$. Sous cette inégalité,
+\begin{equation}
+W(\nu_M)<1/\sqrt2,\qquad
+\sqrt{G/(a_0R^2)}\sqrt M\le W(\nu_M)\le2\sqrt{G/(a_0R^2)}\sqrt M.
+\end{equation}
+C'est un encadrement d'ordre $\sqrt M$, non une égalité linéaire exacte.
+
+Pour deux énergies $p/2$ et $n\ge1$ énergies $(1-p)/n$,
+\begin{equation}
+D_{\rm eff}=\frac{(\sum_iE_i)^2}{\sum_iE_i^2}
+=\frac1{p^2/2+(1-p)^2/n}.
+\end{equation}
+L'interprétation énergétique exige $p\in[0,1]$. À $p=1$, $D_{\rm eff}=2$.
+Si $p\ge19/20$, $D_{\rm eff}\le800/361=2,21606648\ldots<2,22$.
+Aucune conversion automatique en épaisseur géométrique n'est prouvée.
+
+\subsection{Accélération, exponentielles et expansion}
+Pour $a_0,g>0$, la fonction prescrite $F(g)=g+\sqrt{a_0g}$ vérifie
+\begin{equation}
+F(g)/g=1+\sqrt{a_0/g}>1,\quad F(g)\ge\sqrt{a_0g},\quad
+F(g)/\sqrt{a_0g}=1+\sqrt{g/a_0}.
+\end{equation}
+Les erreurs normalisées sont au plus $\epsilon\ge0$ si respectivement
+$a_0/g\le\epsilon^2$ ou $g/a_0\le\epsilon^2$.
+
+Sous $0<\delta_0<\delta_{\rm seuil}$, $\gamma_M>\gamma_J>0$, pour des taux constants,
+\begin{equation}
+t(\gamma)=\frac{\log(\delta_{\rm seuil}/\delta_0)}{\gamma},\quad
+\alpha=\gamma_M/\gamma_J>1,\quad t_M=t_J/\alpha<t_J,\quad
+t_J-t_M=(1-1/\alpha)t_J>0.
+\end{equation}
+Le franchissement exponentiel est certifié, non la saturation ou le transfert.
+Enfin, pour $H_c>0,\eta\ge0,\nu>0$,
+\begin{equation}
+H_{\rm eff}=H_c\sqrt{1+\eta W},\qquad1\le H_{\rm eff}/H_c\le\sqrt{1+\eta}.
+\end{equation}
+Le décalage $d=\sqrt{1+\eta W}-1$ est maximal à $\nu=1$, sans unicité si $\eta=0$.
+Il vérifie $0\le d\le2\eta\nu$, $d\le2\eta/\nu$ et tend vers zéro aux deux extrêmes.
+Ce sont des propriétés d'une définition, non une équation cosmologique dérivée.
+
+\section{Autres résultats du module maître et obstacle de positivité}
+Les sections supplémentaires certifient des propositions sur des ansatz spécifiés.
+Pour $P(r)=\kappa r^2+\varepsilon r^4$, $r_k=k+1$, la série
+$r_k^2/[P(r_k)\sqrt{P(r_k)}]$ est sommable si $\kappa\ge0,\varepsilon>0$
+et ne l'est pas si $\kappa>0,\varepsilon=0$.
+Les prototypes radiaux 4D $k^3/(\kappa k^2+\varepsilon k^4+m^2)^2$ et
+$k^5/(\kappa k^2+\varepsilon k^4+m^2)^2$ sont majorés par
+$\varepsilon^{-2}k^{-5}$ et $\varepsilon^{-2}k^{-3}$ pour
+$\kappa\ge0,\varepsilon>0,k\ge1$. Si $m\ne0$, ils sont intégrables sur
+$[0,+\infty[$ ; ce ne sont pas toutes les boucles d'une théorie de champs.
+
+Le module contient aussi l'annulation et la classification d'anomalies pour
+l'assignation chirale définie, un comptage de phases, des identités électrofaibles,
+une transversalité d'ansatz et la nilpotence d'un triplet jouet.
+Les bornes de couplage régularisé concernent une fonction logarithmique définie ;
+la factorisation concerne le polynôme $\varepsilon k^4+\kappa k^2+m^2$ à deux
+masses réelles positives distinctes.
+L'unicité de $\kappa r^2+\varepsilon r^4$, $\kappa,\varepsilon>0$, vaut seulement
+dans une famille finie sous parité, positivité, borne infrarouge quadratique et
+sommabilité choisies. Aucun secteur de jauge complet ou classification universelle
+des théories physiques n'est construit.
+Si $2\,\mathrm{Im}\,T=|T|^2+\sigma_{\rm inel}$ et $\sigma_{\rm inel}\ge0$,
+Lean prouve $0\le\mathrm{Im}\,T\le2$ et
+$(\mathrm{Re}\,T)^2+(\mathrm{Im}\,T-1)^2\le1$ ; le théorème optique est supposé.
+
+Un résultat négatif central est conservé. Pour $\varepsilon>0$, $0<M_-<M_+$,
+\begin{equation}
+S_E(\tau)=\frac1{2\varepsilon(M_+^2-M_-^2)}
+\left(\frac{e^{-M_-\tau}}{M_-}-\frac{e^{-M_+\tau}}{M_+}\right)
+\end{equation}
+est positif et décroissant aux temps positifs, mais échoue à la positivité de
+réflexion linéaire. Un test $f$ lisse à support compact en temps strictement positif
+satisfait
+\begin{equation}
+Q(f)=\int_0^\infty f(t)\int_0^\infty f(s)S_E(t+s)\,ds\,dt<0.
+\end{equation}
+La factorisation par moments de Laplace annule le moment léger et laisse un
+terme lourd négatif.
+Le résultat \lean{schwinger_biharmonic_not_linear_reflection_positive} concerne cette
+covariance scalaire. Les représentations positives finies et les représentations
+continues définies dans les signatures sont aussi exclues.
+Une séparation cinématique de seuils ne prouve pas l'unitarité.
+Le résultat ne s'étend pas à tous les propagateurs non locaux ou à toute théorie
+d'ordre quatre.
+
+\section{Certification : périmètre et audit}
+Les modules \lean{EDP079Unifie.lean}, \lean{EDP079CubicBeamFamilyBP10.lean} et
+\lean{EDP079GalacticScalingP10.lean} contiennent respectivement 85, 21 et 27 théorèmes.
+Le 13 décembre 2026, \texttt{\#print axioms} a vérifié ces 133 théorèmes et les deux
+alias maîtres A/B : 135 déclarations, dont l'union de dépendances est exactement
+\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}.
+Aucun axiome ad hoc ni \lean{sorryAx} n'apparaît dans cette fermeture.
+
+\textbf{L'intégralité des 142 fichiers Lean propres du dépôt, sans exception,
+est contrôlée : aucun \lean{sorry}, aucune déclaration \lean{axiom} utilisateur
+et aucune dépendance axiomatique non standard.}
+Le contrôle textuel inclut commentaires et chaînes et complète l'audit du noyau.
+Les dépendances tierces de \lean{vendor} et les téléchargements et produits
+générés de \lean{.lake} ne sont pas des sources propres du dépôt.
+
+L'ancien agrégat \lean{MCDS_Complet.lean}, mêlant copies redondantes et
+documentation Markdown non compilable, est remplacé par un point d'entrée
+important \lean{MCDS}. Le module historique
+\lean{_archive_SCI_Core/loi_079.lean} importe sa version certifiée ; son README
+est correctement classé en \lean{.md}. Les sources annexes sont incluses dans
+la cible par défaut \lean{Publication}. Le petit énoncé d'exponentielle conserve
+son nom historique mais appelle directement une preuve Mathlib au lieu
+de l'import global d'une tactique tierce.
+
+Après nettoyage de publication, \textbf{l'intégralité des sources Lean propres
+compile sans aucun \lean{sorry} ni axiome non standard}.
+\lean{lake --wfail build} réussit avec \textbf{18\,461 tâches et zéro avertissement}.
+L'audit intégral porte sur \textbf{16\,323 déclarations} des modules propres
+importés, y compris privées et générées ; l'union exacte de leurs dépendances
+est \lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}.
+Il étend l'audit initial des 135 déclarations de synthèse.
+Les nombres flottants de la partie suivante ne sont pas certifiés par Lean.
+
+\part{Applications exploratoires aux structures galactiques et cosmologiques}
+\noindent\exploratoire
+\section{Conventions numériques et deux fermetures distinctes}
+Les cinq benchmarks sont répartis sur quatre modules Python, le module radial
+contenant seuil et RAR. On choisit $a_0=1,2\times10^{-10}\ {\rm m\,s^{-2}}$,
+$G=4,30091\times10^{-6}\ {\rm kpc}\,({\rm km\,s^{-1}})^2M_\odot^{-1}$ et
+$1\ {\rm kpc}=3,085677581491367\times10^{19}\ {\rm m}$.
+Ces normalisations ne sont pas déduites des preuves.
+Nous distinguons l'amplitude $W=2\nu/(1+\nu^2)$ et le gain de puissance
+$A=W^2=4\nu^2/(1+\nu^2)^2$. Avec $\nu_c=1,\kappa=1$ :
+\begin{align}
+\nu\text{ fixé}:&\quad g_{\rm vac}=\kappa A(\nu)\sqrt{a_0g_{\rm bar}},\\
+\text{sélection d'échelle}:&\quad \nu_{\rm eff}=\sqrt{g_{\rm bar}/a_0},
+\quad g_{\rm vac}=\kappa W(\nu_{\rm eff})\sqrt{a_0g_{\rm bar}}.
+\end{align}
+Dans les deux cas $g_{\rm tot}=g_{\rm bar}+g_{\rm vac}$.
+La première fermeture implique asymptotiquement
+$v_{\rm flat}^4=(\kappa A)^2GM_ba_0$ pour une masse isolée.
+La seconde donne $g_{\rm vac}/g_{\rm bar}=2\kappa/(1+g_{\rm bar}/a_0)$
+et une vitesse asymptotique en $r^{-1/2}$, sans plateau.
+Il serait incorrect de combiner ces asymptotes. Les accélérations baryoniques
+négatives sont rejetées par le modèle à racine réelle.
+
+\section{Benchmark 1 : seuil monopolaire de masse}
+\noindent\exploratoire
+\par Le calcul suppose toute la masse enfermée dans $R$, avec $g_{\rm bar}=GM_b/R^2$,
+sur 500 masses logarithmiques entre $10^6$ et $10^{11}M_\odot$ pour la planche.
+Le seuil inférieur est $M_{\rm crit}$ ;
+le supérieur est $(\sqrt2+1)^2a_0R^2/G$. Le proxy apparent vérifie
+\begin{equation}
+M_{\rm dyn}=R^2g_{\rm tot}/G,\qquad
+M_{\rm dyn}/M_b=1+\frac2{1+GM_b/(a_0R^2)}.
+\end{equation}
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$R$ (kpc) & $M_{\rm crit}$ ($M_\odot$) & Seuil supérieur ($M_\odot$)\\
+\midrule
+0,5 & $3,69283646\,10^7$ & $1,25447733\,10^9$\\
+1 & $1,47713458\,10^8$ & $5,01790930\,10^9$\\
+10 & $1,47713458\,10^{10}$ & $5,01790930\,10^{11}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Objet & $M_b/M_\odot$ & $R$ (kpc) & $\nu_{\rm eff}$ & $W$ & $M_{\rm dyn}/M_b$\\
+\midrule
+Naine & $10^6$ & 0,5 & 0,06816 & 0,13569 & 2,99075\\
+Naine & $10^6$ & 1 & 0,03408 & 0,06808 & 2,99768\\
+Spirale & $10^{11}$ & 10 & 1,07774 & 0,99720 & 1,92527\\
+\bottomrule
+\end{tabular}
+\end{center}
+Le rapport tend vers 3, non vers 1, à faible masse à rayon fixé.
+Le seuil dépend de $R^2$. Aucune relation masse--rayon observée, abondance de halos,
+formation ou destruction de satellites n'est calculée.
+Ce benchmark ne résout pas le problème des satellites manquants.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{MCDS/MCDS_Missing_Satellites_Threshold_300dpi.png}
+\caption{\exploratoire. Seuils et rapport apparent du proxy monopolaire,
+sans prédiction de formation des sous-halos. Planche 300 DPI.}
+\label{fig:threshold}
+\end{figure}
+
+\section{Benchmark 2 : condensation angulaire et géométrie 3D}
+\noindent\exploratoire
+\par Les 24 modes $Y_{\ell m}$, $1\le\ell\le4$, ont $E_i(0)=1/24$.
+Il s'agit d'une forme normale du premier ordre, non d'une discrétisation certifiée
+de l'EDP sur la sphère. Pour $s_i=\ell_i(\ell_i+1)$ et $b_i=1$ seulement sur
+$(4,\pm4)$,
+\begin{align}
+d_i&=0,5+0,02\nu s_i,\quad
+P_i=30\max(A(\nu)-1/2,0)b_i,\quad B_i=(d_i+1)/24,\\
+\dot E_i&=2[(P_i-d_i-\sum_jE_j)E_i+B_i],\quad
+\varphi_i(t)=-(0,02s_i^2+0,5m_i)t.
+\end{align}
+L'intégration utilise DOP853, $T=20$, 301 instants et tolérances relative $10^{-9}$,
+absolue $10^{-11}$. L'axe et le pompage sont imposés ; le bain rend l'équipartition
+stationnaire hors pompage.
+Pour le mélange incohérent $\rho_\Omega=\sum_iE_i|Y_i|^2/\sum_iE_i$,
+\begin{align}
+q_{\ell m}&=\frac{(\ell+1)^2-m^2}{(2\ell+1)(2\ell+3)}
++\frac{\ell^2-m^2}{(2\ell-1)(2\ell+1)},\\
+\langle z^2\rangle&=\frac{\sum_iq_iE_i}{\sum_iE_i},\qquad
+c/a=\sqrt{\frac{2\langle z^2\rangle}{1-\langle z^2\rangle}} .
+\end{align}
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$\nu$ & $D_{\rm eff}(T)$ & Fraction $(4,\pm4)$ & $c/a$\\
+\midrule
+0,1 & 24,000000 & 0,083333 & 1,000000\\
+0,5 & 2,469069 & 0,899502 & 0,516169\\
+1 & 2,030708 & 0,992408 & 0,452663\\
+2 & 2,780853 & 0,846794 & 0,550776\\
+5 & 24,000000 & 0,083333 & 1,000000\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Le critère $c/a<0,25$ n'est pas atteint.}
+Une paire pure donne $c/a=1/\sqrt5=0,447214\ldots$.
+Un contrôle spectral non certifié Lean donne $c/a\ge2-\sqrt3=0,267949\ldots$
+pour les seconds moments autour du centre sur la sphère unité et les superpositions
+ou mélanges tronqués à $1\le\ell\le4$ ; ce n'est pas une impossibilité astrophysique générale.
+Les nuages illustrés ont 500 points, graines 10 et 11, avec inversion d'une
+distribution cumulée sur 4\,097 points en $z$.
+Les phases ne modifient pas le mélange incohérent. Aucune orbite, vitesse,
+corotation ou orientation spontanée n'est démontrée \cite{pawlowski}.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{MCDS/MCDS_Satellite_Planes_3D_300dpi.png}
+\caption{\exploratoire. Nuages angulaires, dimension effective et aplatissement :
+condensation spectrale sans plan suffisamment mince. Planche 300 DPI.}
+\label{fig:planes}
+\end{figure}
+
+\section{Benchmark 3 : RAR de vingt disques synthétiques}
+\noindent\exploratoire
+\par Pour le disque mince exponentiel,
+\begin{align}
+\Sigma(R)&=\frac{M_b}{2\pi R_d^2}e^{-R/R_d},\\
+v_N^2(R)&=\frac{2GM_b}{R_d}y^2[I_0(y)K_0(y)-I_1(y)K_1(y)],
+\quad y=R/(2R_d).
+\end{align}
+Les fonctions de Bessel sont exponentiellement compensées.
+Vingt masses logarithmiques couvrent $10^7$--$10^{11}M_\odot$ ;
+vingt échelles logarithmiques couvrent 0,5--5 kpc avec permutation $j\mapsto7j\bmod20$.
+Chaque disque a 200 rayons uniformes de 0,1 à 50 kpc.
+À $\nu=\kappa=1$, $g_{\rm obs}=g_{\rm bar}+\sqrt{a_0g_{\rm bar}}$.
+On compare à la fonction empirique \cite{rar}
+\begin{equation}
+g_{\rm ref}=\frac{g_{\rm bar}}{1-e^{-\sqrt{g_{\rm bar}/a_0}}},
+\qquad r_i=\log_{10}(g_{{\rm obs},i}/g_{{\rm ref},i}).
+\end{equation}
+Les 4\,000 points couvrent $g_{\rm bar}$ de $5,578\,10^{-16}$ à
+$2,287\,10^{-9}\ {\rm m\,s^{-2}}$.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Diagnostic & Valeur (dex sauf indication)\\
+\midrule
+Moyenne & $+0,02337748$\\
+Écart-type population centré & 0,02740804\\
+RMS autour de zéro & 0,03602370\\
+Maximum absolu sur les points & 0,11341594\\
+Maximum entre les courbes & 0,11341707\\
+Accélération au maximum (m/s$^2$) & $3,85903692\,10^{-10}$\\
+Écart relatif correspondant & environ 29,84 \%\\
+\bottomrule
+\end{tabular}
+\end{center}
+Le maximum continu est recherché avec \lean{minimize_scalar} dans le logarithme
+de l'accélération, avec comparaison aux extrémités.
+La faible dispersion résulte de la fermeture commune ; elle n'est pas intrinsèque.
+Elle mesure une différence systématique de fonctions pondérée par le maillage.
+Aucun catalogue SPARC, bruit, dispersion de population ou ajustement observationnel n'est utilisé.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{MCDS/MCDS_RAR_Universal_300dpi.png}
+\caption{\exploratoire. Vingt disques synthétiques et histogramme des résidus :
+comparaison de fonctions, non de données SPARC. Planche 300 DPI.}
+\label{fig:rar}
+\end{figure}
+
+\section{Benchmark 4 : croissance précoce à saturation prescrite}
+\noindent\exploratoire
+\par Le fond plat a
+$E(z)=\sqrt{\Omega_r(1+z)^4+\Omega_m(1+z)^3+\Omega_\Lambda}$,
+$H_0=67,4\ {\rm km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m=0,315$,
+$\Omega_r=9,2\,10^{-5}$ et $\Omega_\Lambda=1-\Omega_m-\Omega_r$.
+Pour $a=(1+z)^{-1}$,
+\begin{equation}
+t(a)=H_0^{-1}\int_0^a
+\frac{x\,dx}{\sqrt{\Omega_r+\Omega_mx+\Omega_\Lambda x^4}} .
+\end{equation}
+$H_0$ est converti en Myr$^{-1}$ ; la quadrature a des tolérances absolue
+$10^{-12}$ et relative $10^{-10}$.
+Sur $1100\ge z\ge6$, $\delta_0=10^{-4}$,
+$\delta_{\rm lin}(z)=\delta_0(1101)/(1+z)$ et
+\begin{equation}
+\dot\delta=[H(t)+\Gamma A(\nu)]\delta(1-\delta^2/\delta_{\rm sat}^2),
+\quad\Gamma=0,016\ {\rm Myr}^{-1},\quad\delta_{\rm sat}=2.
+\end{equation}
+À $\nu$ fixé, la solution analytique stable est
+\begin{equation}
+\delta=\frac{\delta_{\rm sat}}
+{\sqrt{1+[(\delta_{\rm sat}/\delta_0)^2-1]e^{-2Q}}},
+\quad Q=\log\frac{1101}{1+z}+\Gamma A(\nu)[t(z)-t(1100)] .
+\end{equation}
+Le seuil proxy $\delta=1$ est cherché par \lean{brentq}, tolérance $10^{-10}$
+en redshift. L'historique a 400 points logarithmiques en $1+z$.
+\begin{center}
+\small
+\begin{tabular}{p{0.53\linewidth}p{0.38\linewidth}}
+\toprule
+Diagnostic & Résultat\\
+\midrule
+Âges à $z=1100;15;12;6$ (Myr) & 0,36554 ; 267,507 ; 365,654 ; 926,788\\
+Témoin à $z=8;7;6$ & 0,01223 ; 0,01376 ; 0,01573\\
+Franchissement actif à $\nu=1$ & $z=13,387501$, $t=313,900986$ Myr\\
+Franchissement à $\nu=\sqrt2\pm1$ & $z=8,599734$, $t=576,858368$ Myr\\
+Franchissement à $\nu=3$ & $z=6,934311$, $t=767,970367$ Myr\\
+Actif à $\nu=1,z=6$ & environ 1,999999998\\
+Avance exacte sur le témoin & indéfinie sur l'intervalle\\
+Borne si le témoin franchit plus tard & $\Delta t>612,886985$ Myr à $\nu=1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+$\Gamma$ est choisi pour placer le franchissement vers $z\simeq13$, non prédit.
+La saturation est asymptotique et le seuil n'est pas une virialisation démontrée.
+Le témoin n'atteint pas 1 avant $z=6$ ; aucune formation à $z=7$--8 ne peut lui
+être attribuée. Le franchissement à $\nu=3$ montre que la demi-puissance
+n'est pas un interrupteur. Ce calcul ne réfute pas $\Lambda$CDM et ne valide
+aucune galaxie JWST \cite{jwst}. Spectre primordial, fluctuations rares,
+fonction de transfert, physique baryonique et sélection observationnelle sont absents.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{MCDS/MCDS_JWST_Early_Growth_300dpi.png}
+\caption{\exploratoire. Croissance synthétique et borne conditionnelle d'avance,
+non une mesure de formation galactique. Planche 300 DPI.}
+\label{fig:growth}
+\end{figure}
+
+\section{Benchmark 5 : raccord phénoménologique d'expansion}
+\noindent\exploratoire
+\par Dans le même fond, on pose
+\begin{align}
+\nu(z)&=\nu_0(1+z)^\beta,\quad\nu_0=\beta=1,\\
+\eta&=\frac{(73/67,4)^2-1}{W(\nu_0)}=0,1730753991\ldots,\\
+H_{\rm eff}(z)&=67,4\,E(z)\sqrt{1+\eta W(\nu(z))}.
+\end{align}
+Le calibrage impose $H_{\rm eff}(0)=73,0$, soit $+8,308605\%$.
+67,4 et 73,0 sont des références arrondies motivées par la littérature
+\cite{planck,riess}, non une analyse statistique actuelle.
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$z$ & $\nu$ & $W$ & $H_{\rm eff}/E$ & $H_{\rm eff}/(1+z)$\\
+\midrule
+0 & 1 & 1 & 73,000000 & 73,000000\\
+1 & 2 & 0,800000 & 71,914894 & 64,386726\\
+$\sqrt2$ & $\sqrt2+1$ & 0,707107 & 71,405291 & 66,927945\\
+2 & 3 & 0,600000 & 70,813163 & 71,585379\\
+10 & 11 & 0,180328 & 68,443707 & 127,712956\\
+1100 & 1101 & 0,00181653 & 67,410594 & 1\,443,181152\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Les deux dernières colonnes sont en km/s/Mpc.
+L'entrée tardive dans la bande est à $z=\sqrt2\simeq1,414214$.
+À $z=1100$, la normalisation dépasse 67,4 de 0,010594 km/s/Mpc ;
+l'extinction n'est exacte qu'à la limite.
+Le taux physique est alors environ $1,589\,10^6$ km/s/Mpc, non 67,4.
+La planche a 800 points uniformes en $\log(1+z)$.
+$H_{\rm eff}/E$ est une normalisation de modèle, pas un $H_0$ inféré à chaque redshift.
+Conservation de source effective, distances, perturbations, CMB, BAO et supernovae
+ne sont pas ajustés. La tension de Hubble n'est donc pas résolue.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{MCDS/MCDS_Hubble_Tension_300dpi.png}
+\caption{\exploratoire. Fenêtre et expansion calibrées ;
+la normalisation de l'encart n'est pas un $H_0$ inféré. Planche 300 DPI.}
+\label{fig:hubble}
+\end{figure}
+
+\section{Discussion et conclusions}
+Le seuil de masse est un proxy, sans abondance ni non-formation de sous-halos.
+La condensation angulaire ne produit pas un plan $c/a<0,25$ ni une corotation.
+La RAR mesure des différences de fonctions, non une dispersion intrinsèque.
+La croissance fournit un seuil à taux choisi, sans avance exacte ni validation JWST.
+Le raccord d'expansion est calibré, non une résolution observationnelle de tension.
+
+La contribution mathématique est un ensemble de preuves conditionnelles traçables,
+avec constantes explicites et obstacle de positivité de réflexion conservé.
+La contribution numérique est une batterie de tests de fermetures synthétiques.
+Un mécanisme cosmologique dérivé, une fermeture énergétique auto-cohérente
+et des confrontations indépendantes aux données restent nécessaires.
+Aucun des cinq problèmes observationnels n'est déclaré résolu.
+
+\section{Reproductibilité et archivage logiciel}
+\subsection{Versions, preuves et tests}
+Environnement vérifié : Lean 4.36.0-rc2 et Mathlib v4.36.0-rc2 ;
+Python 3.11.9 ; NumPy 2.4.6 ; SciPy 1.17.1 ; Matplotlib 3.11.1 ;
+pytest 9.2.0 ; Pillow 12.2.0.
+Le toolchain et le manifeste Lake du commit fixé spécifient les dépendances formelles.
+Depuis la racine d'une copie de l'archive :
+\begin{verbatim}
+lake --wfail build
+python -m pytest -q MCDS
+\end{verbatim}
+La suite a été réexécutée pour le manuscrit : \textbf{115 tests et 4 sous-tests
+réussis}, avec un avertissement externe de dépréciation du plugin \lean{anyio}.
+Deux nouveaux contrôles vérifient l'absence textuelle d'admissions et la
+couverture de toutes les sources propres par les imports de l'audit.
+Ces tests ne valident pas les observations.
+Un audit sans nouveau fichier Lean peut être exécuté en PowerShell :
+\begin{verbatim}
+@'
+import MCDS.EDP079Unifie
+#print axioms MCDS.EDP079Unifie.universal_spectral_dissipation_theorem
+#print axioms EDP079.edp079_galactic_window_half_power_iff
+#print axioms EDP079.edp079_galactic_mass_nu_lt_iff
+#print axioms EDP079.edp079_planar_spectral_dimension_high_fraction
+#print axioms EDP079.edp079_rar_asymptotic_error_bounds
+#print axioms EDP079.edp079_faster_exponential_amplification
+#print axioms EDP079.edp079_hubble_shift_tendsto_zero
+'@ | lake env lean --stdin
+\end{verbatim}
+Pour les 135 contrôles, énumérer les 133 déclarations \lean{theorem} des trois
+modules avec noms qualifiés, puis les deux alias maîtres A/B.
+L'audit intégral persistant \lean{PublicationAudit.lean}, exécuté par
+\lean{lake --wfail build}, parcourt les déclarations propres, y compris privées
+et générées, et rejette toute dépendance hors des trois axiomes standards.
+\lean{MCDS/test_lean_publication_integrity.py} vérifie que chaque source propre
+est atteinte par ses imports ; \lean{lakefile.lean} est compilé par Lake.
+
+\subsection{Régénération des figures}
+Dans une copie de travail, ces commandes régénèrent les figures et peuvent
+remplacer les PNG de cette copie :
+\begin{verbatim}
+python MCDS\mcds_galactic_rotation_sim.py
+python MCDS\mcds_satellite_planes_3d_sim.py
+python MCDS\mcds_jwst_early_growth_sim.py
+python MCDS\mcds_hubble_tension_sim.py
+\end{verbatim}
+Le premier module produit plusieurs planches radiales.
+Les cinq planches principales sont les figures \ref{fig:threshold}--\ref{fig:hubble}.
+Toutes déclarent 300 DPI (environ 299,9994 dans les métadonnées PNG, par conversion
+en pixels par mètre). Leurs octets sont figés au commit de référence ; une autre
+version graphique peut changer les octets sans changer les nombres.
+Calculs et figures restent exploratoires.
+
+\subsection{Publication Zenodo v2 et préparation HAL}
+Le présent LaTeX et \lean{MANUSCRIT_MCDS_EDP079_HAL_ZENODO.md} sont deux formes
+du manuscrit. Fournir les cinq PNG avec les chemins relatifs indiqués.
+Sur une machine équipée, compiler deux fois :
+\begin{verbatim}
+pdflatex -interaction=nonstopmode -halt-on-error manuscrit_mcds_edp079.tex
+\end{verbatim}
+Aucun moteur LaTeX n'est disponible sur la machine de préparation :
+la vérification syntaxique statique remplace la compilation et aucun PDF compilé
+n'est revendiqué. Un contrôle visuel du PDF final reste nécessaire.
+
+Sur HAL, déposer le PDF final comme prépublication, avec titre, résumé français,
+abstract anglais, mots-clés et auteur, selon les champs du portail.
+Joindre ou relier les sources et l'archive quand c'est permis.
+Acceptation et date de dépôt relèvent de HAL.
+La publication logicielle
+\href{https://doi.org/10.5281/zenodo.25150208}{Zenodo v2, DOI 10.5281/zenodo.25150208}
+est disponible depuis le 13 décembre 2026.
+\lean{.zenodo.json} décrit l'instantané local associé comme
+\lean{software}, à accès ouvert, sous CC-BY-4.0, version \versionlogicielle.
+Il relie cet instantané au DOI publié.
+
+\textbf{Les tags locaux \lean{v2.0-edp079-certified-bridge} et
+\lean{v2.1-edp079-cosmological-benchmarks} restent intacts.}
+Le nouveau tag annoté \versionlogicielle{} fige le nettoyage de publication
+et les manuscrits synchronisés. Il ne désigne pas une copie octet pour octet
+des fichiers déposés : la notice Zenodo v2 mentionne 113 tests, contre
+115 tests locaux après ajout de deux gardes de publication.
+Aucun fichier distant n'est remplacé ; cette synchronisation n'effectue
+aucun nouveau dépôt ni push.
+Une éventuelle future release archivée automatiquement suppose
+l'intégration GitHub--Zenodo activée et les métadonnées dans son commit \cite{zenodo}.
+Le manuscrit peut aussi faire l'objet d'un dépôt HAL distinct.
+La licence proposée couvre les contenus originaux désignés pour le dépôt ;
+les tiers conservent leurs licences. Contrôler les droits de l'archive complète
+avant publication et exclure caches, produits de compilation et fichiers historiques
+non nécessaires.
+
+\section{Déclarations}
+Moïse DANIEL, Chercheur indépendant --- Cadre Unifié Structurel CSU/MCDS,
+assume la responsabilité du contenu final et des interprétations.
+La publication logicielle Zenodo v2 est accessible par son DOI ;
+le nettoyage enrichi est identifié séparément par le tag local \versionlogicielle.
+Les données sont synthétiques, sans catalogue observationnel importé.
+Une assistance d'IA a contribué à la préparation logicielle et rédactionnelle ;
+elle n'est ni un auteur scientifique ni un garant des interprétations.
+Il s'agit d'une prépublication non évaluée par les pairs ;
+preuves et tests ne remplacent pas la validation physique.
+
+\begin{thebibliography}{8}
+\bibitem{lean}
+L. de Moura et S. Ullrich, \emph{The Lean 4 Theorem Prover and Programming Language},
+CADE 28, 2021. \url{https://doi.org/10.1007/978-3-030-79876-5_37}.
+\bibitem{mathlib}
+The mathlib Community, \emph{The Lean Mathematical Library}, CPP 2020.
+\url{https://doi.org/10.1145/3372885.3373824}.
+\bibitem{rar}
+S. S. McGaugh, F. Lelli et J. M. Schombert,
+\emph{Radial Acceleration Relation in Rotationally Supported Galaxies},
+Phys. Rev. Lett. 117, 201101, 2016.
+\url{https://doi.org/10.1103/PhysRevLett.117.201101}.
+\bibitem{planck}
+Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters},
+Astron. Astrophys. 641, A6, 2020.
+\url{https://doi.org/10.1051/0004-6361/201833910}.
+\bibitem{pawlowski}
+M. S. Pawlowski, \emph{The Planes of Satellite Galaxies Problem, Suggested Solutions,
+and Open Questions}, Mod. Phys. Lett. A, 2018.
+\url{https://doi.org/10.1142/S0217732318300045}.
+\bibitem{jwst}
+E. Curtis-Lake et al., \emph{Spectroscopic confirmation of four metal-poor galaxies
+at z=10.3--13.2}, Nature Astronomy, 2023.
+\url{https://arxiv.org/abs/2212.04568}.
+\bibitem{riess}
+A. G. Riess et al., \emph{A Comprehensive Measurement of the Local Value of the
+Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope
+and the SH0ES Team}, 2022. \url{https://arxiv.org/abs/2112.04510}.
+\bibitem{zenodo}
+Zenodo, \emph{Add metadata to your GitHub repository release}, documentation officielle.
+\url{https://github.com/zenodo/developers.zenodo.org/blob/master/source/includes/github/_root.md}.
+\end{thebibliography}
+
+\appendix
+\section{Traçabilité des résultats centraux}
+Les modules formels de référence sont
+\lean{MCDS/EDP079Unifie.lean},
+\lean{MCDS/EDP079CubicBeamFamilyBP10.lean} et
+\lean{MCDS/EDP079GalacticScalingP10.lean}.
+Les identifiants suivants rendent les résultats directement localisables :
+\begin{itemize}
+\item invariant et transfert :
+\lean{MCDS.EDP079Unifie.universal_spectral_dissipation_theorem} ;
+\lean{MCDS.EDP079Unifie.canonical_invariant_transfer_across_pdes} ;
+\lean{MCDS.EDP079Unifie.ultimate_active_vacuum_spectral_unification} ;
+\item famille B :
+\lean{EDP079.edp079_cubic_beam_forceB_is_potential_derivative} ;
+\lean{EDP079.edp079_cubic_beam_forceB_virial_eq_four_potential} ;
+\lean{EDP079.edp079_cubic_beam_energyB_uniform_bounds_from_initial_energy} ;
+\lean{EDP079.edp079_cubic_beam_acceleration_curvature_dual_uniform_L2_from_initial_energy} ;
+\item induration et pente :
+\lean{EDP079.edp079_galactic_induration_integral_le_of_mechanical_energy_bound} ;
+\lean{EDP079.edp079_galactic_slope_bounds_of_bending_energy} ;
+\item fenêtre, masse, dimension :
+\lean{EDP079.edp079_galactic_window_half_power_iff} ;
+\lean{EDP079.edp079_galactic_mass_nu_lt_iff} ;
+\lean{EDP079.edp079_planar_spectral_dimension_formula} ;
+\item accélération, temps, expansion :
+\lean{EDP079.edp079_rar_asymptotic_error_bounds} ;
+\lean{EDP079.edp079_faster_exponential_amplification} ;
+\lean{EDP079.edp079_hubble_shift_tendsto_zero} ;
+\item obstacle :
+\lean{MCDS.EDP079Unifie.schwinger_biharmonic_not_linear_reflection_positive}.
+\end{itemize}
+Les benchmarks 1 et 3 sont dans \lean{MCDS/mcds_galactic_rotation_sim.py},
+le 2 dans \lean{MCDS/mcds_satellite_planes_3d_sim.py},
+le 4 dans \lean{MCDS/mcds_jwst_early_growth_sim.py},
+et le 5 dans \lean{MCDS/mcds_hubble_tension_sim.py}, avec leurs tests correspondants.
+La note \lean{NOTE_THEORIQUE_MCDS_VIDE_ACTIF.md} conserve des expériences radiales
+complémentaires, notamment Renzo et la sélection d'échelle ;
+elles ne forment pas un sixième benchmark du manuscrit.
+\end{document}

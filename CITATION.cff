@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "MCDS_Lean: Ab Initio Electroweak Boltzmann Freeze, LISA Gravitational Waves & Joint Multi-Probe Bayesian Verification (v5.3.0)"
+version: "5.3.0"
+date-released: "2026-12-15"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "DANIEL"
+    given-names: "Moïse"
+    affiliation: "Independent Researcher — Cadre Unifié Structurel CSU/MCDS"
+doi: "10.5281/zenodo.25206930"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "LUSE"
+  - "Baryogenesis BARM"
+  - "Topological Solitons"
+  - "Induration Screening"
+  - "Prebiotic Homochirality"
+  - "JWST Extended Disks"
+  - "LISA Gravitational Waves"
+  - "Kerr-MCDS"
+  - "EDP 079"

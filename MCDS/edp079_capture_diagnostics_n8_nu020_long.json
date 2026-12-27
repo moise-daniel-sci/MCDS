@@ -1,0 +1,86 @@
+{
+  "experiment": "diagnostics",
+  "modes": 8,
+  "quadrature": 100,
+  "kappa": 6500.0,
+  "duration": 180.0,
+  "requested_sample_step": 0.0001,
+  "rtol": 1e-06,
+  "amplitude": 0.008,
+  "probe_x": 0.37,
+  "tail_fraction": 0.16666666666666666,
+  "runs": [
+    {
+      "nu": 0.2,
+      "initial_condition": "eigenmode",
+      "nfev": 4220327,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 409.23591423905515,
+      "tail_means": [
+        2.0281686163125356,
+        0.8319223403131385,
+        255.1715460479735
+      ],
+      "coarsened_tail_means": [
+        2.0281686209454395,
+        0.8319223435781705,
+        255.17153644795746
+      ],
+      "sampling_difference": [
+        4.6329038383419174e-09,
+        3.2650320225258156e-09,
+        9.600016028343816e-06
+      ],
+      "largest_eigenvalue_magnitude": 2572.164489174823
+    },
+    {
+      "nu": 0.2,
+      "initial_condition": "multimodal_shock",
+      "nfev": 4328827,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 409.23591423905515,
+      "tail_means": [
+        2.0282583574124264,
+        0.8319757754526417,
+        255.06675384035032
+      ],
+      "coarsened_tail_means": [
+        2.0282583434332446,
+        0.8319757680322534,
+        255.0667658327497
+      ],
+      "sampling_difference": [
+        1.3979181812118213e-08,
+        7.420388303813752e-09,
+        1.1992399379323615e-05
+      ],
+      "largest_eigenvalue_magnitude": 2572.164489174823
+    },
+    {
+      "nu": 0.2,
+      "initial_condition": "high_freq_packet",
+      "nfev": 3099298,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 409.23591423905515,
+      "tail_means": [
+        2.0283733129238004,
+        0.8320155588544504,
+        250.72049009392597
+      ],
+      "coarsened_tail_means": [
+        2.0283733247275966,
+        0.8320155631906855,
+        250.72048873821842
+      ],
+      "sampling_difference": [
+        1.1803796162723756e-08,
+        4.336235037705194e-09,
+        1.3557075533299212e-06
+      ],
+      "largest_eigenvalue_magnitude": 2572.164489174823
+    }
+  ]
+}

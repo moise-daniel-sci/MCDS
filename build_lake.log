@@ -1,0 +1,2046 @@
+﻿Ôä╣ [6172/6465] Replayed MCDS.loi_079
+info: MCDS/loi_079.lean:564:0: 'accelerated_regime_density_incompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:715:0: 'H_eff_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:716:0: 'q_cosmo_at_zero_totalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:717:0: 'omega_eff_at_zero_totalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:718:0: 'q_cosmo_regularized_tendsto_minus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:719:0: 'omega_eff_regularized_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:974:0: 'H_eff_div_tendsto_at_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:975:0: 'continuous_deriv_H_eff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:976:0: 'deriv_H_eff_tendsto_at_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:977:0: 'q_cosmo_regularized_limit_at_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:978:0: 'omega_eff_regularized_limit_at_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1218:0: 'eventually_H_eff_div_ne_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1219:0: 'eventually_H_eff_ne_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1220:0: 'eventually_ne_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1221:0: 'q_cosmo_regularized_eq_q_cosmo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1222:0: 'q_cosmo_regularized_eventually_eq_q_cosmo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1223:0: 'q_cosmo_tendsto_minus_two_at_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1224:0: 'omega_eff_tendsto_neg_five_thirds_at_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1225:0: 'q_cosmo_right_limit_ne_totalized_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1226:0: 'omega_eff_right_limit_ne_totalized_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1312:0: 'Ici_diff_singleton_zero_eq_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1473:0: 'q_cosmo_bounce_extension_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1474:0: 'q_cosmo_bounce_extension_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1475:0: 'Ici_diff_singleton_zero_eq_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1476:0: 'q_cosmo_bounce_extension_continuousWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1477:0: 'omega_eff_bounce_extension_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1478:0: 'omega_eff_bounce_extension_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1479:0: 'omega_eff_bounce_extension_continuousWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1480:0: 'bounce_extensions_equation_of_state_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1481:0: 'bounce_extensions_equation_of_state_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1482:0: 'bounce_extensions_equation_of_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1483:0: 'q_cosmo_extension_ne_totalized_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1484:0: 'omega_eff_extension_ne_totalized_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1702:0: 'tanh_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1703:0: 'hasDerivAt_neg_id_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1704:0: 'hasDerivAt_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1705:0: 'hasDerivAt_exp_neg_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1706:0: 'hasDerivAt_tanh_num_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1707:0: 'hasDerivAt_tanh_den_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1708:0: 'tanh_exp_den_ne_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1709:0: 'hasDerivAt_tanh_exp_formula_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1710:0: 'hasDerivAt_tanh_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1711:0: 'deriv_tanh_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1775:0: 'hasDerivAt_tanh_exp_beta_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:1776:0: 'hasDerivAt_exp_neg_five_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2202:0: 'two_mul_H_eff_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2203:0: 'tanh_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2204:0: 'deriv_tanh_exp_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2205:0: 'hasDerivAt_tanh_exp_beta_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2206:0: 'hasDerivAt_exp_neg_five_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2207:0: 'hasDerivAt_first_product_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2208:0: 'hasDerivAt_second_product_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2209:0: 'hasDerivAt_deriv_H_eff_explicit_zero_phase56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2210:0: 'deriv_deriv_H_eff_explicit_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2211:0: 'deriv_deriv_H_eff_explicit_at_zero_eq_two_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2212:0: 'second_deriv_H_eff_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2213:0: 'second_deriv_H_eff_at_zero_eq_two_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2214:0: 'omega_bounce_linear_coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2215:0: 'q_bounce_linear_coeff_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2216:0: 'omega_bounce_linear_coeff_eq_zero_of_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2217:0: 'q_bounce_linear_coeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2218:0: 'q_bounce_linear_coeff_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2482:0: 'deriv_H_eff_explicit_at_zero_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2483:0: 'hasDerivAt_deriv_H_eff_two_C2_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2484:0: 'deriv_H_eff_slope_tendsto_two_C2_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2485:0: 'deriv_H_eff_minus_linear_tendsto_two_C2_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2486:0: 'deriv_H_eff_minus_linear_original_tendsto_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2487:0: 'deriv_H_eff_first_correction_explicit_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2488:0: 'deriv_H_eff_first_correction_critical_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2489:0: 'second_deriv_H_eff_neg_of_subcritical_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2490:0: 'second_deriv_H_eff_pos_of_supercritical_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2491:0: 'second_deriv_H_eff_eq_zero_critical_phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2618:0: 'hasDerivAt_sq_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2619:0: 'two_mul_ne_zero_of_pos_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2922:0: 'hasDerivAt_H_eff_explicit_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2923:0: 'hasDerivAt_linear_five_V0_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2924:0: 'hasDerivAt_H_eff_remainder_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2925:0: 'hasDerivAt_sq_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2926:0: 'two_mul_ne_zero_of_pos_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2927:0: 'H_eff_remainder_at_zero_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2928:0: 'sq_at_zero_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2929:0: 'H_eff_remainder_tendsto_zero_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2930:0: 'sq_tendsto_zero_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2931:0: 'H_eff_remainder_deriv_ratio_tendsto_C2_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2932:0: 'H_eff_quadratic_remainder_tendsto_C2_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2933:0: 'H_eff_div_first_correction_tendsto_C2_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2934:0: 'H_eff_div_first_correction_explicit_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:2935:0: 'H_eff_div_first_correction_critical_phase58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3275:0: 'q_cosmo_first_order_proxy_identity_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3276:0: 'q_cosmo_first_order_numerator_tendsto_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3277:0: 'q_cosmo_first_order_proxy_tendsto_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3278:0: 'neg_C2_div_five_V0_eq_q_coeff_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3279:0: 'q_cosmo_first_order_proxy_explicit_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3280:0: 'q_cosmo_first_order_proxy_expanded_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3281:0: 'q_cosmo_first_order_proxy_critical_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3282:0: 'q_cosmo_first_order_coeff_pos_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3283:0: 'q_cosmo_first_order_coeff_neg_phase59' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3545:0: 'q_cosmo_first_order_proxy_eq_q_cosmo_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3546:0: 'q_cosmo_first_order_proxy_eventually_eq_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3547:0: 'q_cosmo_first_order_quotient_eventually_eq_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3548:0: 'q_cosmo_first_order_tendsto_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3549:0: 'q_cosmo_first_order_explicit_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3550:0: 'q_cosmo_minus_bounce_value_tendsto_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3551:0: 'q_cosmo_first_order_critical_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3552:0: 'q_cosmo_first_order_coeff_eq_zero_iff_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3553:0: 'q_cosmo_first_order_coeff_pos_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3554:0: 'q_cosmo_first_order_coeff_neg_phase60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3927:0: 'omega_eff_first_order_coeff_pos_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3928:0: 'omega_eff_first_order_coeff_neg_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3932:0: 'omega_eff_plus_five_thirds_eq_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3933:0: 'omega_eff_first_order_quotient_eq_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3934:0: 'omega_eff_first_order_tendsto_two_thirds_q_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3935:0: 'omega_eff_first_order_coeff_eq_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3936:0: 'omega_eff_first_order_tendsto_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3937:0: 'omega_eff_first_order_explicit_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3938:0: 'omega_eff_minus_bounce_value_tendsto_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3939:0: 'omega_eff_first_order_critical_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3940:0: 'omega_q_first_order_coeff_relation_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3941:0: 'omega_eff_first_order_coeff_pos_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:3942:0: 'omega_eff_first_order_coeff_neg_phase61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4484:0: 'H_eff_second_order_remainder_ratio_tendsto_zero_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4485:0: 'H_eff_second_order_remainder_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4486:0: 'q_cosmo_linear_remainder_ratio_tendsto_zero_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4487:0: 'q_cosmo_linear_remainder_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4488:0: 'q_cosmo_linear_remainder_explicit_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4489:0: 'omega_eff_linear_remainder_ratio_tendsto_zero_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4490:0: 'omega_eff_linear_remainder_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4491:0: 'omega_eff_linear_remainder_explicit_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4492:0: 'H_eff_asymptotic_expansion_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4493:0: 'q_cosmo_asymptotic_expansion_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4494:0: 'omega_eff_asymptotic_expansion_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4495:0: 'q_cosmo_critical_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4496:0: 'omega_eff_critical_isLittleO_phase62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4785:0: 'H_eff_C3_intrinsic_eq_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4786:0: 'second_deriv_H_eff_fun_at_zero_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4787:0: 'second_deriv_H_eff_fun_at_zero_eq_two_C2_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4788:0: 'second_deriv_H_eff_fun_zero_critical_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4789:0: 'H_eff_C2_eq_zero_critical_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4790:0: 'second_deriv_representations_agree_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4791:0: 'third_deriv_H_eff_target_eq_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4792:0: 'six_mul_H_eff_C3_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4793:0: 'H_eff_C3_phase63_eq_target_div_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:4794:0: 'H_eff_critical_quadratic_remainder_isLittleO_phase63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5160:0: 'H_eff_right_factor_eq_phase56_form_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5161:0: 'H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5162:0: 'hasDerivAt_H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5163:0: 'deriv_H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5164:0: 'H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5165:0: 'hasDerivAt_H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5166:0: 'deriv_H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5167:0: 'H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5168:0: 'hasDerivAt_H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5169:0: 'deriv_H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5389:0: 'H_eff_eq_left_mul_right_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5390:0: 'H_eff_left_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5391:0: 'hasDerivAt_H_eff_left_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5392:0: 'deriv_H_eff_left_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5393:0: 'H_eff_left_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5394:0: 'hasDerivAt_H_eff_left_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5395:0: 'deriv_H_eff_left_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5396:0: 'H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5397:0: 'hasDerivAt_H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5398:0: 'deriv_H_eff_right_factor_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5399:0: 'H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5400:0: 'hasDerivAt_H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5401:0: 'deriv_H_eff_right_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5402:0: 'H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5403:0: 'hasDerivAt_H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5404:0: 'deriv_H_eff_right_second_deriv_explicit_zero_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5405:0: 'H_eff_product_jet_data_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5406:0: 'H_eff_third_product_jet_eq_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5407:0: 'H_eff_C3_from_product_jet_eq_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5408:0: 'H_eff_third_product_jet_critical_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5409:0: 'H_eff_C3_from_product_jet_critical_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5410:0: 'H_eff_product_jet_data_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5411:0: 'H_eff_third_product_jet_eq_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5412:0: 'H_eff_C3_from_product_jet_eq_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5413:0: 'H_eff_third_product_jet_critical_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:5414:0: 'H_eff_C3_from_product_jet_critical_phase64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6008:0: 'H_eff_left_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6009:0: 'hasDerivAt_H_eff_left_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6010:0: 'deriv_H_eff_left_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6011:0: 'H_eff_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6012:0: 'H_eff_second_deriv_explicit_zero_eq_intrinsic_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6013:0: 'hasDerivAt_H_eff_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6014:0: 'deriv_H_eff_second_deriv_explicit_zero_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6015:0: 'deriv_H_eff_second_deriv_explicit_eq_product_jet_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6016:0: 'deriv_H_eff_second_deriv_explicit_critical_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6017:0: 'third_deriv_H_eff_target_eq_product_jet_of_bridge_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6018:0: 'H_eff_C3_phase63_eq_product_jet_of_bridge_phase65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:6019:0: @[expose] def tanh_exp : ÔäØ ÔåÆ ÔäØ :=
+fun x => (rexp x - rexp (-x)) / (rexp x + rexp (-x))
+info: MCDS/loi_079.lean:7011:0: 'deriv_H_eff_intrinsic_eq_explicit_global_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7012:0: 'second_iterated_deriv_function_eq_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7013:0: 'intrinsic_third_deriv_eq_target_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7014:0: 'H_eff_C3_intrinsic_eq_phase63_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7015:0: 'H_eff_C3_intrinsic_eq_product_jet_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7016:0: 'H_eff_C3_intrinsic_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7017:0: 'H_eff_C3_intrinsic_critical_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7044:0: 'H_eff_second_deriv_leibniz_eq_phase65_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7045:0: 'deriv_H_eff_left_factor_eq_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7046:0: 'deriv_H_eff_left_deriv_explicit_eq_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7047:0: 'deriv_H_eff_right_factor_eq_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7048:0: 'deriv_H_eff_right_deriv_explicit_eq_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7049:0: 'deriv_deriv_H_eff_eq_leibniz_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7050:0: 'deriv_deriv_H_eff_eq_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7051:0: 'H_eff_second_deriv_bridge_proved_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7052:0: 'third_deriv_H_eff_target_eq_product_jet_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7053:0: 'third_deriv_H_eff_target_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7054:0: 'H_eff_C3_phase63_eq_product_jet_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7055:0: 'H_eff_C3_phase63_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7056:0: 'third_deriv_H_eff_target_critical_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7057:0: 'H_eff_C3_phase63_critical_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7058:0: 'H_eff_C3_intrinsic_eq_phase63_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7059:0: 'H_eff_C3_intrinsic_explicit_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7060:0: 'H_eff_C3_intrinsic_critical_phase66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7255:0: 'H_eff_C3_div_V0_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7256:0: 'H_eff_slope_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7257:0: 'H_eff_slope_zero_ne_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7258:0: 'H_eff_C3_div_slope_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7259:0: 'H_eff_kappa3_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7260:0: 'H_eff_kappa3_critical_parameter_independent_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7261:0: 'H_eff_C3_div_V0_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7262:0: 'H_eff_C3_div_slope_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7263:0: 'H_eff_kappa3_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7264:0: 'H_eff_kappa3_critical_parameter_independent_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7531:0: 'H_eff_critical_normal_form_linear_coeff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7532:0: 'H_eff_critical_normal_form_quadratic_coeff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7533:0: 'H_eff_critical_normal_form_cubic_coeff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7534:0: 'H_eff_critical_normal_form_cubic_eq_kappa3_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7694:0: 'H_eff_normalized_cubic_jet_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7695:0: 'H_eff_normalized_cubic_jet_eq_normal_form_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7696:0: 'H_eff_normalized_cubic_jet_parameter_independent_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7697:0: 'H_eff_critical_normal_form_cubic_eq_kappa3_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7698:0: 'H_eff_cubic_jet_critical_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7699:0: 'H_eff_cubic_jet_critical_factorized_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7700:0: 'H_eff_cubic_jet_eq_slope_mul_normal_form_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:7701:0: 'H_eff_cubic_jet_eq_slope_mul_normal_form_fun_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8027:0: 'deriv_H_eff_critical_cubic_normal_form_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8028:0: 'q_cosmo_critical_cubic_jet_exact_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8029:0: 'q_cosmo_critical_cubic_jet_quadratic_ratio_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8030:0: 'q_cosmo_critical_quadratic_coeff_eq_neg_two_kappa3_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8031:0: 'q_cosmo_critical_cubic_jet_extension_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8032:0: 'q_cosmo_critical_cubic_jet_extension_of_ne_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8283:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: MCDS/loi_079.lean:8399:0: 'q_cosmo_critical_quadratic_quotient_decomposition_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8400:0: 'q_cosmo_critical_cubic_bridge_iff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8401:0: 'q_cosmo_critical_cubic_jet_quadratic_limit_iff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8402:0: 'q_cosmo_critical_second_order_bridge_error_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8403:0: 'q_cosmo_critical_second_order_bridge_proxy_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8404:0: 'q_cosmo_quadratic_limit_add_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8405:0: 'q_cosmo_critical_quadratic_limit_of_eventual_decomposition_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8406:0: 'q_cosmo_critical_second_order_tendsto_of_bridge_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8693:0: 'q_cosmo_critical_quadratic_quotient_eventually_decomposition_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8694:0: 'q_cosmo_critical_quadratic_limit_of_bridge_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8695:0: 'q_cosmo_critical_second_order_tendsto_of_total_bridge_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8696:0: 'q_cosmo_critical_quadratic_remainder_property_iff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8697:0: 'q_cosmo_critical_quadratic_expansion_iff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8698:0: 'q_cosmo_critical_second_order_coeff_eq_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8699:0: 'q_cosmo_critical_second_order_coeff_eq_neg_two_kappa3_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8700:0: 'q_cosmo_critical_second_order_coeff_parameter_independent_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8981:0: 'critical_cubic_denominator_tendsto_one_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8982:0: 'critical_cubic_denominator_eventually_ne_zero_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8983:0: 'critical_cubic_rational_tendsto_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8984:0: 'q_cosmo_critical_cubic_jet_quadratic_quotient_eventually_eq_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8985:0: 'q_cosmo_critical_cubic_jet_quadratic_limit_proved_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8986:0: 'q_cosmo_critical_reduced_bridge_iff_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:8987:0: 'q_cosmo_critical_second_order_bridge_of_reduced_bridge_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8988:0: 'q_cosmo_critical_second_order_tendsto_of_reduced_bridge_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:8989:0: 'q_cosmo_critical_second_order_coeff_from_reduced_bridge_phase67' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:15714:0: 'E_model_critical_first_order_certificate_phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:15817:0: 'E_model_linear_coeff_critical_final_phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:15818:0: 'E_model_critical_first_order_certificate_phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:15819:0: 'E_model_critical_slope_tendsto_phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:15820:0: 'E_model_critical_deriv_eq_reduced_coeff_phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17175:0: 'deriv_E_model_eq_explicit_phase70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17176:0: 'deriv_E_model_eventually_eq_explicit_phase70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17177:0: 'second_deriv_E_model_zero_phase70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17178:0: 'second_deriv_E_model_zero_explicit_phase70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17179:0: 'E_model_second_order_certificate_phase70' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17444:0: 'second_deriv_E_model_critical_reduced_phase71' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17445:0: 'E_model_quadratic_coeff_critical_reduced_phase71' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17446:0: 'E_model_critical_second_order_certificate_phase71' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17447:0: 'E_model_critical_local_second_order_data_phase71' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17825:0: 'tanh_exp_sq_lt_one_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17826:0: 'tanh_exp_same_sign_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17827:0: 'critical_linear_denominator_pos_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17828:0: 'critical_linear_numerator_pos_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17829:0: 'E_model_critical_linear_coeff_neg_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17830:0: 'E_model_critical_linear_coeff_ne_zero_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17831:0: 'E_model_critical_deriv_neg_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:17832:0: 'E_model_critical_first_order_sign_certificate_phase72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18003:0: 'edp079_energy_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18004:0: 'edp079_energy_dissipation_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18005:0: 'edp079_dry_friction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18006:0: 'edp079_energy_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18245:0: 'edp079_total_energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18246:0: 'edp079_effective_dissipation_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18247:0: 'edp079_concrete_energy_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18248:0: 'edp079_concrete_dissipation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18249:0: 'edp079_concrete_energy_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18426:0: 'edp079_integrated_balance_of_differential_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18427:0: 'edp079_concrete_balance_of_differential_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18428:0: 'edp079_differential_energy_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18631:0: 'EDP079.ArchitectureA.kineticEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18632:0: 'EDP079.ArchitectureA.potentialEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18633:0: 'EDP079.ArchitectureA.totalEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18634:0: 'EDP079.ArchitectureA.stationary_iff_conservativeForce_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18635:0: 'EDP079.ArchitectureA.origin_is_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18636:0: 'EDP079.ArchitectureA.equationAt_zero_damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18637:0: 'EDP079.ArchitectureA.solution_satisfies_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18638:0: 'EDP079.ArchitectureA.solution_displacement_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18639:0: 'EDP079.ArchitectureA.solution_velocity_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18927:0: 'EDP079.ArchitectureA.hasDerivAt_totalEnergy_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18928:0: 'EDP079.ArchitectureA.differential_energy_identity_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18929:0: 'EDP079.ArchitectureA.differential_energy_nonpos_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:18930:0: 'EDP079.ArchitectureA.differential_energy_eq_zero_B2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37109:0: 'EDP079.edp079GalerkinAVF_firstVariation_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37337:0: 'EDP079.edp079GalerkinAVF_energy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37392:0: 'EDP079.edp079GalerkinAVF_firstVariation_intervalIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37502:0: 'EDP079.edp079DiscreteKineticEnergy_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37503:0: 'EDP079.edp079GalerkinAVF_kinetic_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37684:0: 'EDP079.edp079DiscreteTotalEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37685:0: 'EDP079.edp079GalerkinAVF_totalEnergy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37821:0: 'EDP079.edp079GalerkinAVF_totalEnergy_increment_kinematic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:37983:0: 'EDP079.edp079GalerkinAVF_totalEnergy_increment_dynamic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38199:0: 'EDP079.edp079GalerkinAVF_totalEnergy_increment_explicitAverages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:38352:0: 'EDP079.edp079FullyDiscreteAVF_velocity_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38353:0: 'EDP079.edp079FullyDiscreteAVF_component_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38503:0: 'EDP079.edp079DiscreteRegularizationEnergy_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38504:0: 'EDP079.edp079DiscreteRegularizationEnergy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38505:0: 'EDP079.edp079DiscreteRegularizationEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38636:0: 'EDP079.edp079DiscreteBiharmonic_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38637:0: 'EDP079.edp079DiscreteBiharmonic_pairing_selfAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38638:0: 'EDP079.edp079DiscreteBiharmonic_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:38844:0: 'EDP079.edp079DiscreteRegularizationEnergy_increment_eq_biharmonic_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:38845:0: 'EDP079.edp079DiscreteBiharmonic_work_eq_neg_regularization_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:39114:0: 'EDP079.edp079DiscreteRegularizedTotalEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39115:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39116:0: 'EDP079.edp079DiscreteRegularizedTotalEnergy_nonneg_of_totalEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:39284:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_of_kinematic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:39403:0: 'EDP079.mcds079DiscretePairing_weight_eq_mul_pairing_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39404:0: 'EDP079.mcds079DiscretePairing_one_sub_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39405:0: 'EDP079.mcds079DiscretePairing_weight_eq_one_of_h_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39406:0: 'EDP079.edp079DiscreteConservativePairing_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39407:0: 'EDP079.edp079DiscreteConservativePairing_cancel_of_h_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39617:0: 'EDP079.edp079NormalizedVariationalForce_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39618:0: 'EDP079.mcds079DiscretePairing_inv_smul_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39619:0: 'EDP079.edp079NormalizedVariationalForce_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39620:0: 'EDP079.edp079NormalizedConservativePairing_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39895:0: 'EDP079.edp079NormalizedPhaseField_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39896:0: 'EDP079.edp079NormalizedPhaseField_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39897:0: 'EDP079.edp079NormalizedPhaseField_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39898:0: 'EDP079.EDP079NormalizedAVFEvolutionLaw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:39899:0: 'EDP079.edp079NormalizedAVF_component_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40175:0: 'EDP079.edp079AVFPhasePath_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40176:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40177:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40178:0: 'EDP079.edp079NormalizedAVF_displacement_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40179:0: 'EDP079.edp079NormalizedAVF_velocity_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40442:0: 'EDP079.edp079AVFVelocityPath_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40443:0: 'EDP079.edp079NormalizedAVFVelocityAverage_eq_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40444:0: 'EDP079.edp079NormalizedAVF_kinematic_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40624:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_kinematic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:40650:0: 'EDP079.edp079AVFVelocityPath_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40651:0: 'EDP079.edp079NormalizedAVFVelocityAverage_eq_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40652:0: 'EDP079.edp079NormalizedAVF_kinematic_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:40653:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_of_kinematic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:40654:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_kinematic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:40825:0: 'EDP079.q_cosmo_critical_reduced_bridge_proved_phase67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41098:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41163:0: 'EDP079.supernovaChiSquareFull_diagonal_eq_phase68' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41236:0: 'EDP079.mcds079DiscreteD1Coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41295:0: 'EDP079.mcds079DiscreteD2Coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41331:0: 'EDP079.mcds079DiscretePotentialGradient_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41439:0: 'EDP079.F079Discrete_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41497:0: 'EDP079.edp079NormalizedVariationalForce_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41565:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_intervalIntegrable_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41641:0: 'EDP079.edp079NormalizedAVF_kinematic_midpoint_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41790:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_kinematic_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41794:0: 'EDP079.mcds079DiscreteD1Coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41795:0: 'EDP079.mcds079DiscreteD2Coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41796:0: 'EDP079.mcds079DiscretePotentialGradient_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41797:0: 'EDP079.F079Discrete_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41798:0: 'EDP079.edp079NormalizedVariationalForce_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41799:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41800:0: 'EDP079.edp079NormalizedPhaseField_AVFPath_intervalIntegrable_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41801:0: 'EDP079.edp079NormalizedAVF_kinematic_midpoint_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41802:0: 'EDP079.edp079GalerkinAVF_regularizedTotalEnergy_increment_kinematic_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/loi_079.lean:41849:0: 'EDP079.hasDerivAt_inv_E_model_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41891:0: 'EDP079.inv_E_model_first_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41938:0: 'EDP079.inv_E_model_affine_jet_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:41989:0: 'EDP079.intervalIntegral_remainder_norm_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42085:0: 'EDP079.chi_model_eq_affine_jet_add_integrated_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42192:0: 'EDP079.inv_E_model_remainder_intervalIntegrable_of_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42383:0: 'EDP079.chi_model_second_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42554:0: 'EDP079.luminosityDistance_flat_model_second_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42558:0: 'EDP079.hasDerivAt_inv_E_model_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42559:0: 'EDP079.inv_E_model_first_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42560:0: 'EDP079.inv_E_model_affine_jet_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42561:0: 'EDP079.intervalIntegral_remainder_norm_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42562:0: 'EDP079.chi_model_eq_affine_jet_add_integrated_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42563:0: 'EDP079.inv_E_model_remainder_intervalIntegrable_of_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42564:0: 'EDP079.chi_model_second_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/loi_079.lean:42565:0: 'EDP079.luminosityDistance_flat_model_second_order_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ô£û [6464/6465] Building MCDS.GeometrieEffectiveSystemesDissipatifs (991s)
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Metric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Order.Filter.AtTopBot.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Topology.ClusterPt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Topology.Compactness.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDistance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.InnerProductSpace.Calculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.Convex.Contractible` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Order.Interval.Set.IsoIoo` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Analysis.Normed.Module.Ball.Homeomorph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.Topology.Compactification.OnePoint.Sphere` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MCDS\GeometrieEffectiveSystemesDissipatifs.lean: imports `Mathlib.LinearAlgebra.Projectivization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=C:\MCDS_Lean\.lake\packages\Cli\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\batteries\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\Qq\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\aesop\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\importGraph\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\plausible\.lake\build\lib\lean;C:\MCDS_Lean\vendor\leancert\.lake\build\lib\lean;C:\MCDS_Lean\.lake\packages\mathlib\.lake\build\lib\lean;C:\MCDS_Lean\.lake\build\lib\lean c:\Users\moise.DESKTOP-IUE4QDP\.elan\toolchains\leanprover--lean4---v4.36.0-rc2\bin\lean.exe C:\MCDS_Lean\MCDS\GeometrieEffectiveSystemesDissipatifs.lean -o C:\MCDS_Lean\.lake\build\lib\lean\MCDS\GeometrieEffectiveSystemesDissipatifs.olean -i C:\MCDS_Lean\.lake\build\lib\lean\MCDS\GeometrieEffectiveSystemesDissipatifs.ilean -c C:\MCDS_Lean\.lake\build\ir\MCDS\GeometrieEffectiveSystemesDissipatifs.c --setup C:\MCDS_Lean\.lake\build\ir\MCDS\GeometrieEffectiveSystemesDissipatifs.setup.json --json
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9885:0: 'EDP079.SevenPointExistence.edp079SevenAlignPoly_eq_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9886:0: 'EDP079.SevenPointExistence.edp079SevenNewtonMat_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9887:0: 'EDP079.SevenPointExistence.edp079SevenBox_coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9888:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_center_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9889:0: 'EDP079.InteractionTests.edp079N15Spike_crossEnergy_distance_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9890:0: 'EDP079.InteractionTests.edp079N15Spike_crossEnergy_distance_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9891:0: 'EDP079.InteractionTests.edp079N15Spike_force_additive_distance_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9892:0: 'EDP079.InteractionTests.edp079N15Spike_force_defect_distance_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:9893:0: 'EDP079.SpectralTests.edp079FourPoint_equalEnergy_spectral_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10070:0: 'EffectiveQuotientGeometry.quadraticTransportCost_strictMinimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10071:0: 'EffectiveQuotientGeometry.flatQuotientModel_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10072:0: 'EDP079.edp079IndurationDissipativeAVF_energy_decrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10073:0: 'EDP079.edp079IndurationDissipativeAVF_energy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10074:0: 'EDP079.edp079DissipativeSystemOfSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10102:0: 'EDP079.edp079IndurationFormFactor_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10169:0: 'EDP079.SevenPointExistence.edp079SevenAlignPoly_sub_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10290:0: 'EDP079.oddGluing_nodalEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10291:0: 'EDP079.edp079GluingTower_nodalEntropy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10292:0: 'EDP079.edp079GluingTower_nodalEntropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10335:0: 'EDP079.edp079GluingTower_nodalEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10336:0: 'EDP079.edp079OmegaNodalEntropy_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10383:0: 'EDP079.oddGluing_nodalEntropy_of_energy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10384:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_fixed_align_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10385:0: 'EDP079.SevenPointExistence.edp079SevenPoint_asymmetric_box_exists_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10411:0: 'EDP079.edp079SevenCheckerboard_dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10412:0: 'EDP079.edp079SevenCheckerboard_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10413:0: 'EDP079.edp079SevenCheckerboard_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10483:0: 'EDP079.SevenPointExistence.edp079SevenFirstForce_pos_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10484:0: 'EDP079.SevenPointExistence.edp079SevenAlign_zero_force_eigenstate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10557:0: 'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_align_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10580:0: 'EDP079.SevenPointExistence.edp079SevenFirstForce_eq_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10581:0: 'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10592:0: 'EDP079.edp079_seven_points_checkerboard_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10643:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_sub_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10644:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_dist_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10706:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_contraction_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10707:0: 'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10723:0: 'EDP079.SevenPointExistence.edp079SevenNewtonErrorMatrix_center_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:10997:0: 'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11029:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11030:0: 'EDP079.SevenPointExistence.edp079SevenNewtonStep_fixed_point_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11031:0: 'EDP079.SevenPointExistence.edp079SevenPoint_asymmetric_box_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11169:0: 'EDP079.SevenPointExistence.edp079SevenNewtonErrorMatrix_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11170:0: 'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11308:0: 'EDP079.edp079InformationCost_four_point_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11309:0: 'EDP079.edp079NodalEntropy_smul_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11310:0: 'EDP079.edp079NodalEntropy_radial_no_clausius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11311:0: 'EDP079.edp079TwoSpike_nodalEntropy_separations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11357:0: 'EDP079.oddGluing_nodalModularEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11409:0: 'EDP079.edp079IndurationEnergy_zero_iff_nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11410:0: 'EDP079.edp079IndurationEnergy_zero_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11411:0: 'EDP079.edp079IndurationEnergy_zero_iff_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11452:0: 'EDP079.evenGluing_fourPoint_force_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11453:0: 'EDP079.evenGluing_fourPoint_force_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11509:0: 'EDP079.edp079ForceGraphDistance_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11510:0: 'EDP079.edp079ForceGraphDistance_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11511:0: 'EDP079.edp079ForceGraphDistance_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11512:0: 'EDP079.edp079ForceGraphDistance_zero_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11639:0: 'EDP079.StructuralTests.M1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11640:0: 'EDP079.StructuralTests.T1_radial_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11641:0: 'EDP079.StructuralTests.T1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11642:0: 'EDP079.StructuralTests.C1_checkerboard_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11643:0: 'EDP079.StructuralTests.C1_checkerboard_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11644:0: 'EDP079.StructuralTests.C1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11832:0: 'EDP079.StructuralTests.M1_jacobian_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11833:0: 'EDP079.StructuralTests.M1_seven_jacobian_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11834:0: 'EDP079.StructuralTests.M1_seven_polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11835:0: 'EDP079.StructuralTests.M1_seven_box_jacobian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:11872:0: 'EDP079.StructuralTests.M1_literal_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12061:0: 'EDP079.RelationalHierarchy.edp079JacobianWalk_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12062:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12063:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12064:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12065:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12066:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_zero_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12067:0: 'EDP079.RelationalHierarchy.edp079BinaryDefect_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12068:0: 'EDP079.RelationalHierarchy.edp079TernaryDefect_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12069:0: 'EDP079.RelationalHierarchy.edp079Energy_seven_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12070:0: 'EDP079.RelationalHierarchy.edp079_zero_graph_disconnected_but_binary_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12071:0: 'EDP079.RelationalHierarchy.edp079_ternary_defect_consecutive_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12280:0: 'EDP079.RelationalHierarchy.edp079_quaternary_defect_nonzero_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12281:0: 'EDP079.RelationalHierarchy.edp079_quinary_defect_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12686:0: 'EDP079.RelationalHierarchy.edp079_quinary_defect_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12687:0: 'EDP079.RelationalHierarchy.edp079_higher_order_defects_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12688:0: 'EDP079.RelationalHierarchy.edp079BinaryDefect_eq_zero_of_dist_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12689:0: 'EDP079.RelationalHierarchy.edp079TernaryDefect_eq_zero_of_diameter_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12690:0: 'EDP079.RelationalHierarchy.edp079QuaternaryDefect_eq_zero_of_diameter_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12739:0: 'EDP079.RelationalHierarchy.edp079Cubic_fderiv_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12740:0: 'EDP079.RelationalHierarchy.edp079IndurationForce_fderiv_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12741:0: 'EDP079.RelationalHierarchy.edp079JacobianGraph_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12742:0: 'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12802:0: 'EDP079.RelationalHierarchy.edp079Force_spike_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12803:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_spike_eq_zero_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12804:0: 'EDP079.RelationalHierarchy.edp079JacobianAdj_dist_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12931:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_coordinate_eq_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12932:0: 'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12933:0: 'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_adj_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12934:0: 'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12935:0: 'EDP079.RelationalHierarchy.edp079OddFive_jacobian_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12936:0: 'EDP079.RelationalHierarchy.edp079OddFive_jacobian_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12937:0: 'EDP079.RelationalHierarchy.edp079OddFive_energy_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12938:0: 'EDP079.RelationalHierarchy.edp079SevenSpike_jacobian_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:12939:0: 'EDP079.RelationalHierarchy.edp079SevenSpike_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13113:0: 'EDP079.RelationalHierarchy.edp079Seven_jacobian_entries_34_45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13114:0: 'EDP079.RelationalHierarchy.edp079Seven_jacobian_34_45_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13115:0: 'EDP079.RelationalHierarchy.edp079SevenBox_jacobian_edges_34_45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13116:0: 'EDP079.RelationalHierarchy.edp079Seven_jacobian_chain_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13117:0: 'EDP079.RelationalHierarchy.edp079SevenBox_jacobian_inner_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13118:0: 'EDP079.RelationalHierarchy.edp079OddGluing_jacobian_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13194:0: 'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13195:0: 'EDP079.RelationalHierarchy.edp079OddFive_jacobian_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13196:0: 'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_activates_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13259:0: 'EDP079.RelationalHierarchy.edp079OddFive_scaled_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13260:0: 'EDP079.RelationalHierarchy.edp079OddGluing_four_jacobian_bridge_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13261:0: 'EDP079.RelationalHierarchy.edp079OddGluing_four_jacobian_bridge_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13335:0: 'EDP079.RelationalHierarchy.edp079SevenSpike_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13336:0: 'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13337:0: 'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13546:0: 'EDP079.RelationalHierarchy.edp079FourProjectiveState_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13547:0: 'EDP079.RelationalHierarchy.edp079FiveDirichlet_parametrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13548:0: 'EDP079.RelationalHierarchy.edp079JacobianAdj_absent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13549:0: 'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13550:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13551:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_energy_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13552:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_silent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13553:0: 'EDP079.RelationalHierarchy.edp079Four_inner_wall_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13554:0: 'EDP079.RelationalHierarchy.edp079Four_boundary_polynomial_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13555:0: 'EDP079.RelationalHierarchy.edp079Four_inner_wall_boundary_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13556:0: 'EDP079.RelationalHierarchy.edp079Five_localized_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13782:0: 'EDP079.RelationalHierarchy.edp079FourProjective_inner_jacobian_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13783:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_inner_jacobian_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13784:0: 'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13785:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13786:0: 'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_jacobian_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13787:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_jacobian_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13788:0: 'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13789:0: 'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13790:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13791:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_has_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13792:0: 'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_scaled_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13793:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_scaled_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13794:0: 'EDP079.RelationalHierarchy.edp079FourProjective_affine_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13795:0: 'EDP079.RelationalHierarchy.edp079FourProjective_infinity_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13926:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_eigenvalue_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13927:0: 'EDP079.RelationalHierarchy.edp079OddGluing_force_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13928:0: 'EDP079.RelationalHierarchy.edp079OddGluing_fderiv_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13929:0: 'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_trace_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13930:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_characteristic_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13931:0: 'EDP079.RelationalHierarchy.edp079FiveOddSilent_characteristic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:13932:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14008:0: 'EDP079.RelationalHierarchy.edp079Energy_hessian_eq_force_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14009:0: 'EDP079.RelationalHierarchy.edp079Force_zero_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14010:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_interior_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14031:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_interior_entries_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14095:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_quartic_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14096:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_positive_quadratic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14097:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_negative_quadratic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14098:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_wall_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14099:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_wall_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14138:0: 'EDP079.RelationalHierarchy.edp079Matrix_eigenvalue_iff_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14139:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14140:0: 'EDP079.RelationalHierarchy.edp079FiveOddSilent_positive_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14170:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_eigenspace_smul_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14171:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_spectral_sign_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14210:0: 'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_trace_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14211:0: 'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_spectral_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14240:0: 'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_signature_by_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14293:0: 'EDP079.RelationalHierarchy.edp079Four_graph_wall_not_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14294:0: 'EDP079.RelationalHierarchy.edp079Four_spectral_wall_not_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14370:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_kernel_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14371:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14462:0: 'EDP079.RelationalHierarchy.edp079FourProjective_exact_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14463:0: 'EDP079.RelationalHierarchy.edp079Five_hierarchy_edge_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14506:0: 'EDP079.RelationalHierarchy.edp079FourProjective_boundary_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14537:0: 'EDP079.RelationalHierarchy.edp079FourProjective_distance_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14631:0: 'EDP079.RelationalHierarchy.edp079FiveOpenCell_adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14632:0: 'EDP079.RelationalHierarchy.edp079FiveSilent_nonzero_projective_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14700:0: 'EDP079.RelationalHierarchy.edp079FiveOpenCell_exact_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14732:0: 'EDP079.RelationalHierarchy.edp079FiveOpenCell_diameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14777:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14869:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_noncentral_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14870:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14928:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic12_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14929:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic23_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:14976:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_bzero_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15177:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_azero_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15178:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_aeqb_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15179:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_beqc_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15180:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_b4a_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15181:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conics_b4c_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15321:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_conic_rays_wall_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15355:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_no_conic_on_two_linear_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15400:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15488:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_iff_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15489:0: 'EDP079.RelationalHierarchy.edp079FiveLinearVertex_projectively_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15490:0: 'EDP079.RelationalHierarchy.edp079FiveLinearVertex_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15538:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_unique_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15539:0: 'EDP079.RelationalHierarchy.edp079FiveLinearVertex_scaled_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15627:0: 'EDP079.RelationalHierarchy.edp079FiveConicPolynomial_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15628:0: 'EDP079.RelationalHierarchy.edp079FiveConicGradient_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15629:0: 'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_gradient_not_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15706:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWall_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15707:0: 'EDP079.RelationalHierarchy.edp079FiveConic_common_gradients_not_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15754:0: 'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15755:0: 'EDP079.RelationalHierarchy.edp079FiveConic_common_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15756:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWall_normals_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:15860:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_projectively_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16050:0: 'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16090:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementWall_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16091:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16163:0: 'EDP079.RelationalHierarchy.edp079FiveArrangement_intersection_iff_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16233:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16234:0: 'EDP079.RelationalHierarchy.edp079FiveArrangement_intersection_unique_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16235:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16261:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_multiplicity_histogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16413:0: 'EDP079.RelationalHierarchy.edp079FiveConicParam_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16414:0: 'EDP079.RelationalHierarchy.edp079FiveConic_section_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16415:0: 'EDP079.RelationalHierarchy.edp079FiveConic_chart_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16416:0: 'EDP079.RelationalHierarchy.edp079FiveConicPolynomial_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16417:0: 'EDP079.RelationalHierarchy.edp079FiveConic_nonanchor_unique_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16418:0: 'EDP079.RelationalHierarchy.edp079FiveConicParam_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16419:0: 'EDP079.RelationalHierarchy.edp079FiveConicSectionHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16506:0: 'EDP079.RelationalHierarchy.edp079FiveConicCut_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16507:0: 'EDP079.RelationalHierarchy.edp079FiveConicParam_other_wall_iff_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16508:0: 'EDP079.RelationalHierarchy.edp079FiveConicCut_distinct_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16547:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementWall_has_nonspectral_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16548:0: 'EDP079.RelationalHierarchy.edp079Five_no_common_interior_linear_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16575:0: 'EDP079.RelationalHierarchy.edp079Five_arrangement_free_segment_spectral_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16773:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_spectral_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16774:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_characteristic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16775:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralTrace_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16776:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16777:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_zero_mode_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16778:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_slice_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16779:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralSliceQuartic_strictAnti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16780:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_slice_unique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16781:0: 'EDP079.RelationalHierarchy.edp079Five_stability_segment_avoids_arrangement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16782:0: 'EDP079.RelationalHierarchy.edp079Five_stability_segment_endpoint_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16783:0: 'EDP079.RelationalHierarchy.edp079Five_stability_segment_endpoint_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16848:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16849:0: 'EDP079.RelationalHierarchy.edp079FiveOrderedEigenvalues_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16974:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:16975:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_eq_sign_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17012:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17013:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_two_negative_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17046:0: 'EDP079.edp079DiscreteIndurationEnergy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17047:0: 'EDP079.edp079IndurationDissipativeAVF_self_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17048:0: 'EDP079.edp079IndurationDissipativeAVF_eq_of_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17124:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_force_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17125:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17126:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_equilibrium_signature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17127:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_from_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17128:0: 'EDP079.RelationalHierarchy.edp079Five_stability_segment_nonstationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17289:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17290:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorEnergy_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17291:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_affine_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17292:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_simpson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17293:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVFPotential_has_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17381:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17382:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17383:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVFPotential_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17384:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_interior_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17385:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17442:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_exists_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17443:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeInteriorStep_solves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17444:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeInteriorSystem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17496:0: 'EDP079.edp079FIndurationDirichlet_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17497:0: 'EDP079.edp079IndurationDissipativeAVF_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17603:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorEmbedding_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17604:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorEmbedding_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17605:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_interior_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17606:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17607:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17608:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_unique_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17609:0: 'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_existsUnique_small_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17645:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_existsUnique_small_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17646:0: 'EDP079.RelationalHierarchy.edp079FiveOddSilent_decay_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17714:0: 'EDP079.edp079IndurationDissipativeAVF_amplitude_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17715:0: 'EDP079.edp079Force_eigenray_relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17716:0: 'EDP079.edp079CubicRelaxation_inverse_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17717:0: 'EDP079.edp079AVF_linear_decay_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17718:0: 'EDP079.edp079AVF_linear_decay_factor_abs_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17751:0: 'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_existsUnique_small_effective_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17769:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17806:0: 'EDP079.oddGluing_dissipative_existsUnique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17829:0: 'EDP079.RelationalHierarchy.edp079NineOdd_dissipative_existsUnique_small_effective_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17857:0: 'EDP079.edp079IndurationDissipativeAVF_existsUnique_of_energy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17858:0: 'EDP079.oddGluing_dissipative_existsUnique_of_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17869:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveConicCut', which is 'noncomputable'
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17916:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17919:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveGridInterval', which is 'noncomputable'
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17944:0: 'EDP079.RelationalHierarchy.edp079FiveConicParam_isEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17945:0: 'EDP079.RelationalHierarchy.edp079FiveConicFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17946:0: 'EDP079.RelationalHierarchy.edp079FiveConicFiniteArc_interior_avoids_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17947:0: 'EDP079.RelationalHierarchy.edp079FiveConicFiniteArc_endpoints_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:17948:0: 'EDP079.RelationalHierarchy.edp079FiveGridCell_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18010:0: 'EDP079.RelationalHierarchy.edp079FiveGridInterval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18011:0: 'EDP079.RelationalHierarchy.edp079FiveGrid_affine_walls_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18012:0: 'EDP079.RelationalHierarchy.edp079FiveGrid_cell_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18079:0: 'EDP079.RelationalHierarchy.edp079FiveGridCell_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18112:0: 'EDP079.RelationalHierarchy.edp079FiveGrid_connectedComponent_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18113:0: 'EDP079.RelationalHierarchy.edp079FiveGrid_distinct_cell_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18158:0: 'EDP079.RelationalHierarchy.edp079FiveGridIntervalHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18159:0: 'EDP079.RelationalHierarchy.edp079FiveGridCellHomeomorphDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18175:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementWall_has_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18188:0: 'EDP079.RelationalHierarchy.edp079FiveConicSectionCompactificationCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18197:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.decidableLT', which is 'noncomputable'
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18201:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveConicSignInterval', which is 'noncomputable'
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18389:0: 'EDP079.RelationalHierarchy.edp079FiveConicParam_wallFree_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18390:0: 'EDP079.RelationalHierarchy.edp079FiveConicSignPiece_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18391:0: 'EDP079.RelationalHierarchy.edp079FiveConicFiniteOpenArc_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18392:0: 'EDP079.RelationalHierarchy.edp079FiveConicLeftRay_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18393:0: 'EDP079.RelationalHierarchy.edp079FiveConicRightRay_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18536:0: 'EDP079.RelationalHierarchy.edp079CosmologicalBridge_existsUnique_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18537:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_projective_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18538:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18539:0: 'EDP079.RelationalHierarchy.edp079CosmologicalRate_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18540:0: 'EDP079.RelationalHierarchy.edp079CosmologicalRate_odd_silent_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18541:0: 'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18542:0: 'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_trajectory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18543:0: 'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_noncoercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18678:0: 'EDP079.RelationalHierarchy.edp079CosmologicalBridge_positive_step_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18679:0: 'EDP079.RelationalHierarchy.edp079Force_fderiv_parameter_amplitude_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18680:0: 'EDP079.RelationalHierarchy.edp079CosmologicalRate_force_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18681:0: 'EDP079.RelationalHierarchy.edp079CosmologicalRate_odd_background_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18682:0: 'EDP079.RelationalHierarchy.edp079SampleQuadratic_center_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:18683:0: 'EDP079.RelationalHierarchy.edp079FiveConic_components_separated_by_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19001:0: 'EDP079.RelationalHierarchy.edp079FiveConicGlobalGauge_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19002:0: 'EDP079.RelationalHierarchy.edp079FiveConicGlobalSection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19003:0: 'EDP079.RelationalHierarchy.edp079FiveConicGlobalSectionCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19004:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19005:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicCircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19006:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19007:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19053:0: 'EDP079.RelationalHierarchy.edp079FiveConic_spectral_radical_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19182:0: 'EDP079.RelationalHierarchy.edp079ProjectiveGaugeMap_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19183:0: 'EDP079.RelationalHierarchy.edp079ProjectiveGaugeVector_global_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19184:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19185:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicPlaneCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19346:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLocus_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19347:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLocusCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19348:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19349:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19350:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19513:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19514:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19515:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19516:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19517:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19618:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveProjectiveConicParam', which is 'noncomputable'
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19665:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19666:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19667:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_iff_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19668:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:19669:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20048:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20049:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20050:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20051:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20052:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20053:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20054:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20055:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20056:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20212:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailParam_eq_anchor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20213:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicNonvertex_avoids_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20214:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailInterior_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20215:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailInterior_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20216:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTails_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20217:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_otherConic_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20340:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArcs_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20341:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftFinite_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20342:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightFinite_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20343:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20400:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertex_unique_arrangement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20505:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveArrangementVertex_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20506:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveArrangementVertex_mem_conicVertices_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20507:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_eq_global_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20508:0: 'EDP079.RelationalHierarchy.edp079FiveArrangementConic_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20565:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWallVertexIndices_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20566:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWallVertexIndices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20567:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20568:0: 'EDP079.RelationalHierarchy.edp079FiveLinearWalls_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20718:0: 'EDP079.RelationalHierarchy.edp079FiveLinearHomogeneousParam_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20719:0: 'EDP079.RelationalHierarchy.edp079FiveLinearHomogeneousParam_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20720:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20721:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_ne_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20722:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20723:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20813:0: 'EDP079.RelationalHierarchy.edp079ProjectiveGramMap_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20814:0: 'EDP079.RelationalHierarchy.edp079ProjectiveGramMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20815:0: 'EDP079.RelationalHierarchy.edp079ProjectivePlane_t2Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20942:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20943:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20944:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20945:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:20946:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21175:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21176:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_two_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21177:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21178:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21179:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearOnePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21180:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocusCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21263:0: 'EDP079.RelationalHierarchy.edp079FiveLinearCut_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21264:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearAnchor_eq_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21265:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearCut_eq_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21266:0: 'EDP079.RelationalHierarchy.edp079FiveLinearCutVertexIndex_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21380:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21381:0: 'EDP079.RelationalHierarchy.edp079FiveLinearOrderedCut_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21382:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_mem_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21383:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21384:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_index_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21533:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearFiniteArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21534:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLeftTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21535:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearRightTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21536:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21621:0: 'EDP079.RelationalHierarchy.edp079FiveLinearOrderedCut_between_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21622:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21787:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTails_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21788:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21830:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_mk_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21831:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearConicEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21832:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearConicEdges_intersection_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21886:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLoci_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21887:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdges_distinctWalls_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21987:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21988:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21989:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:21990:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22059:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearGlobalVertex_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22060:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicGlobalVertex_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22061:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_global_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22182:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22183:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22184:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22269:0: 'EDP079.RelationalHierarchy.edp079Interval_vertex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22270:0: 'EDP079.RelationalHierarchy.edp079IntervalOpenHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22271:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22272:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22339:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveWallUnion_eq_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22340:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22341:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22342:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22343:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22465:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_isClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22466:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22467:0: 'EDP079.RelationalHierarchy.edp079FiniteArrangement_component_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22468:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22469:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponents_eq_openEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22470:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponents_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22588:0: 'EDP079.RelationalHierarchy.edp079ProjectiveAffineParam_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22589:0: 'EDP079.RelationalHierarchy.edp079ProjectiveAffineCoordinates_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22590:0: 'EDP079.RelationalHierarchy.edp079ProjectiveAffineChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22639:0: 'EDP079.RelationalHierarchy.edp079ProjectiveHorizon_eq_linearLocus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22640:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComplement_eq_affineImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22641:0: 'EDP079.RelationalHierarchy.edp079FiveAffineWallComplement_unique_gridCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22710:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponent_eq_affineImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22711:0: 'EDP079.RelationalHierarchy.edp079FiveAffineWallComponent_eq_gridCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22783:0: 'EDP079.RelationalHierarchy.edp079FiveConicAffine_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22784:0: 'EDP079.RelationalHierarchy.edp079FiveConicAffine_sign_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22952:0: 'EDP079.RelationalHierarchy.edp079FiveAffineSignCode_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22953:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamberWitness_components_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22954:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_at_least_43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:22998:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_isOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23062:0: 'EDP079.RelationalHierarchy.edp079FiveSmallGridCell_is_projectiveChamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23405:0: 'EDP079.RelationalHierarchy.edp079VerticalStrip_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23406:0: 'EDP079.RelationalHierarchy.edp079VerticalBelow_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23407:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmallConic_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23408:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmallBelow_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23409:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmallBetween_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23410:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmall_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23411:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmall_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23412:0: 'EDP079.RelationalHierarchy.edp079FiveAffineWallComponent_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23413:0: 'EDP079.RelationalHierarchy.edp079FiveSmallLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23570:0: 'EDP079.RelationalHierarchy.edp079FiveGridProjectiveChambers_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23571:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_eq_gridUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23572:0: 'EDP079.RelationalHierarchy.edp079FiveGridProjectiveChambers_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23573:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card_eq_gridSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23574:0: 'EDP079.RelationalHierarchy.edp079FiveSmallGridCell_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23575:0: 'EDP079.RelationalHierarchy.edp079FiveLeftSmall_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23576:0: 'EDP079.RelationalHierarchy.edp079FiveSmallLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23897:0: 'EDP079.RelationalHierarchy.edp079FiveLeftConicCut_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23898:0: 'EDP079.RelationalHierarchy.edp079FiveLeftConicCut_lt_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23899:0: 'EDP079.RelationalHierarchy.edp079FiveLeftMiddleBelow_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23900:0: 'EDP079.RelationalHierarchy.edp079FiveLeftMiddleBetween_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23901:0: 'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23902:0: 'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23903:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23904:0: 'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:23905:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24254:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddleConicCut_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24255:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddleConicCut_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24256:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddleBelow_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24257:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddleAbove_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24258:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddle_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24259:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleSmall_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24260:0: 'EDP079.RelationalHierarchy.edp079FiveSmallMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24261:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleSmall_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24629:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_root_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24630:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_first_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24631:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_lower_lt_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24632:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24633:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:24634:0: 'EDP079.RelationalHierarchy.edp079FiveNegativeCell_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25040:0: 'EDP079.RelationalHierarchy.edp079FiveSmallUpper_root_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25041:0: 'EDP079.RelationalHierarchy.edp079FiveSmallUpper_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25042:0: 'EDP079.RelationalHierarchy.edp079FiveSmallUpperAbove_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25043:0: 'EDP079.RelationalHierarchy.edp079FiveSmallUpper_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25044:0: 'EDP079.RelationalHierarchy.edp079FiveSmallUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25045:0: 'EDP079.RelationalHierarchy.edp079FiveUpperSmall_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25337:0: 'EDP079.RelationalHierarchy.edp079FiveUpperUpper_forbidden_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25338:0: 'EDP079.RelationalHierarchy.edp079FiveUpperUpper_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:25763:0: 'EDP079.RelationalHierarchy.edp079FiveUpperUpperMixed_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26113:0: 'EDP079.RelationalHierarchy.edp079FiveLeftUpper_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26114:0: 'EDP079.RelationalHierarchy.edp079FiveLeftUpper_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26115:0: 'EDP079.RelationalHierarchy.edp079FiveLeftUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26116:0: 'EDP079.RelationalHierarchy.edp079FiveLeftUpper_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26117:0: 'EDP079.RelationalHierarchy.edp079FiveUpperLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26118:0: 'EDP079.RelationalHierarchy.edp079FiveUpperLeft_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26119:0: 'EDP079.RelationalHierarchy.edp079FiveUpperLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26518:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleMiddle_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26518:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26937:0: 'EDP079.RelationalHierarchy.edp079FiveGridSignRegion_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26937:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26938:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26938:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26939:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26939:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26940:0: 'EDP079.RelationalHierarchy.edp079FiveMiddleUpper_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26940:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26941:0: 'EDP079.RelationalHierarchy.edp079FiveUpperMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26941:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26942:0: 'EDP079.RelationalHierarchy.edp079FiveUpperMiddle_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26942:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26943:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card_eq_gridSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26943:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26944:0: 'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26944:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:26958:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'connectedComponentIn', which is 'noncomputable'
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:27574:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamber_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:27575:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_nonneg_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+error: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:27948:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveSpectralSignature', which is 'noncomputable'
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28236:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamber_det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28237:0: 'EDP079.RelationalHierarchy.edp079FiveChamberSpectrum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28238:0: 'EDP079.RelationalHierarchy.edp079FiveChamberSpectrum_classes_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28239:0: 'EDP079.RelationalHierarchy.edp079FiveChamberSpectralClass_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28240:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_second_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28241:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamber_closure_detZero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28242:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamber_secondZero_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28243:0: 'EDP079.RelationalHierarchy.edp079FiveAffineChamber_closure_detSecondZero_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28471:0: 'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_scale_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28472:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralInvariants_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28473:0: 'EDP079.RelationalHierarchy.edp079FiveConicVertexQ1_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28474:0: 'EDP079.RelationalHierarchy.edp079FiveConicVertexQ1_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28475:0: 'EDP079.RelationalHierarchy.edp079FiveConicVertexQ23_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28476:0: 'EDP079.RelationalHierarchy.edp079FiveConicVertexQ23_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28477:0: 'EDP079.RelationalHierarchy.edp079FiveRemarkableVertex_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28478:0: 'EDP079.RelationalHierarchy.edp079FiveConicVertex_spectral_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:28479:0: 'EDP079.RelationalHierarchy.edp079FiveRemarkable_ratio_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29303:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_singular_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29304:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29305:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29306:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29307:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29308:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29309:0: 'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29310:0: 'EDP079.RelationalHierarchy.edp079FiveDetCoreB_neg_of_spectralDet_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29311:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29312:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_a_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29313:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_c_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29314:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_four_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29315:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_fourC_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29316:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_ab_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29317:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_bc_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29318:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_a_two_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29319:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_four_two_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29320:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29321:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29322:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_remarkable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29323:0: 'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29531:0: 'EDP079.ObservationalAudit.edp079FLRWBridge_of_scaleFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29532:0: 'EDP079.ObservationalAudit.edp079FLRWBridge_const_hubble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29533:0: 'EDP079.ObservationalAudit.loi079HEff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29534:0: 'EDP079.ObservationalAudit.loi079HEff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29535:0: 'EDP079.ObservationalAudit.loi079HEff_redshift_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29536:0: 'EDP079.ObservationalAudit.loi079HEff_critical_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29537:0: 'EDP079.ObservationalAudit.loi079HEff_critical_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29538:0: 'EDP079.ObservationalAudit.loi079HEff_critical_antitone_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29539:0: 'EDP079.ObservationalAudit.loi079HEff_critical_DESI_DH_incompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29540:0: 'EDP079.ObservationalAudit.mcdsVCircular_sq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29541:0: 'EDP079.ObservationalAudit.mcdsAccelerationLaw_relative_anomaly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29666:0: 'EDP079.ObservationalAudit.hasDerivAt_loi079HEff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29667:0: 'EDP079.ObservationalAudit.loi079HEff_bounce_slope_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29668:0: 'EDP079.ObservationalAudit.loi079HEff_disjoint_from_volumetric_dilution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29669:0: 'EDP079.ObservationalAudit.loi079CoupledHubbleSq_monotone_in_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29829:0: 'EDP079.ObservationalAudit.loi079QCosmo_tendsto_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29830:0: 'EDP079.ObservationalAudit.loi079OmegaEff_tendsto_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:29831:0: 'EDP079.ObservationalAudit.loi079CoupledHubbleSq_DESI_DH_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30058:0: 'EDP079.OpenFrontiers.conic0Affine_reduced_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30059:0: 'EDP079.OpenFrontiers.spectralDetAffine_and_conic0_diagonal_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30060:0: 'EDP079.OpenFrontiers.spectralSecondAffine_pos_of_pos_far_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30061:0: 'EDP079.OpenFrontiers.spectralSecondAffine_pos_of_neg_far_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30062:0: 'EDP079.OpenFrontiers.wallCrossing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30063:0: 'EDP079.OpenFrontiers.discreteStep_wallCrossing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30064:0: 'EDP079.OpenFrontiers.silentRay_invariant_of_eigenforce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30065:0: 'EDP079.OpenFrontiers.indurationBalance_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30066:0: 'EDP079.OpenFrontiers.discreteMeshAccelerationScale_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30067:0: 'EDP079.OpenFrontiers.multiScale_cluster_to_galaxy_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30191:0: 'EDP079.DynamicResponseObservables.staticSusceptibility_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30192:0: 'EDP079.DynamicResponseObservables.charPolyModSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30193:0: 'EDP079.DynamicResponseObservables.infrared_PSD_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30194:0: 'EDP079.DynamicResponseObservables.centralAcnode_infrared_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30195:0: 'EDP079.DynamicResponseObservables.charPolyModSq_ultraviolet_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30268:0: 'EDP079.VertexFrequencySpectra.charPolyModSq_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30269:0: 'EDP079.VertexFrequencySpectra.lorentzian_halfPower_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30270:0: 'EDP079.VertexFrequencySpectra.vertex34_charPolyModSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30271:0: 'EDP079.VertexFrequencySpectra.vertex34_staticSusceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30272:0: 'EDP079.VertexFrequencySpectra.geometricMean_attenuation_Q11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30273:0: 'EDP079.VertexFrequencySpectra.geometricMean_attenuation_Q23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30477:0: 'EDP079.RealityFilters.filter1_energy_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30478:0: 'EDP079.RealityFilters.filter1_dynamics_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30479:0: 'EDP079.RealityFilters.filter2_emergent_spectral_ratio_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30480:0: 'EDP079.RealityFilters.filter3_falsified_by_acceleration_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30481:0: 'EDP079.RealityFilters.filter3_falsified_by_scale_ratio_deviation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30669:0: 'EDP079.RealityFilters.filter1_step_generator_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30670:0: 'EDP079.RealityFilters.filter1_jacobianGraph_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30671:0: 'EDP079.RealityFilters.filter1_five_regular_locus_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:30672:0: 'EDP079.RealityFilters.filter1_five_projective_chambers_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31069:0: 'EDP079.ContinuumLimit.discrete_induration_continuum_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31227:0: 'EDP079.CausalLocking.causal_subluminal_and_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31228:0: 'EDP079.CausalLocking.disformal_mismatch_speed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31229:0: 'EDP079.CausalLocking.lensing_refractive_index_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31282:0: 'EDP079.IsotropicGhostFree3D.isotropicInduration3D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31283:0: 'EDP079.IsotropicGhostFree3D.isotropicInduration3D_reduces_to_1D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31284:0: 'EDP079.IsotropicGhostFree3D.ostrogradski_ghost_if_linear_accel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31285:0: 'EDP079.IsotropicGhostFree3D.dhost_degeneracy_kinetic_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31345:0: 'EDP079.VariationalBounceClosure.bounce_turning_point_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31346:0: 'EDP079.VariationalBounceClosure.bounce_subcritical_expansion_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31347:0: 'EDP079.VariationalBounceClosure.bounce_supercritical_forbidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31348:0: 'EDP079.VariationalBounceClosure.bounce_max_expansion_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31476:0: 'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_monotone_in_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31477:0: 'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_DESI_window_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31478:0: 'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_DESI_DR2_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31546:0: 'EDP079.VariationalBridge.causalGauge_from_induration_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31547:0: 'EDP079.VariationalBridge.screeningResponseAction_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31548:0: 'EDP079.VariationalBridge.induration_screening_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31549:0: 'EDP079.VariationalBridge.screenedAcceleration_from_variational_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31720:0: 'EDP079.IntegralCosmologicalObservables.comovingTransverseDistance_darboux_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31721:0: 'EDP079.IntegralCosmologicalObservables.luminosityDistance_darboux_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31852:0: 'EDP079.OperatorConsistency.quartic_induration_operator_consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31853:0: 'EDP079.OperatorConsistency.quadratic_induration_operator_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31905:0: 'EDP079.ConformalONeill.conformalSectionalCurvature2D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31906:0: 'EDP079.ConformalONeill.conformalSectionalCurvature2D_homothety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31907:0: 'EDP079.ConformalONeill.oneill_curvature_nondecreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31966:0: 'EDP079.WallRootClassification.spectralDet_wall_a_zero_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31967:0: 'EDP079.WallRootClassification.spectralDet_wall_b_eq_4a_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31968:0: 'EDP079.WallRootClassification.spectralDet_wall_c_zero_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31969:0: 'EDP079.WallRootClassification.spectralDet_wall_b_eq_4c_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:31970:0: 'EDP079.WallRootClassification.spectralDet_wall_vertices_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:32005:0: 'EDP079.ChamberSecondInvariant.secondInvariant_spatial_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:32006:0: 'EDP079.ChamberSecondInvariant.secondInvariant_global_far_strips_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MCDS/GeometrieEffectiveSystemesDissipatifs.lean:32007:0: 'EDP079.ChamberSecondInvariant.secondInvariant_boundary_walls_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Some required targets logged failures:
+- MCDS.GeometrieEffectiveSystemesDissipatifs

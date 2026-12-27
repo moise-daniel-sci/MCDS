@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite the Zenodo archive."
+authors:
+  - family-names: "Daniel"
+    given-names: "Moïse"
+title: "MCDS: Machine-Checked Discoveries in Lean 4 (Spectral Evolution Systems & Reentrant Flutter Instability)"
+doi: 10.5281/zenodo.25365187
+date-released: 2026-12-21
+url: "https://github.com"

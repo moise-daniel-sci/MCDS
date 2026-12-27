@@ -1,0 +1,17 @@
+{
+  "ritz_residual": {
+    "kappa": 6500,
+    "nu": 0.1,
+    "decimal_precision": 60,
+    "lambda_real": 0.8774599692463618,
+    "lambda_imag": 150.32542952190812,
+    "normalization": "curvature norm of the polynomial Ritz vector is one",
+    "residual_Hminus2_curvature_dual": 3.9293508289939045,
+    "ritz_test_moments": [
+      2.1139421920030796e-59,
+      3.1257156040309425e-60
+    ],
+    "riesz_weak_check_error": 1.296238812102719e-59,
+    "tangent_weak_check_error": 1.061912416799207e-59
+  }
+}

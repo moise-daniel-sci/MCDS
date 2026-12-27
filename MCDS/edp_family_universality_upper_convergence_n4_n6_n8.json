@@ -1,0 +1,1198 @@
+{
+  "status": "exploratory finite-dimensional transient comparison; not an asymptotic proof",
+  "parameters": {
+    "kappa": 6500.0,
+    "mode_counts": [
+      4,
+      6,
+      8
+    ],
+    "fractions": [
+      0.75,
+      0.98
+    ],
+    "durations": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "sample_steps": [
+      0.0005,
+      0.00025
+    ],
+    "amplitude": 0.005,
+    "rtol": 1e-07,
+    "precision": 50,
+    "requested_quadrature_order": 80,
+    "observable": "total diagonal modal energy: mass kinetic plus bending",
+    "tail": "last quarter of [0,T]"
+  },
+  "results": {
+    "A_N4_f0.75": {
+      "family": "A",
+      "modes": 4,
+      "fraction": 0.75,
+      "nu": 2.117702796647992,
+      "window": [
+        0.17646857471166683,
+        2.764780870626767
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0055569418281927,
+          "tail_mean_entropy": 0.8086422912715603,
+          "tail_mean_bending_dimension": 1.9131596935228614,
+          "tail_mean_bending_entropy": 0.8006166534449293,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 56.42323319914416,
+          "integrated_balance_relative_residual": 8.597338487352524e-07,
+          "nfev": 19614
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.005551385089567,
+          "tail_mean_entropy": 0.8086393128751255,
+          "tail_mean_bending_dimension": 1.9131470393323857,
+          "tail_mean_bending_entropy": 0.8006208417258034,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 56.42323319914416,
+          "integrated_balance_relative_residual": 2.70714279705116e-07,
+          "nfev": 19614
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.008636450064111,
+          "tail_mean_entropy": 0.8099691575552963,
+          "tail_mean_bending_dimension": 1.9083532681316333,
+          "tail_mean_bending_entropy": 0.7996734240909099,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 563.757388751411,
+          "integrated_balance_relative_residual": 4.3544843365183066e-06,
+          "nfev": 38607
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0086371408301176,
+          "tail_mean_entropy": 0.8099694856474646,
+          "tail_mean_bending_dimension": 1.90836975747144,
+          "tail_mean_bending_entropy": 0.7996691380283407,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 563.757388751411,
+          "integrated_balance_relative_residual": 1.0838208100214164e-06,
+          "nfev": 38607
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 1.9694407314974058,
+          "tail_mean_entropy": 0.7873197358742122,
+          "tail_mean_bending_dimension": 1.8978945923460508,
+          "tail_mean_bending_entropy": 0.7883544310233892,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 327.2641564182815,
+          "integrated_balance_relative_residual": 2.2591930654273485e-07,
+          "nfev": 98556
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 1.9694392309421058,
+          "tail_mean_entropy": 0.7873193075404115,
+          "tail_mean_bending_dimension": 1.8978647791952352,
+          "tail_mean_bending_entropy": 0.7883448137748089,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 327.2641564182815,
+          "integrated_balance_relative_residual": 5.6369655198129305e-08,
+          "nfev": 98556
+        }
+      ]
+    },
+    "A_N4_f0.98": {
+      "family": "A",
+      "modes": 4,
+      "fraction": 0.98,
+      "nu": 2.713014624708465,
+      "window": [
+        0.17646857471166683,
+        2.764780870626767
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.005565420296148,
+          "tail_mean_entropy": 0.8067665335209413,
+          "tail_mean_bending_dimension": 1.8810503996198942,
+          "tail_mean_bending_entropy": 0.7819570767387157,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.444146434750698,
+          "integrated_balance_relative_residual": 2.0708263827276995e-06,
+          "nfev": 16640
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.005566423413758,
+          "tail_mean_entropy": 0.8067684284312069,
+          "tail_mean_bending_dimension": 1.8810462174972211,
+          "tail_mean_bending_entropy": 0.7819522141532923,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.444146434750698,
+          "integrated_balance_relative_residual": 4.232615459502296e-07,
+          "nfev": 16640
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.001685029353328,
+          "tail_mean_entropy": 0.8045219525355789,
+          "tail_mean_bending_dimension": 1.8720474715806417,
+          "tail_mean_bending_entropy": 0.7779676777385583,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.3150370700914288,
+          "integrated_balance_relative_residual": 1.2608958442478934e-07,
+          "nfev": 31837
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0016871388550728,
+          "tail_mean_entropy": 0.8045235283751716,
+          "tail_mean_bending_dimension": 1.8720116036527927,
+          "tail_mean_bending_entropy": 0.7779518958384924,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.3150370700914288,
+          "integrated_balance_relative_residual": 1.0408149267118025e-08,
+          "nfev": 31837
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0004903410238146,
+          "tail_mean_entropy": 0.8039693159066007,
+          "tail_mean_bending_dimension": 1.8743946767312019,
+          "tail_mean_bending_entropy": 0.7786816953599275,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 8.75471968869082,
+          "integrated_balance_relative_residual": 7.664344489467587e-07,
+          "nfev": 62337
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0004905316116774,
+          "tail_mean_entropy": 0.8039697698243619,
+          "tail_mean_bending_dimension": 1.8743974804803918,
+          "tail_mean_bending_entropy": 0.7786846463924255,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 8.75471968869082,
+          "integrated_balance_relative_residual": 1.752491080650208e-07,
+          "nfev": 62337
+        }
+      ]
+    },
+    "B_N4_f0.75": {
+      "family": "B",
+      "modes": 4,
+      "fraction": 0.75,
+      "nu": 2.1344623160162794,
+      "window": [
+        0.17323582612256305,
+        2.788204479314185
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0052552656177554,
+          "tail_mean_entropy": 0.8084830276203163,
+          "tail_mean_bending_dimension": 1.9100329619373362,
+          "tail_mean_bending_entropy": 0.7990837875427097,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 57.33430577055008,
+          "integrated_balance_relative_residual": 2.500945388208401e-06,
+          "nfev": 17484
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0052501995616883,
+          "tail_mean_entropy": 0.8084798493051821,
+          "tail_mean_bending_dimension": 1.9100510800844703,
+          "tail_mean_bending_entropy": 0.7990706242739876,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 57.33430577055008,
+          "integrated_balance_relative_residual": 6.062289028414944e-07,
+          "nfev": 17484
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0107205383230777,
+          "tail_mean_entropy": 0.8113279253922128,
+          "tail_mean_bending_dimension": 1.9082269917038455,
+          "tail_mean_bending_entropy": 0.7998869902805651,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 749.2590090660051,
+          "integrated_balance_relative_residual": 2.165572361338604e-06,
+          "nfev": 33234
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0107196963564546,
+          "tail_mean_entropy": 0.81132785623968,
+          "tail_mean_bending_dimension": 1.9082120340885573,
+          "tail_mean_bending_entropy": 0.7998922449394237,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 749.2590090660051,
+          "integrated_balance_relative_residual": 5.42470308610369e-07,
+          "nfev": 33234
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.01008312560321,
+          "tail_mean_entropy": 0.8107933574959792,
+          "tail_mean_bending_dimension": 1.908214909379354,
+          "tail_mean_bending_entropy": 0.7998770864701249,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 46138.661980091456,
+          "integrated_balance_relative_residual": 5.861761672458185e-06,
+          "nfev": 65556
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0100849528171763,
+          "tail_mean_entropy": 0.8107938894288282,
+          "tail_mean_bending_dimension": 1.9082152276044346,
+          "tail_mean_bending_entropy": 0.7998770136676472,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 46138.661980091456,
+          "integrated_balance_relative_residual": 1.4649369927198502e-06,
+          "nfev": 65556
+        }
+      ]
+    },
+    "B_N4_f0.98": {
+      "family": "B",
+      "modes": 4,
+      "fraction": 0.98,
+      "nu": 2.7359051062503523,
+      "window": [
+        0.17323582612256305,
+        2.788204479314185
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0058939718845186,
+          "tail_mean_entropy": 0.8069896278694011,
+          "tail_mean_bending_dimension": 1.881195310716714,
+          "tail_mean_bending_entropy": 0.7817256832597727,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.893035389110711,
+          "integrated_balance_relative_residual": 1.6659705256051253e-06,
+          "nfev": 16423
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0058974816851594,
+          "tail_mean_entropy": 0.8069921714697654,
+          "tail_mean_bending_dimension": 1.8812096891843235,
+          "tail_mean_bending_entropy": 0.7817397627109463,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.893035389110711,
+          "integrated_balance_relative_residual": 3.7013200257431926e-07,
+          "nfev": 16423
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0046826513044183,
+          "tail_mean_entropy": 0.8059818886909531,
+          "tail_mean_bending_dimension": 1.8749715880714826,
+          "tail_mean_bending_entropy": 0.7795272168763421,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 1.3219237557167771,
+          "integrated_balance_relative_residual": 1.0455260638695244e-06,
+          "nfev": 31354
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0046907046084956,
+          "tail_mean_entropy": 0.8059853584022791,
+          "tail_mean_bending_dimension": 1.8749803706845123,
+          "tail_mean_bending_entropy": 0.7795338035997196,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 1.3219237557167771,
+          "integrated_balance_relative_residual": 2.407450430688565e-07,
+          "nfev": 31354
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0006088831691953,
+          "tail_mean_entropy": 0.8040206525621125,
+          "tail_mean_bending_dimension": 1.8739192114439787,
+          "tail_mean_bending_entropy": 0.7782903356937821,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.26349436782881,
+          "integrated_balance_relative_residual": 1.9802253557182385e-07,
+          "nfev": 61216
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0006114316184593,
+          "tail_mean_entropy": 0.8040218030547409,
+          "tail_mean_bending_dimension": 1.873923744648497,
+          "tail_mean_bending_entropy": 0.7782915883651709,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.26349436782881,
+          "integrated_balance_relative_residual": 5.750399009591123e-08,
+          "nfev": 61216
+        }
+      ]
+    },
+    "A_N6_f0.75": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.75,
+      "nu": 2.11388684574447,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.007297163853382,
+          "tail_mean_entropy": 0.8154774882410807,
+          "tail_mean_bending_dimension": 1.923662550356466,
+          "tail_mean_bending_entropy": 0.8207765875003379,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 51.44449508966604,
+          "integrated_balance_relative_residual": 2.66419231402712e-06,
+          "nfev": 20224
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.007292262677796,
+          "tail_mean_entropy": 0.8154743779223605,
+          "tail_mean_bending_dimension": 1.92370847593975,
+          "tail_mean_bending_entropy": 0.8207446915725018,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 51.44449508966604,
+          "integrated_balance_relative_residual": 6.687025279390175e-07,
+          "nfev": 20224
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.011459474182963,
+          "tail_mean_entropy": 0.8175207031834594,
+          "tail_mean_bending_dimension": 1.9213041544691913,
+          "tail_mean_bending_entropy": 0.8207585783548501,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 585.544066087169,
+          "integrated_balance_relative_residual": 1.5777983464871256e-06,
+          "nfev": 41065
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0114585743974556,
+          "tail_mean_entropy": 0.817520632315977,
+          "tail_mean_bending_dimension": 1.9213875378954217,
+          "tail_mean_bending_entropy": 0.8207354938439974,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 585.544066087169,
+          "integrated_balance_relative_residual": 3.9400872339134234e-07,
+          "nfev": 41065
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 1.975973353177114,
+          "tail_mean_entropy": 0.7965530765543265,
+          "tail_mean_bending_dimension": 1.9124772521840914,
+          "tail_mean_bending_entropy": 0.8105800660760436,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4151.440794593577,
+          "integrated_balance_relative_residual": 2.828439734155095e-06,
+          "nfev": 114272
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 1.975975073150003,
+          "tail_mean_entropy": 0.7965535932435496,
+          "tail_mean_bending_dimension": 1.9124905366544631,
+          "tail_mean_bending_entropy": 0.810566719126736,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4151.440794593577,
+          "integrated_balance_relative_residual": 7.068802231964964e-07,
+          "nfev": 114272
+        }
+      ]
+    },
+    "A_N6_f0.98": {
+      "family": "A",
+      "modes": 6,
+      "fraction": 0.98,
+      "nu": 2.7069104541051434,
+      "window": [
+        0.1801142097857526,
+        2.758477724397376
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0086790077112138,
+          "tail_mean_entropy": 0.8148762070929805,
+          "tail_mean_bending_dimension": 1.8949119295949988,
+          "tail_mean_bending_entropy": 0.8044651394985123,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.7068061853509535,
+          "integrated_balance_relative_residual": 1.0942068727136327e-06,
+          "nfev": 18891
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.008681649796566,
+          "tail_mean_entropy": 0.8148786678190951,
+          "tail_mean_bending_dimension": 1.8949120798670323,
+          "tail_mean_bending_entropy": 0.8044685945495347,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.7068061853509535,
+          "integrated_balance_relative_residual": 2.9202247779643313e-07,
+          "nfev": 18891
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.006505447497182,
+          "tail_mean_entropy": 0.8133032557761051,
+          "tail_mean_bending_dimension": 1.8875576213578034,
+          "tail_mean_bending_entropy": 0.8014610154707883,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.8361179000622834,
+          "integrated_balance_relative_residual": 4.2968461052808445e-07,
+          "nfev": 35910
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0065118128111203,
+          "tail_mean_entropy": 0.8133062520266099,
+          "tail_mean_bending_dimension": 1.8875544386591834,
+          "tail_mean_bending_entropy": 0.8014616887470369,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.8361179000622834,
+          "integrated_balance_relative_residual": 1.1553207021401003e-07,
+          "nfev": 35910
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.003371890159235,
+          "tail_mean_entropy": 0.8118514947596712,
+          "tail_mean_bending_dimension": 1.8881357519161117,
+          "tail_mean_bending_entropy": 0.8013079192518798,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.21534042177242,
+          "integrated_balance_relative_residual": 4.487619648206853e-08,
+          "nfev": 70196
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.003373942759177,
+          "tail_mean_entropy": 0.8118525042829201,
+          "tail_mean_bending_dimension": 1.8881355190153544,
+          "tail_mean_bending_entropy": 0.8013069223900846,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.21534042177242,
+          "integrated_balance_relative_residual": 1.4258550110935223e-08,
+          "nfev": 70196
+        }
+      ]
+    },
+    "B_N6_f0.75": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.75,
+      "nu": 2.1303653446759436,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0069560888366604,
+          "tail_mean_entropy": 0.8151535089407531,
+          "tail_mean_bending_dimension": 1.9204989897995617,
+          "tail_mean_bending_entropy": 0.8190902107874575,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 50.75124578058839,
+          "integrated_balance_relative_residual": 3.746699397073324e-06,
+          "nfev": 18782
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.006951486396681,
+          "tail_mean_entropy": 0.8151502317868295,
+          "tail_mean_bending_dimension": 1.9204768307719,
+          "tail_mean_bending_entropy": 0.8190886399214647,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 50.75124578058839,
+          "integrated_balance_relative_residual": 9.737275562184236e-07,
+          "nfev": 18782
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0135422638260456,
+          "tail_mean_entropy": 0.8186319902786037,
+          "tail_mean_bending_dimension": 1.9208361993065508,
+          "tail_mean_bending_entropy": 0.8205659970064034,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 684.1319009190381,
+          "integrated_balance_relative_residual": 9.81450860654926e-07,
+          "nfev": 35230
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.01354135450411,
+          "tail_mean_entropy": 0.8186318684799994,
+          "tail_mean_bending_dimension": 1.9208358000680785,
+          "tail_mean_bending_entropy": 0.82056401203357,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 684.1319009190381,
+          "integrated_balance_relative_residual": 2.483458374393766e-07,
+          "nfev": 35230
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0130765437381206,
+          "tail_mean_entropy": 0.8182989840612734,
+          "tail_mean_bending_dimension": 1.9212376975297194,
+          "tail_mean_bending_entropy": 0.8207377052973954,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 80497.7753571567,
+          "integrated_balance_relative_residual": 4.312636658868751e-06,
+          "nfev": 71238
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.013076865274719,
+          "tail_mean_entropy": 0.8182991470344462,
+          "tail_mean_bending_dimension": 1.9212485808053326,
+          "tail_mean_bending_entropy": 0.8207342253817689,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 80497.7753571567,
+          "integrated_balance_relative_residual": 1.0777612294750173e-06,
+          "nfev": 71238
+        }
+      ]
+    },
+    "B_N6_f0.98": {
+      "family": "B",
+      "modes": 6,
+      "fraction": 0.98,
+      "nu": 2.729450955120152,
+      "window": [
+        0.17682531061874246,
+        2.781545356028344
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0088315069113976,
+          "tail_mean_entropy": 0.8148329145844508,
+          "tail_mean_bending_dimension": 1.894665204029911,
+          "tail_mean_bending_entropy": 0.8039421718957869,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.023110355353561,
+          "integrated_balance_relative_residual": 5.829482242522238e-07,
+          "nfev": 17300
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0088373351974,
+          "tail_mean_entropy": 0.8148362207704893,
+          "tail_mean_bending_dimension": 1.8946656599965128,
+          "tail_mean_bending_entropy": 0.8039427206470822,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.023110355353561,
+          "integrated_balance_relative_residual": 1.482375639283114e-07,
+          "nfev": 17300
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0081995462375857,
+          "tail_mean_entropy": 0.8140551779680869,
+          "tail_mean_bending_dimension": 1.8898550845104216,
+          "tail_mean_bending_entropy": 0.8023933597582792,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 2.32825222603491,
+          "integrated_balance_relative_residual": 1.122930982468272e-06,
+          "nfev": 32504
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.008208744631503,
+          "tail_mean_entropy": 0.8140590697613319,
+          "tail_mean_bending_dimension": 1.889870021157686,
+          "tail_mean_bending_entropy": 0.8024015978283793,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 2.32825222603491,
+          "integrated_balance_relative_residual": 2.8168239617975005e-07,
+          "nfev": 32504
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0023850749881236,
+          "tail_mean_entropy": 0.8112015047574442,
+          "tail_mean_bending_dimension": 1.8853987570620465,
+          "tail_mean_bending_entropy": 0.8000006852331502,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.505546599406128,
+          "integrated_balance_relative_residual": 8.87328707443224e-07,
+          "nfev": 62912
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.002386299922943,
+          "tail_mean_entropy": 0.8112019625154305,
+          "tail_mean_bending_dimension": 1.8854019582789439,
+          "tail_mean_bending_entropy": 0.8000059854609027,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.505546599406128,
+          "integrated_balance_relative_residual": 2.2152144739930612e-07,
+          "nfev": 62912
+        }
+      ]
+    },
+    "A_N8_f0.75": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.75,
+      "nu": 2.1149977596834626,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0074478444621695,
+          "tail_mean_entropy": 0.816557741384563,
+          "tail_mean_bending_dimension": 1.9255349910369,
+          "tail_mean_bending_entropy": 0.8255184963688533,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 51.080119843567495,
+          "integrated_balance_relative_residual": 2.570767967988477e-06,
+          "nfev": 25279
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0074430229536233,
+          "tail_mean_entropy": 0.8165546394733731,
+          "tail_mean_bending_dimension": 1.9255300937800721,
+          "tail_mean_bending_entropy": 0.8255012187682391,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 51.080119843567495,
+          "integrated_balance_relative_residual": 6.942145054607657e-07,
+          "nfev": 25279
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0117715826152684,
+          "tail_mean_entropy": 0.8187249992384582,
+          "tail_mean_bending_dimension": 1.9235213086291607,
+          "tail_mean_bending_entropy": 0.8255047818421106,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 589.8582832924948,
+          "integrated_balance_relative_residual": 1.258882574421253e-06,
+          "nfev": 54844
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0117706154027806,
+          "tail_mean_entropy": 0.8187249073337277,
+          "tail_mean_bending_dimension": 1.9234677858029041,
+          "tail_mean_bending_entropy": 0.8255133765214939,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 589.8582832924948,
+          "integrated_balance_relative_residual": 3.10322777406476e-07,
+          "nfev": 54844
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 1.9777199446125313,
+          "tail_mean_entropy": 0.7997536256767493,
+          "tail_mean_bending_dimension": 1.915762885009139,
+          "tail_mean_bending_entropy": 0.8175955413907328,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4915.75307077677,
+          "integrated_balance_relative_residual": 2.902748814114636e-06,
+          "nfev": 156309
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 1.9777218238379883,
+          "tail_mean_entropy": 0.7997541443382044,
+          "tail_mean_bending_dimension": 1.9157640869707069,
+          "tail_mean_bending_entropy": 0.817597955071719,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4915.75307077677,
+          "integrated_balance_relative_residual": 7.253743420877907e-07,
+          "nfev": 156309
+        }
+      ]
+    },
+    "A_N8_f0.98": {
+      "family": "A",
+      "modes": 8,
+      "fraction": 0.98,
+      "nu": 2.7083462686382833,
+      "window": [
+        0.1801656652655691,
+        2.759941791156094
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.00897846236714,
+          "tail_mean_entropy": 0.8161884092120576,
+          "tail_mean_bending_dimension": 1.8972459330233609,
+          "tail_mean_bending_entropy": 0.8098466181627129,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.738793633272291,
+          "integrated_balance_relative_residual": 1.1871301260895913e-07,
+          "nfev": 23155
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0089813898019875,
+          "tail_mean_entropy": 0.8161909572872539,
+          "tail_mean_bending_dimension": 1.8972387940051116,
+          "tail_mean_bending_entropy": 0.8098389857018573,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 4.738793633272291,
+          "integrated_balance_relative_residual": 1.610064200938201e-07,
+          "nfev": 23155
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0070087077336765,
+          "tail_mean_entropy": 0.814693649330791,
+          "tail_mean_bending_dimension": 1.8901495237148267,
+          "tail_mean_bending_entropy": 0.8069975402379976,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.9423150028345577,
+          "integrated_balance_relative_residual": 9.739152577639139e-09,
+          "nfev": 44119
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.00701559314386,
+          "tail_mean_entropy": 0.8146967957278054,
+          "tail_mean_bending_dimension": 1.8901563560206838,
+          "tail_mean_bending_entropy": 0.8070017169409534,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 0.9423150028345577,
+          "integrated_balance_relative_residual": 8.223358997696184e-08,
+          "nfev": 44119
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.003622337392147,
+          "tail_mean_entropy": 0.8131236843102088,
+          "tail_mean_bending_dimension": 1.890415010080087,
+          "tail_mean_bending_entropy": 0.8067435079507814,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.203015232627548,
+          "integrated_balance_relative_residual": 2.5722660214274537e-07,
+          "nfev": 86562
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.003624612777707,
+          "tail_mean_entropy": 0.8131247792272309,
+          "tail_mean_bending_dimension": 1.8904184812566904,
+          "tail_mean_bending_entropy": 0.8067464308112928,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 10.203015232627548,
+          "integrated_balance_relative_residual": 3.158332193273346e-08,
+          "nfev": 86562
+        }
+      ]
+    },
+    "B_N8_f0.75": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.75,
+      "nu": 2.1314829129777166,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.007073424339156,
+          "tail_mean_entropy": 0.8161748403415127,
+          "tail_mean_bending_dimension": 1.922259423343073,
+          "tail_mean_bending_entropy": 0.8238106813668895,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 50.2364678177938,
+          "integrated_balance_relative_residual": 3.8524072419980505e-06,
+          "nfev": 19861
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0070688293807115,
+          "tail_mean_entropy": 0.816171559194858,
+          "tail_mean_bending_dimension": 1.922249200050751,
+          "tail_mean_bending_entropy": 0.8238067305397485,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 50.2364678177938,
+          "integrated_balance_relative_residual": 1.000875374289064e-06,
+          "nfev": 19861
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0137914675796873,
+          "tail_mean_entropy": 0.8197096498995721,
+          "tail_mean_bending_dimension": 1.922809665390363,
+          "tail_mean_bending_entropy": 0.8252143889150113,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 679.9252076157592,
+          "integrated_balance_relative_residual": 1.3290754891389255e-06,
+          "nfev": 36895
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.013790628210041,
+          "tail_mean_entropy": 0.819709545768083,
+          "tail_mean_bending_dimension": 1.9227963093755216,
+          "tail_mean_bending_entropy": 0.8252216106935218,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 679.9252076157592,
+          "integrated_balance_relative_residual": 3.352615422280584e-07,
+          "nfev": 36895
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.0132806195403026,
+          "tail_mean_entropy": 0.8193769958975633,
+          "tail_mean_bending_dimension": 1.923252112551146,
+          "tail_mean_bending_entropy": 0.8254015165457438,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 83933.82950335262,
+          "integrated_balance_relative_residual": 3.8036425051782617e-06,
+          "nfev": 76364
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0132806973419233,
+          "tail_mean_entropy": 0.8193771039496136,
+          "tail_mean_bending_dimension": 1.923247985227771,
+          "tail_mean_bending_entropy": 0.8254048165866477,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 83933.82950335262,
+          "integrated_balance_relative_residual": 9.505417450721389e-07,
+          "nfev": 76364
+        }
+      ]
+    },
+    "B_N8_f0.98": {
+      "family": "B",
+      "modes": 8,
+      "fraction": 0.98,
+      "nu": 2.7309002441662047,
+      "window": [
+        0.17686118084134334,
+        2.783023490356508
+      ],
+      "quadrature_order": 80,
+      "runs": [
+        {
+          "duration": 1.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.009085522097124,
+          "tail_mean_entropy": 0.8160879447730744,
+          "tail_mean_bending_dimension": 1.89691105525843,
+          "tail_mean_bending_entropy": 0.8092950090788879,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.035884100644645,
+          "integrated_balance_relative_residual": 7.199717627467369e-07,
+          "nfev": 19289
+        },
+        {
+          "duration": 1.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0090916692513314,
+          "tail_mean_entropy": 0.8160913610904716,
+          "tail_mean_bending_dimension": 1.8969098440925507,
+          "tail_mean_bending_entropy": 0.8092899019229189,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 5.035884100644645,
+          "integrated_balance_relative_residual": 2.238848650246514e-08,
+          "nfev": 19289
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.008472478240884,
+          "tail_mean_entropy": 0.8153168059303217,
+          "tail_mean_bending_dimension": 1.8922554111286294,
+          "tail_mean_bending_entropy": 0.8077771770078473,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 2.4854256133589088,
+          "integrated_balance_relative_residual": 6.115664284273365e-07,
+          "nfev": 36047
+        },
+        {
+          "duration": 2.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0084816006359647,
+          "tail_mean_entropy": 0.8153206923624612,
+          "tail_mean_bending_dimension": 1.8922618073499498,
+          "tail_mean_bending_entropy": 0.8077810384704016,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 2.4854256133589088,
+          "integrated_balance_relative_residual": 2.424929097594217e-07,
+          "nfev": 36047
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.0005,
+          "tail_mean_effective_dimension": 2.002433204314638,
+          "tail_mean_entropy": 0.8123530460638315,
+          "tail_mean_bending_dimension": 1.88722097469637,
+          "tail_mean_bending_entropy": 0.8052169958077025,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.0056061415664495,
+          "integrated_balance_relative_residual": 1.1480463709804154e-06,
+          "nfev": 69576
+        },
+        {
+          "duration": 4.0,
+          "sample_step": 0.00025,
+          "tail_mean_effective_dimension": 2.0024338463178797,
+          "tail_mean_entropy": 0.8123532617495381,
+          "tail_mean_bending_dimension": 1.8872258835571287,
+          "tail_mean_bending_entropy": 0.8052255508089156,
+          "tail_valid_fraction": 1.0,
+          "bending_energy_final_to_initial": 7.0056061415664495,
+          "integrated_balance_relative_residual": 2.526064261782853e-07,
+          "nfev": 69576
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "A_N4_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.5005553000158045e-06,
+      "absolute_resolution_delta_entropy": 4.283338007615711e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.03611215414746116,
+      "absolute_duration_delta_entropy": 0.02132000533471401
+    },
+    "A_N4_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.9058786282499796e-07,
+      "absolute_resolution_delta_entropy": 4.539177611562195e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.005075891802080346,
+      "absolute_duration_delta_entropy": 0.002798658606845028
+    },
+    "B_N4_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.8272139663544351e-06,
+      "absolute_resolution_delta_entropy": 5.319328489905573e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.004834753255487989,
+      "absolute_duration_delta_entropy": 0.0023140401236461106
+    },
+    "B_N4_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 2.548449264061503e-06,
+      "absolute_resolution_delta_entropy": 1.1504926283878447e-06,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.005286050066700021,
+      "absolute_duration_delta_entropy": 0.0029703684150245158
+    },
+    "A_N6_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.7199728890027188e-06,
+      "absolute_resolution_delta_entropy": 5.166892230734632e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.031317189527793055,
+      "absolute_duration_delta_entropy": 0.018920784678810976
+    },
+    "A_N6_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 2.052599942015121e-06,
+      "absolute_resolution_delta_entropy": 1.0095232488849248e-06,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.005307707037389253,
+      "absolute_duration_delta_entropy": 0.0030261635361750194
+    },
+    "B_N6_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 3.2153659823563885e-07,
+      "absolute_resolution_delta_entropy": 1.6297317273483714e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.006125378878037768,
+      "absolute_duration_delta_entropy": 0.0031489152476166238
+    },
+    "B_N6_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.224934819354928e-06,
+      "absolute_resolution_delta_entropy": 4.57757986294105e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.0064510352744568955,
+      "absolute_duration_delta_entropy": 0.0036342582550588087
+    },
+    "A_N8_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 1.8792254570243472e-06,
+      "absolute_resolution_delta_entropy": 5.186614550067858e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.029721199115634978,
+      "absolute_duration_delta_entropy": 0.01680049513516879
+    },
+    "A_N8_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 2.2753855599688677e-06,
+      "absolute_resolution_delta_entropy": 1.0949170221596916e-06,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.00535677702428039,
+      "absolute_duration_delta_entropy": 0.0030661780600229616
+    },
+    "B_N8_f0.75": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 7.780162070147867e-08,
+      "absolute_resolution_delta_entropy": 1.0805205030717246e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.006211867961211759,
+      "absolute_duration_delta_entropy": 0.0032055447547556515
+    },
+    "B_N8_f0.98": {
+      "resolution_comparison_duration": 4.0,
+      "coarse_sample_step": 0.0005,
+      "fine_sample_step": 0.00025,
+      "absolute_resolution_delta_D_eff": 6.420032416798449e-07,
+      "absolute_resolution_delta_entropy": 2.156857066282214e-07,
+      "duration_comparison_sample_step": 0.00025,
+      "short_duration": 1.0,
+      "long_duration": 4.0,
+      "absolute_duration_delta_D_eff": 0.00665782293345174,
+      "absolute_duration_delta_entropy": 0.0037380993409334984
+    }
+  }
+}

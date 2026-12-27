@@ -1,0 +1,15 @@
+name = "MCDS_Lean"
+version = "0.1.0"
+lean_version = "leanprover/lean4:v4.36.0-rc2"
+
+[[lean_lib]]
+name = "loi_079"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0-rc2"
+
+[[require]]
+name = "leancert"
+path = "vendor/leancert"

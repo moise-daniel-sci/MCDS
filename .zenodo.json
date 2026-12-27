@@ -1,0 +1,44 @@
+{
+  "title": "MCDS_Lean v5.3.0 — Ab Initio Boltzmann Freeze, LISA Anisotropic-Stress GW Spectrum & Joint Multi-Probe Bayesian Verification",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "DANIEL, Moïse",
+      "affiliation": "Chercheur indépendant — Cadre Unifié Structurel CSU/MCDS"
+    }
+  ],
+  "publication_date": "2026-12-15",
+  "description": "<p>Version v5.3.0 (2026-12-15, suite de v5.2.0, v5.1.0 et v5.0.0 DOI 10.5281/zenodo.25206930) ajoutant sous Lean 4 / Mathlib v4.36.0-rc2 le gel cinétique de Boltzmann (MCDS/EDP079BoltzmannFreezeAndLISAP10.lean) et la dérivation ab initio du tenseur énergie-impulsion anisotrope Π_ij^TT et des bornes BBN/PTA/LVK/LISA (MCDS/EDP079GWAnisotropicStressP10.lean).</p><p><strong>[RÉSULTAT CERTIFIÉ]</strong> La compilation lake --wfail build réussit sans avertissement ; l'audit intégral PublicationAudit.lean n'utilise que propext, Classical.choice et Quot.sound, sans aucun sorry.</p><p><strong>[PISTE EXPLORATOIRE]</strong> Intégration ODE Boltzmann (η_B = 6,0883e-10, -0,29σ), spectre GW LISA ab initio (ΔN_eff = 1,66e-3 < 0,17) et analyse bayésienne conjointe multi-sondes sur 65 observables DESI + CC + SPARC + JWST/ALMA (ln B_scr/MOND = +23,59).</p>",
+  "keywords": [
+    "EDP 079",
+    "Lean 4",
+    "formal verification",
+    "baryogenesis BARM",
+    "topological solitons",
+    "induration screening",
+    "matter assembly cascade",
+    "homochirality",
+    "JWST extended disks",
+    "Bayesian evidence"
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "version": "v5.3.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25206930",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23885787",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25150208",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

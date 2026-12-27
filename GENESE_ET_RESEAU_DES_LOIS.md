@@ -1,0 +1,16 @@
+# Genèse, Architecture Axiomatique et Réseau des Lois de l'EDP 079 (`MCDS_Lean`)
+
+## 1. Généalogie complète en six niveaux
+1. **Niveau 0 — Opération génératrice `Δ` et Clôture Architecturale (RSU)** : $\Delta : \emptyset \to (I, E, \partial)$ engendre distinctions, objets $O = \{x \mid D(x) = 0\}$, relations, dynamiques $\lambda_n$, invariants $\Sigma$ et systèmes complexes $C_5$ ($\Delta \in C_5$ et $C_5 \to \Delta$, sceau $\infty$).
+2. **Niveau 1 — Ontologie du Vide Actif (`□V = 0`)** : Le vide actif $V$ obéit à $\square V = 0$ (homogène en CSU, géométrique en RSU au franchissement du seuil critique $\Delta S$), régulé par l'opérateur fractionnaire d'Atangana–Baleanu $\text{Box}_{\text{vasf}}^{(\alpha,\tau)}$, le verrou cinétique holonome $L_{\text{cin}} \equiv 0$ et le tenseur capillaire $T_{\text{Kort}} / I_{\text{top}}$.
+3. **Niveau 2 — Loi d'Auto-Référence, Advenance et Cycles I–V** : Boucle fermée $\mathbf{D} \to \psi_n \to \lambda_n \to T_{\mu\nu\_\text{eff}} \to G_{\mu\nu} \to \mathbf{D}$, gouvernée par la **Loi 0** (sélection), la **Loi 17** (fermeture opératoire), la **Loi 18** (continuité trans-cyclique), la **Loi 19** (advenance par mode fondamental instable $\lambda_0 < 0$) et la **Loi 20** (saturation universelle $C = C_{\max}$).
+4. **Niveau 3 — Cadre Opératoire CSU, 15 Équations Fondamentales et Corpus des 86 Lois (condensé en 43/45 lois liées)** : Projection sur $\mathcal{H}$ ($\Phi : \mathbb{R}^4 \to \mathcal{H}$, $\delta S[\Phi] = 0$, $D(\Psi_n) = \lambda_n \Psi_n$, condition de passage transmédian $[n^\mu \nabla_\mu \Phi]_{\partial V} = \kappa(\psi^\dagger \psi)$, jauge causale $g_{\mu\nu} U^\mu U^\nu = -c^2(1 - \rho_{\text{vide}}/\rho_{\text{critique}})$).
+5. **Niveau 4 — La Loi 079 Projetée en Régime Métrique-Spectral : l'EDP 079** :
+   - **Loi 0 & Loi 079** ($J_{\text{effective}}(r) = (V_0 + \alpha \tanh(\beta r)/r)(1 - e^{-5r})$) : élimination stricte de la singularité à l'origine, fixation de la rigidité géométrique $p(x)$ et de la viscosité effective $\nu$.
+   - **Loi 3 & Loi 5** ($I_{\text{top}}$ et $T_{\text{Kort}}$) : barrière capillaire empêchant tout *blow-up* et garantissant la coercivité biharmonique $a_4(x) \ge 13 > 0$.
+   - **Loi 6 & Loi 8** : conservation énergétique de Bohm / Lyapunov strict et clôture thermodynamique ($dS/dt = 0$), verrouillant le cycle limite supercritique et le point nodal spatial invariant $x_0 \approx 0,358$.
+6. **Niveau 5 — Objectif Principal (`MCDS_Lean`)** : Extraction et certification mécanisée sous Lean 4 (`0 sorry`, axiomes standards `[propext, Classical.choice, Quot.sound]`) des **lois universelles dirigeant toute classe d'EDP dissipatives-convectives non auto-adjointes**.
+
+## 2. Discipline Épistémique
+- **[RÉSULTAT CERTIFIÉ]** : Tout théorème compilé sans `sorry` dans `MCDS_Lean` (Piliers I–XXXI, Chaîne Génératrice, `EDP079Unifie.lean`, Phases I–VII, Chantiers Acte II), strictement sous ses hypothèses explicites.
+- **[PISTE EXPLORATOIRE]** : Simulations numériques Python/Jupyter, interprétations astrophysiques/cosmologiques et conjectures continues ouvertes.

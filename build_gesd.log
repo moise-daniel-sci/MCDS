@@ -1,0 +1,1561 @@
+﻿'EDP079.SevenPointExistence.edp079SevenAlignPoly_eq_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonMat_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenBox_coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_center_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.InteractionTests.edp079N15Spike_crossEnergy_distance_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.InteractionTests.edp079N15Spike_crossEnergy_distance_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.InteractionTests.edp079N15Spike_force_additive_distance_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.InteractionTests.edp079N15Spike_force_defect_distance_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SpectralTests.edp079FourPoint_equalEnergy_spectral_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveQuotientGeometry.quadraticTransportCost_strictMinimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EffectiveQuotientGeometry.flatQuotientModel_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_energy_decrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_energy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079DissipativeSystemOfSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationFormFactor_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenAlignPoly_sub_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.oddGluing_nodalEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079GluingTower_nodalEntropy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079GluingTower_nodalEntropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079GluingTower_nodalEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079OmegaNodalEntropy_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.oddGluing_nodalEntropy_of_energy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_fixed_align_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_asymmetric_box_exists_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079SevenCheckerboard_dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079SevenCheckerboard_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079SevenCheckerboard_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenFirstForce_pos_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenAlign_zero_force_eigenstate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_align_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenFirstForce_eq_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079_seven_points_checkerboard_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_sub_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_dist_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_contraction_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_of_row_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonErrorMatrix_center_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonStep_fixed_point_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_asymmetric_box_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenNewtonErrorMatrix_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.SevenPointExistence.edp079SevenPoint_primitive_branch_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079InformationCost_four_point_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079NodalEntropy_smul_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079NodalEntropy_radial_no_clausius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079TwoSpike_nodalEntropy_separations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.oddGluing_nodalModularEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationEnergy_zero_iff_nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationEnergy_zero_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationEnergy_zero_iff_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.evenGluing_fourPoint_force_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.evenGluing_fourPoint_force_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079ForceGraphDistance_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079ForceGraphDistance_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079ForceGraphDistance_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079ForceGraphDistance_zero_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.T1_radial_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.T1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.C1_checkerboard_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.C1_checkerboard_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.C1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_jacobian_of_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_seven_jacobian_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_seven_polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_seven_box_jacobian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.StructuralTests.M1_literal_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianWalk_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_zero_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079BinaryDefect_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079TernaryDefect_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Energy_seven_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079_zero_graph_disconnected_but_binary_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079_ternary_defect_consecutive_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079_quaternary_defect_nonzero_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079_quinary_defect_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079_quinary_defect_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079_higher_order_defects_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079BinaryDefect_eq_zero_of_dist_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079TernaryDefect_eq_zero_of_diameter_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079QuaternaryDefect_eq_zero_of_diameter_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Cubic_fderiv_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079IndurationForce_fderiv_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraph_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianGraphEDist_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_spike_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_spike_eq_zero_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianAdj_dist_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_coordinate_eq_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_adj_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddFive_jacobian_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddFive_jacobian_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddFive_energy_force_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079SevenSpike_jacobian_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079SevenSpike_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Seven_jacobian_entries_34_45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Seven_jacobian_34_45_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079SevenBox_jacobian_edges_34_45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Seven_jacobian_chain_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079SevenBox_jacobian_inner_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddGluing_jacobian_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Checkerboard_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddFive_jacobian_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_activates_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddFive_scaled_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddGluing_four_jacobian_bridge_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddGluing_four_jacobian_bridge_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079SevenSpike_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079LocalizedPerturbation_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjectiveState_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDirichlet_parametrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079JacobianAdj_absent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_energy_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_silent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_inner_wall_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_boundary_polynomial_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_inner_wall_boundary_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_localized_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_inner_jacobian_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_inner_jacobian_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_jacobian_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_jacobian_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_jacobian_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_jacobian_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_jacobian_has_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSymmetricSilent_scaled_fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleSilent_scaled_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_affine_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_infinity_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_eigenvalue_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddGluing_force_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079OddGluing_fderiv_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_trace_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_characteristic_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOddSilent_characteristic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Energy_hessian_eq_force_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_zero_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_interior_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_interior_entries_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_quartic_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_positive_quadratic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_negative_quadratic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_wall_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_wall_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079Matrix_eigenvalue_iff_det_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOddSilent_positive_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_eigenspace_smul_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_spectral_sign_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_trace_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_spectral_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourInteriorJacobian_signature_by_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_graph_wall_not_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Four_spectral_wall_not_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_kernel_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_exact_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_hierarchy_edge_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_boundary_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FourProjective_distance_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOpenCell_adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSilent_nonzero_projective_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOpenCell_exact_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOpenCell_diameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_noncentral_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic_intersection_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic12_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic23_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_bzero_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_azero_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_aeqb_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_beqc_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_b4a_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conics_b4c_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_conic_rays_wall_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_no_conic_on_two_linear_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_iff_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearVertex_projectively_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearVertex_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWall_intersection_unique_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearVertex_scaled_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicPolynomial_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicGradient_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_gradient_not_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWall_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_common_gradients_not_parallel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_common_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWall_normals_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_projectively_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_linearWall_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementWall_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangement_intersection_iff_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangement_intersection_unique_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_wall_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_multiplicity_histogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicParam_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_section_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_chart_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicPolynomial_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_nonanchor_unique_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicParam_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicSectionHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicCut_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicParam_other_wall_iff_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicCut_distinct_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementWall_has_nonspectral_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_no_common_interior_linear_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_arrangement_free_segment_spectral_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_spectral_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_characteristic_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralTrace_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_zero_mode_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_slice_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralSliceQuartic_strictAnti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_slice_unique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_stability_segment_avoids_arrangement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_stability_segment_endpoint_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_stability_segment_endpoint_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOrderedEigenvalues_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_eq_sign_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralSignature_two_negative_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079DiscreteIndurationEnergy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_self_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_eq_of_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_force_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_equilibrium_signature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_from_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Five_stability_segment_nonstationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorEnergy_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_affine_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_simpson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVFPotential_has_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVFPotential_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_interior_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_step_exists_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeInteriorStep_solves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeInteriorSystem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079FIndurationDirichlet_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorEmbedding_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorEmbedding_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_interior_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorForce_average_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_unique_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDissipativeAVF_existsUnique_small_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_existsUnique_small_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveOddSilent_decay_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_amplitude_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079Force_eigenray_relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079CubicRelaxation_inverse_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079AVF_linear_decay_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.edp079AVF_linear_decay_factor_abs_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjective_dissipative_existsUnique_small_effective_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementVertex_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.oddGluing_dissipative_existsUnique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079NineOdd_dissipative_existsUnique_small_effective_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.edp079IndurationDissipativeAVF_existsUnique_of_energy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.oddGluing_dissipative_existsUnique_of_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:17869:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveConicCut', which is 'noncomputable'
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:17916:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:17919:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveGridInterval', which is 'noncomputable'
+'EDP079.RelationalHierarchy.edp079FiveConicParam_isEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicFiniteArc_interior_avoids_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicFiniteArc_endpoints_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridCell_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridInterval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGrid_affine_walls_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGrid_cell_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridCell_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGrid_connectedComponent_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGrid_distinct_cell_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridIntervalHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridCellHomeomorphDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementWall_has_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicSectionCompactificationCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:18197:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.decidableLT', which is 'noncomputable'
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:18201:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveConicSignInterval', which is 'noncomputable'
+'EDP079.RelationalHierarchy.edp079FiveConicParam_wallFree_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicSignPiece_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicFiniteOpenArc_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicLeftRay_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicRightRay_connectedComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalBridge_existsUnique_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_projective_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalRate_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalRate_odd_silent_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_trajectory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalNormalizedEnergy_noncoercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalBridge_positive_step_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Force_fderiv_parameter_amplitude_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalRate_force_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079CosmologicalRate_odd_background_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079SampleQuadratic_center_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_components_separated_by_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicGlobalGauge_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicGlobalSection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicGlobalSectionCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicCircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConic_spectral_radical_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveGaugeMap_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveGaugeVector_global_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_toPlane_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicPlaneCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLocus_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLocusCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConic_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicOnePoint_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicParam_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:19618:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveProjectiveConicParam', which is 'noncomputable'
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_iff_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTailParam_eq_anchor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicNonvertex_avoids_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftTailInterior_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightTailInterior_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicTails_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_otherConic_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicFiniteArcs_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicLeftFinite_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicRightFinite_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertex_unique_arrangement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveArrangementVertex_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveArrangementVertex_mem_conicVertices_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicVertices_eq_global_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveArrangementConic_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWallVertexIndices_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWallVertexIndices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearWalls_incidence_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearHomogeneousParam_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearHomogeneousParam_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_ne_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveGramMap_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveGramMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectivePlane_t2Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearFiniteArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailParam_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailArcHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTailArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_two_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearParam_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearOnePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocusCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearCut_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearAnchor_eq_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearCut_eq_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearCutVertexIndex_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearOrderedCut_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearWallVertices_mem_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_index_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearFiniteArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLeftTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearRightTailArc_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLinearOrderedCut_between_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearTails_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLocus_mk_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearConicEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearConicEdges_intersection_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearLoci_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdges_distinctWalls_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdges_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearGlobalVertex_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicGlobalVertex_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_global_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveLinearEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveConicEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079Interval_vertex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079IntervalOpenHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdgeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveWallUnion_eq_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdges_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveEdge_isClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiniteArrangement_component_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveOpenEdge_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponents_eq_openEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponents_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveAffineParam_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveAffineCoordinates_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveAffineChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079ProjectiveHorizon_eq_linearLocus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComplement_eq_affineImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineWallComplement_unique_gridCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveWallComponent_eq_affineImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineWallComponent_eq_gridCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicAffine_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicAffine_sign_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineSignCode_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineChamberWitness_components_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_at_least_43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_isOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallGridCell_is_projectiveChamber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079VerticalStrip_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079VerticalBelow_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmallConic_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmallBelow_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmallBetween_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmall_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmall_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineWallComponent_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridProjectiveChambers_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_eq_gridUnion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridProjectiveChambers_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card_eq_gridSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallGridCell_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftSmall_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftConicCut_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftConicCut_lt_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftMiddleBelow_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftMiddleBetween_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddleConicCut_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddleConicCut_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddleBelow_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddleAbove_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddle_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleSmall_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleSmall_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_root_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_first_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_lower_lt_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveNegativeCell_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallUpper_root_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallUpper_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallUpperAbove_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallUpper_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSmallUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperSmall_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperUpper_forbidden_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperUpper_complement_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperUpperMixed_isPreconnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftUpper_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftUpper_components_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveLeftUpper_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperLeft_components_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperLeft_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperLeft_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleMiddle_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveGridSignRegion_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleUpper_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveMiddleUpper_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperMiddle_projectiveChambers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveUpperMiddle_projectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card_eq_gridSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveProjectiveChambers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:26958:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'connectedComponentIn', which is 'noncomputable'
+'EDP079.RelationalHierarchy.edp079FiveAffineChamber_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_nonneg_localization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MCDS\GeometrieEffectiveSystemesDissipatifs.lean:27948:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'edp079FiveSpectralSignature', which is 'noncomputable'
+'EDP079.RelationalHierarchy.edp079FiveAffineChamber_det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveChamberSpectrum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveChamberSpectrum_classes_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveChamberSpectralClass_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_second_not_both_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineChamber_closure_detZero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineChamber_secondZero_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveAffineChamber_closure_detSecondZero_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveInteriorJacobian_eigenvalue_scale_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralInvariants_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicVertexQ1_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicVertexQ1_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicVertexQ23_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicVertexQ23_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveRemarkableVertex_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveConicVertex_spectral_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveRemarkable_ratio_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_singular_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_pos_chart_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCore_cone_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveDetCoreB_neg_of_spectralDet_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_a_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_c_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_four_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_fourC_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_ab_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_bc_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_a_two_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_wall_four_two_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_remarkable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RelationalHierarchy.edp079FiveSpectralDet_vertex_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.edp079FLRWBridge_of_scaleFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.edp079FLRWBridge_const_hubble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_redshift_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_critical_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_critical_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_critical_antitone_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_critical_DESI_DH_incompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.mcdsVCircular_sq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.mcdsAccelerationLaw_relative_anomaly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.hasDerivAt_loi079HEff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_bounce_slope_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079HEff_disjoint_from_volumetric_dilution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.loi079CoupledHubbleSq_monotone_in_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ObservationalAudit.loi079QCosmo_tendsto_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079OmegaEff_tendsto_bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ObservationalAudit.loi079CoupledHubbleSq_DESI_DH_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OpenFrontiers.conic0Affine_reduced_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.spectralDetAffine_and_conic0_diagonal_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OpenFrontiers.spectralSecondAffine_pos_of_pos_far_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OpenFrontiers.spectralSecondAffine_pos_of_neg_far_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OpenFrontiers.wallCrossing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.discreteStep_wallCrossing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.silentRay_invariant_of_eigenforce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.indurationBalance_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.discreteMeshAccelerationScale_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.OpenFrontiers.multiScale_cluster_to_galaxy_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.DynamicResponseObservables.staticSusceptibility_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.DynamicResponseObservables.charPolyModSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.DynamicResponseObservables.infrared_PSD_scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.DynamicResponseObservables.centralAcnode_infrared_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.DynamicResponseObservables.charPolyModSq_ultraviolet_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VertexFrequencySpectra.charPolyModSq_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VertexFrequencySpectra.lorentzian_halfPower_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VertexFrequencySpectra.vertex34_charPolyModSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VertexFrequencySpectra.vertex34_staticSusceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VertexFrequencySpectra.geometricMean_attenuation_Q11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VertexFrequencySpectra.geometricMean_attenuation_Q23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RealityFilters.filter1_energy_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RealityFilters.filter1_dynamics_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RealityFilters.filter2_emergent_spectral_ratio_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RealityFilters.filter3_falsified_by_acceleration_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RealityFilters.filter3_falsified_by_scale_ratio_deviation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RealityFilters.filter1_step_generator_mesh_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.RealityFilters.filter1_jacobianGraph_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RealityFilters.filter1_five_regular_locus_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.RealityFilters.filter1_five_projective_chambers_renormalized_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ContinuumLimit.discrete_induration_continuum_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.CausalLocking.causal_subluminal_and_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.CausalLocking.disformal_mismatch_speed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.CausalLocking.lensing_refractive_index_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.IsotropicGhostFree3D.isotropicInduration3D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.IsotropicGhostFree3D.isotropicInduration3D_reduces_to_1D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.IsotropicGhostFree3D.ostrogradski_ghost_if_linear_accel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.IsotropicGhostFree3D.dhost_degeneracy_kinetic_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VariationalBounceClosure.bounce_turning_point_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VariationalBounceClosure.bounce_subcritical_expansion_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VariationalBounceClosure.bounce_supercritical_forbidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VariationalBounceClosure.bounce_max_expansion_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_monotone_in_redshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_DESI_window_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.DESIBounceCoupling.bounceCoupledHubbleSq_DESI_DR2_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VariationalBridge.causalGauge_from_induration_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.VariationalBridge.screeningResponseAction_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VariationalBridge.induration_screening_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.VariationalBridge.screenedAcceleration_from_variational_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.IntegralCosmologicalObservables.comovingTransverseDistance_darboux_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.IntegralCosmologicalObservables.luminosityDistance_darboux_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OperatorConsistency.quartic_induration_operator_consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.OperatorConsistency.quadratic_induration_operator_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ConformalONeill.conformalSectionalCurvature2D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ConformalONeill.conformalSectionalCurvature2D_homothety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ConformalONeill.oneill_curvature_nondecreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.WallRootClassification.spectralDet_wall_a_zero_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.WallRootClassification.spectralDet_wall_b_eq_4a_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.WallRootClassification.spectralDet_wall_c_zero_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.WallRootClassification.spectralDet_wall_b_eq_4c_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.WallRootClassification.spectralDet_wall_vertices_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EDP079.ChamberSecondInvariant.secondInvariant_spatial_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ChamberSecondInvariant.secondInvariant_global_far_strips_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EDP079.ChamberSecondInvariant.secondInvariant_boundary_walls_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

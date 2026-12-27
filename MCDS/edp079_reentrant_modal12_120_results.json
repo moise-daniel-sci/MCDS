@@ -1,0 +1,23 @@
+{
+  "time": [
+    {
+      "N": 12,
+      "nu": 0.2,
+      "duration": 120.0,
+      "initial_amplitude": 0.1,
+      "probe_x": 0.36870593981424826,
+      "linear_rightmost": [
+        0.053880731274852864,
+        138.62797577781168
+      ],
+      "tail_amplitude": 0.05755108756285725,
+      "previous_amplitude": 0.05754096495600006,
+      "tail_peak_count": 1322,
+      "peak_frequency": 22.026211358255242,
+      "period_relative_std": 0.010792633055251702,
+      "steps": 3893990,
+      "max_abs_probe": 0.07504765341484962,
+      "tail_relative_change": 0.00017588906284585665
+    }
+  ]
+}

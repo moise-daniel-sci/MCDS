@@ -1,0 +1,124 @@
+[
+  {
+    "modes": 8,
+    "harmonics": 5,
+    "probe_x": 0.36870593981424826,
+    "linear_threshold": 0.1801656652641618,
+    "linear_omega": 138.64742333802897,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.010000269214870502,
+        "nu": 0.18076421534289744,
+        "omega": 138.639205973149,
+        "frequency": 22.065114936962082,
+        "scaled_retained_residual": 1.1036250081515131e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 6.973986585705224e-10,
+        "ratio_A2_over_delta_nu": 0.16707939389321688,
+        "floquet": {
+          "phase_multiplier_error": 3.752553823233029e-14,
+          "max_transverse_multiplier": 0.9998527083785224,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.030006749824414168,
+        "nu": 0.1855560336015929,
+        "omega": 138.57509711811974,
+        "frequency": 22.054911695788217,
+        "scaled_retained_residual": 3.3776702501211078e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 1.9678059473677073e-07,
+        "ratio_A2_over_delta_nu": 0.16703961188932212,
+        "floquet": {
+          "phase_multiplier_error": 1.6462387009141821e-12,
+          "max_transverse_multiplier": 0.9986992993357031,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.05002703863034189,
+        "nu": 0.1951826006711437,
+        "omega": 138.4546966875708,
+        "frequency": 22.03574937211596,
+        "scaled_retained_residual": 4.634035600047432e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 2.639020667169726e-06,
+        "ratio_A2_over_delta_nu": 0.16665881062244728,
+        "floquet": {
+          "phase_multiplier_error": 7.799050294465815e-11,
+          "max_transverse_multiplier": 0.9965049231272073,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      }
+    ],
+    "branch_side": "above",
+    "loglog_exponent": 0.49966233853748665,
+    "loglog_prefactor": 0.40779178832932345,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  },
+  {
+    "modes": 12,
+    "harmonics": 5,
+    "probe_x": 0.36870593981424826,
+    "linear_threshold": 0.18014101314201458,
+    "linear_omega": 138.64501307643593,
+    "samples": [
+      {
+        "first_harmonic_amplitude": 0.01,
+        "peak_to_peak_half_amplitude": 0.010000252481757746,
+        "nu": 0.1807386346045992,
+        "omega": 138.63677827291804,
+        "frequency": 22.064728556469984,
+        "scaled_retained_residual": 1.1537511632561624e-17,
+        "scaled_omitted_rms_relative_to_amplitude": 7.929771380396562e-10,
+        "ratio_A2_over_delta_nu": 0.16733845077516793,
+        "floquet": {
+          "phase_multiplier_error": 1.383337888682945e-13,
+          "max_transverse_multiplier": 0.9998529195436698,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      },
+      {
+        "first_harmonic_amplitude": 0.03,
+        "peak_to_peak_half_amplitude": 0.030006334317269776,
+        "nu": 0.18552107224361725,
+        "omega": 138.57256982621706,
+        "frequency": 22.05450946478927,
+        "scaled_retained_residual": 3.756505039293363e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 2.171164125402127e-07,
+        "ratio_A2_over_delta_nu": 0.16735505728766956,
+        "floquet": {
+          "phase_multiplier_error": 1.6089352072867769e-12,
+          "max_transverse_multiplier": 0.9987020757960652,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      },
+      {
+        "first_harmonic_amplitude": 0.05,
+        "peak_to_peak_half_amplitude": 0.05002539041662048,
+        "nu": 0.19511988359175855,
+        "omega": 138.4521488630777,
+        "frequency": 22.035343873253755,
+        "scaled_retained_residual": 4.258106428679547e-15,
+        "scaled_omitted_rms_relative_to_amplitude": 2.841470060644223e-06,
+        "ratio_A2_over_delta_nu": 0.16707132188182316,
+        "floquet": {
+          "phase_multiplier_error": 1.0061618205270406e-11,
+          "max_transverse_multiplier": 0.996516088893804,
+          "rtol": 2e-08,
+          "atol": 2e-10
+        }
+      }
+    ],
+    "branch_side": "above",
+    "loglog_exponent": 0.49979495612536873,
+    "loglog_prefactor": 0.4084973961119805,
+    "note": "Finite-dimensional numerical branch; existence and stability are not certified."
+  }
+]
