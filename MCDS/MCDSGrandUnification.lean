@@ -8,7 +8,8 @@ import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
 import MCDS.EDP079LandauerRegularizationBridge
 import MCDS.EDP079SaturationHorizonPillarXLVI
-import MCDS.EDP079PostSaturationClampingPillarXLVII
+
+import MCDS.EDP079CumulativeDissipationPillarXLVIII
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1383,4 +1384,11 @@ export MCDS.EDP079PostSaturationClampingPillarXLVII (mcds_pillar_xlvii_post_satu
 
 #print axioms mcds_pillar_xlvii_post_saturation_certificate
 
-end ExtensionPillarXLVII
+end ExtensionPillarXLVII-- ============================================================================
+-- EXPORT DU PILIER XLVIII : ENERGIE CUMULEE DISSIPEE SUR [0, T]
+-- ============================================================================
+namespace ExtensionPillarXLVIII
+open MCDS.EDP079CumulativeDissipationPillarXLVIII
+export MCDS.EDP079CumulativeDissipationPillarXLVIII (mcds_pillar_xlviii_cumulative_dissipation_certificate)
+#print axioms mcds_pillar_xlviii_cumulative_dissipation_certificate
+end ExtensionPillarXLVIII
