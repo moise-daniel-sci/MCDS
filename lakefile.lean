@@ -1,11 +1,7 @@
 import Lake
 open Lake DSL
 
-package «MCDS» where
-  leanOptions := #[
-    ⟨`pp.unicode.fun, true⟩,
-    ⟨`warningAsError, false⟩
-  ]
+package «MCDS»
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "v4.36.0-rc2"
