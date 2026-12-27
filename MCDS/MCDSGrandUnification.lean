@@ -6,6 +6,7 @@ import MCDS.UnifiedFieldNonFragmentedNHCE
 import MCDS.SpectralLandauerPrinciple
 import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
+import MCDS.EDP079LandauerRegularizationBridge
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1339,3 +1340,17 @@ export MCDS.GeometricInformationStateEquation (mcds_pillar_xliv_geometric_state_
 #print axioms mcds_pillar_xliv_geometric_state_equation_certificate
 
 end ExtensionPillarXLIV
+
+-- ============================================================================
+-- EXPORT DU PILIER XLV : REGULARISATION LANDAUER-RICCI DE L'EDP 079
+-- ============================================================================
+
+namespace ExtensionPillarXLV
+
+open MCDS.EDP079LandauerRegularizationBridge
+
+export MCDS.EDP079LandauerRegularizationBridge (mcds_pillar_xlv_edp079_landauer_bridge_certificate)
+
+#print axioms mcds_pillar_xlv_edp079_landauer_bridge_certificate
+
+end ExtensionPillarXLV

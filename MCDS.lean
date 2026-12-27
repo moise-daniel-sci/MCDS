@@ -107,3 +107,4 @@ import MCDS.UnifiedFieldNonFragmentedNHCE
 import MCDS.SpectralLandauerPrinciple
 import MCDS.EmergentSpectralRicciCurvature
 import MCDS.GeometricInformationStateEquation
+import MCDS.EDP079LandauerRegularizationBridge
