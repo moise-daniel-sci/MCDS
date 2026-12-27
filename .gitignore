@@ -6,3 +6,7 @@
 
 *.bundle
 
+
+Universal_Law_Reentrant_Flutter/
+vendor/leancert/
+
