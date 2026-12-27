@@ -111,3 +111,4 @@ import MCDS.EDP079LandauerRegularizationBridge
 import MCDS.EDP079SaturationHorizonPillarXLVI
 import MCDS.EDP079PostSaturationClampingPillarXLVIIrnimport MCDS.EDP079CumulativeDissipationPillarXLVIIIrn
 import MCDS.EDP079TopologicalBifurcationPillarXLIX
+import MCDS.NonlinearSpectralClosurePillarL

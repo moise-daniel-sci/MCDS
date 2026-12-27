@@ -11,6 +11,7 @@ import MCDS.EDP079SaturationHorizonPillarXLVI
 
 import MCDS.EDP079CumulativeDissipationPillarXLVIII
 import MCDS.EDP079TopologicalBifurcationPillarXLIX
+import MCDS.NonlinearSpectralClosurePillarL
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1399,3 +1400,9 @@ open MCDS.EDP079TopologicalBifurcationPillarXLIX
 export MCDS.EDP079TopologicalBifurcationPillarXLIX (mcds_pillar_xlix_topological_bifurcation_certificate)
 #print axioms mcds_pillar_xlix_topological_bifurcation_certificate
 end ExtensionPillarXLIX
+
+namespace ExtensionPillarL
+open MCDS.NonlinearSpectralClosurePillarL
+export MCDS.NonlinearSpectralClosurePillarL (mcds_pillar_l_nonlinear_spectral_closure_certificate)
+#print axioms mcds_pillar_l_nonlinear_spectral_closure_certificate
+end ExtensionPillarL
