@@ -3,6 +3,9 @@ import MCDS.AdaptiveSelfModulationNHCE
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.OpenTopologicalReconfigurationNHCE
 import MCDS.UnifiedFieldNonFragmentedNHCE
+import MCDS.SpectralLandauerPrinciple
+import MCDS.EmergentSpectralRicciCurvature
+import MCDS.GeometricInformationStateEquation
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1294,3 +1297,45 @@ export MCDS.UnifiedFieldNonFragmentedNHCE (mcds_pillar_xli_non_fragmented_nhce_c
 #print axioms mcds_pillar_xli_non_fragmented_nhce_certificate
 
 end ExtensionPillarXLI
+
+-- ============================================================================
+-- EXPORT DU PILIER XLII : PRINCIPE DE LANDAUER SPECTRAL & OBSTRUCTION DE PHASE
+-- ============================================================================
+
+namespace ExtensionPillarXLII
+
+open MCDS.SpectralLandauerPrinciple
+
+export MCDS.SpectralLandauerPrinciple (mcds_pillar_xlii_spectral_landauer_certificate)
+
+#print axioms mcds_pillar_xlii_spectral_landauer_certificate
+
+end ExtensionPillarXLII
+
+-- ============================================================================
+-- EXPORT DU PILIER XLIII : COURBURE GEOMETRIQUE EMERGENTE SUR GRAPHE SPECTRAL
+-- ============================================================================
+
+namespace ExtensionPillarXLIII
+
+open MCDS.EmergentSpectralRicciCurvature
+
+export MCDS.EmergentSpectralRicciCurvature (mcds_pillar_xliii_emergent_ricci_certificate)
+
+#print axioms mcds_pillar_xliii_emergent_ricci_certificate
+
+end ExtensionPillarXLIII
+
+-- ============================================================================
+-- EXPORT DU PILIER XLIV : EQUATION D'ETAT GEOMETRIQUE-INFORMATIONNELLE
+-- ============================================================================
+
+namespace ExtensionPillarXLIV
+
+open MCDS.GeometricInformationStateEquation
+
+export MCDS.GeometricInformationStateEquation (mcds_pillar_xliv_geometric_state_equation_certificate)
+
+#print axioms mcds_pillar_xliv_geometric_state_equation_certificate
+
+end ExtensionPillarXLIV

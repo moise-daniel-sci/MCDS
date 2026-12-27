@@ -139,3 +139,16 @@ Prends connaissance de cet état certifié à jour (Piliers I à XXXI). Analyse 
 - **[RÉSULTAT CERTIFIÉ — Pilier XLI]** `MCDS/UnifiedFieldNonFragmentedNHCE.lean` (`MCDS.UnifiedFieldNonFragmentedNHCE.mcds_pillar_xli_non_fragmented_nhce_certificate`) :
   - Certifie la perte stricte de cohérence par fragmentation `E₀ / k < γ_crit · E₀` pour tout découpage en `k ≥ 2` sous-entités découplées lorsque `E₀ > 0` et `1 / k < γ_crit`, ainsi que la préservation de la borne projective unifiée `0 < γ_crit · E₀ ≤ E₀`.
 - **Portée formelle** : Ces théorèmes portent strictement sur les propriétés algébriques, topologiques et asymptotiques des modèles abstraits définis dans leurs signatures Lean ; ils ne constituent pas une validation matérielle ou empirique.
+
+---
+
+## Nouveaux Jalons Certifiés — Thermodynamique Spectrale & Géométrie Émergente (Piliers XLII à XLIII)
+- **Point d'entrée maître** : `MCDS/MCDSGrandUnification.lean` exporte désormais les **Piliers I à XLIII**, vérifiés exclusivement sous `[propext, Classical.choice, Quot.sound]` sans aucun `sorry` ni `axiom` personnalisé.
+- **[RÉSULTAT CERTIFIÉ — Pilier XLII]** `MCDS/SpectralLandauerPrinciple.lean` (`MCDS.SpectralLandauerPrinciple.mcds_pillar_xlii_spectral_landauer_certificate`) :
+  - Établit la positivité stricte de la borne de Landauer spectrale `spectralLandauerFloor T_eff S_init S_final = T_eff · (S_init - S_final) > 0` pour `T_eff > 0` et `S_final < S_init`.
+  - Démontre la pénalité stricte induite par l'invariant d'obstruction de phase `H_{C¹}(G)` (`spectralLandauerFloor < obstructedLandauerCost`) dès que `d_phase ≥ 1` et `κ_mode > 0`, imposant `Q_tot > 0`.
+- **[RÉSULTAT CERTIFIÉ — Pilier XLIII]** `MCDS/EmergentSpectralRicciCurvature.lean` (`MCDS.EmergentSpectralRicciCurvature.mcds_pillar_xliii_emergent_ricci_certificate`) :
+  - Définit la courbure de Ricci discrète émergente `spectralPairRicciCurvature w d₁ d₂ = 2w / (d₁ + d₂)` et certifie `0 < κ_Ric ≤ 1` sous `0 < w` et `w ≤ min(d₁, d₂)`.
+  - Démontre la contraction géodésique discrète `0 ≤ (1 - κ_Ric) * δ₀ < δ₀` pour toute séparation initiale `δ₀ > 0`.
+- **[RÉSULTAT CERTIFIÉ — Pilier XLIV]** `MCDS/GeometricInformationStateEquation.lean` (`MCDS.GeometricInformationStateEquation.mcds_pillar_xliv_geometric_state_equation_certificate`) :
+  - Unifie les Piliers XLII et XLIII en démontrant que toute courbure de Ricci émergente positive `κ_Ric > 0` sur un système d'entropie initiale `S₀ > 0` à température effective `T_eff > 0` impose un plancher dissipatif strictement positif `geometricInformationDissipationFloor = T_eff · κ_Ric · S₀ + d_phase · κ_mode > 0`, interdisant tout régime de courbure sans dissipation (`0 < Q_tot`).

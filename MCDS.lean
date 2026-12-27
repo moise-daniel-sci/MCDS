@@ -104,3 +104,6 @@ import MCDS.AdaptiveSelfModulationNHCE
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.OpenTopologicalReconfigurationNHCE
 import MCDS.UnifiedFieldNonFragmentedNHCE
+import MCDS.SpectralLandauerPrinciple
+import MCDS.EmergentSpectralRicciCurvature
+import MCDS.GeometricInformationStateEquation
