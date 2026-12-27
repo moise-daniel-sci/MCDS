@@ -3,8 +3,8 @@ open Lake DSL
 
 package «MCDS» where
   leanOptions := #[
-    ⟨pp.unicode.fun, true⟩,
-    ⟨warningAsError, false⟩
+    ⟨`pp.unicode.fun, true⟩,
+    ⟨`warningAsError, false⟩
   ]
 
 require mathlib from git
@@ -12,4 +12,4 @@ require mathlib from git
 
 @[default_target]
 lean_lib «MCDS» where
-  globs := #[.submodules MCDS]
+  globs := #[.submodules `MCDS]
