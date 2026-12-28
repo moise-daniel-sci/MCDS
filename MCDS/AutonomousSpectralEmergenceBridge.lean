@@ -1488,7 +1488,7 @@ theorem davis_kahan_dominant_spectral_projector_bound
     (v_n v_next : Fin N → ℝ) (eig_n δ_n ε_n : ℝ)
     (hv_n_norm : dotProduct v_n v_n = 1)
     (hv_next_norm : dotProduct v_next v_next = 1)
-    (hδ_pos : 0 < δ_n)
+    (_hδ_pos : 0 < δ_n)
     (heig_n : ∀ w : Fin N → ℝ, dotProduct v_n w = 0 →
       dotProduct w (G_n *ᵥ w) ≤ (eig_n - δ_n) * dotProduct w w)
     (hquad_decomp : dotProduct v_next (G_n *ᵥ v_next) =
