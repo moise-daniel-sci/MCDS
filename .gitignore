@@ -1,0 +1,7 @@
+.lake/
+*.olean
+*.zip
+*.backup*
+*.disabled
+CLAUDE.md
+MCDS/.git/
