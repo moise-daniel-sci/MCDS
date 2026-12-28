@@ -728,6 +728,75 @@ theorem non_diagonal_acute_dissipative_reorganization_bound
 #print axioms isometry_rotation_violates_dissipative_bound
 #print axioms non_diagonal_acute_dissipative_reorganization_bound
 
+/-- **I3. Borne universelle pour toute contraction stricte uniforme (`‖Tx‖² ≤ q² ‖x‖²`, `q² < 1`)** :
+Pour *tout* opérateur linéaire `T` (même non symétrique et non diagonal) vérifiant
+`stateNormSq (T *ᵥ x) ≤ q2 * stateNormSq x` avec `q2 < 1` et `T *ᵥ x ≠ 0` (`x ≠ 0`),
+on a `‖x‖² · ‖P(Tx) - P(x)‖_F² ≤ (2 / (1 - q2)) · (‖x‖² - ‖Tx‖²)`. -/
+theorem strict_contraction_universal_reorganization_bound
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ) (x : Fin N → ℝ)
+    {q2 : ℝ} (hq2 : q2 < 1) (hx : x ≠ 0) (hy : T *ᵥ x ≠ 0)
+    (h_strict : stateNormSq (T *ᵥ x) ≤ q2 * stateNormSq x) :
+    let y := T *ᵥ x
+    stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      (2 / (1 - q2)) * (stateNormSq x - stateNormSq y) := by
+  dsimp only
+  set y : Fin N → ℝ := T *ᵥ x
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have h1q : 0 < 1 - q2 := by linarith
+  have h_proj_le_two : matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤ 2 := by
+    rw [dominantProjector_frobDistSq_eq hx hy]
+    have hnonneg : 0 ≤ 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x) := by
+      positivity
+    linarith
+  have h_lhs : stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      2 * stateNormSq x := by
+    calc stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x)
+        ≤ stateNormSq x * 2 := mul_le_mul_of_nonneg_left h_proj_le_two hx_pos.le
+      _ = 2 * stateNormSq x := by ring
+  have hD : (1 - q2) * stateNormSq x ≤ stateNormSq x - stateNormSq y := by
+    calc (1 - q2) * stateNormSq x
+        = stateNormSq x - q2 * stateNormSq x := by ring
+      _ ≤ stateNormSq x - stateNormSq y := sub_le_sub_left h_strict (stateNormSq x)
+  have h_rhs : 2 * stateNormSq x ≤ (2 / (1 - q2)) * (stateNormSq x - stateNormSq y) := by
+    calc 2 * stateNormSq x
+        = (2 / (1 - q2)) * ((1 - q2) * stateNormSq x) := by
+          rw [← mul_assoc, div_mul_cancel₀ (2 : ℝ) h1q.ne']
+      _ ≤ (2 / (1 - q2)) * (stateNormSq x - stateNormSq y) :=
+          mul_le_mul_of_nonneg_left hD (div_nonneg (by norm_num) h1q.le)
+  exact le_trans h_lhs h_rhs
+
+/-- **I4. Condition nécessaire exacte à la frontière (`‖T‖ = 1`)** :
+Si un opérateur `T` admet une borne dissipative uniforme `‖x‖² ‖P(Tx) - P(x)‖_F² ≤ C · D(x)`
+pour tout `x ≠ 0` (`Tx ≠ 0`), alors **tout** vecteur isométrique `u ≠ 0`
+(`stateNormSq (T *ᵥ u) = stateNormSq u`) est nécessairement vecteur propre de `T`
+(`∃ β : ℝ, T *ᵥ u = β • u`). -/
+theorem unit_norm_contraction_necessary_condition
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ) (C : ℝ)
+    (h_bound : ∀ x : Fin N → ℝ, x ≠ 0 → T *ᵥ x ≠ 0 →
+      stateNormSq x * matrixFrobDistSq (dominantProjector (T *ᵥ x)) (dominantProjector x) ≤
+        C * (stateNormSq x - stateNormSq (T *ᵥ x)))
+    (u : Fin N → ℝ) (hu : u ≠ 0) (h_iso : stateNormSq (T *ᵥ u) = stateNormSq u) :
+    ∃ β : ℝ, T *ᵥ u = β • u := by
+  by_contra h_nocol
+  push Not at h_nocol
+  have hu_pos : 0 < stateNormSq u := stateNormSq_pos_of_ne_zero hu
+  have hTu_ne : T *ᵥ u ≠ 0 := by
+    intro h0
+    rw [h0] at h_iso
+    have hz : stateNormSq (0 : Fin N → ℝ) = 0 := by
+      unfold stateNormSq dotProduct; simp
+    linarith
+  have h_viol := isometry_rotation_violates_dissipative_bound u (T *ᵥ u) hu h_iso h_nocol
+  have h_le := h_bound u hu hTu_ne
+  rw [h_viol.1, mul_zero] at h_le
+  have h_pos : 0 < stateNormSq u * matrixFrobDistSq (dominantProjector (T *ᵥ u)) (dominantProjector u) :=
+    mul_pos hu_pos h_viol.2
+  linarith
+
+#print axioms strict_contraction_universal_reorganization_bound
+#print axioms unit_norm_contraction_necessary_condition
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
