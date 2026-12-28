@@ -1265,6 +1265,183 @@ theorem infinite_dim_no_gap_counterexample :
 #print axioms isometric_eigenspace_scalar_pm_one
 #print axioms infinite_dim_no_gap_counterexample
 
+-- ============================================================================
+-- L. DOMINATION ANTISYMETRIQUE SANS GAP SPECTRAL (DECOMPOSITION T = S + A)
+-- ============================================================================
+
+/-- **L1. Orthogonalité de `Sx` et `Ax` pour tout opérateur normal (`S A = A S`)** :
+Si `Sᵀ = S`, `Aᵀ = -A` et `S * A = A * S`, alors `S * A` est antisymétrique, donc
+`dotProduct (S *ᵥ x) (A *ᵥ x) = 0` pour tout `x`. -/
+theorem normal_symm_skew_orthogonal
+    {N : ℕ} (S A : Matrix (Fin N) (Fin N) ℝ)
+    (hS : Sᵀ = S) (hA : Aᵀ = -A) (hSA : S * A = A * S) (x : Fin N → ℝ) :
+    dotProduct (S *ᵥ x) (A *ᵥ x) = 0 := by
+  have h1 : dotProduct (S *ᵥ x) (A *ᵥ x) = dotProduct x ((Sᵀ * A) *ᵥ x) := by
+    unfold dotProduct
+    simp only [Matrix.mulVec, Matrix.mul_apply, Matrix.transpose_apply, dotProduct]
+    simp_rw [Finset.sum_mul, Finset.mul_sum]
+    rw [Finset.sum_comm]
+    refine Finset.sum_congr rfl fun j _ => ?_
+    rw [Finset.sum_comm]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    refine Finset.sum_congr rfl fun k _ => ?_
+    ring
+  have h2 : dotProduct (S *ᵥ x) (A *ᵥ x) = -dotProduct x ((S * A) *ᵥ x) := by
+    have h_comm : dotProduct (S *ᵥ x) (A *ᵥ x) = dotProduct (A *ᵥ x) (S *ᵥ x) :=
+      dotProduct_comm _ _
+    have hA_adj : dotProduct (A *ᵥ x) (S *ᵥ x) = dotProduct x ((Aᵀ * S) *ᵥ x) := by
+      unfold dotProduct
+      simp only [Matrix.mulVec, Matrix.mul_apply, Matrix.transpose_apply, dotProduct]
+      simp_rw [Finset.sum_mul, Finset.mul_sum]
+      rw [Finset.sum_comm]
+      refine Finset.sum_congr rfl fun j _ => ?_
+      rw [Finset.sum_comm]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      refine Finset.sum_congr rfl fun k _ => ?_
+      ring
+    rw [h_comm, hA_adj, hA, Matrix.neg_mul, hSA, Matrix.neg_mulVec, dotProduct_neg]
+  rw [hS] at h1
+  linarith
+
+/-- **L2. Théorème de domination antisymétrique sans gap spectral** :
+Soit `T = S + A` un opérateur normal (`Sᵀ = S`, `Aᵀ = -A`, `S * A = A * S`)
+sans aucune hypothèse de gap spectral uniforme (`‖T‖` peut atteindre `1` asymptotiquement).
+Si `S` satisfait la positivité contractante `stateNormSq (S *ᵥ x) ≤ dotProduct (S *ᵥ x) x`
+(ex. `0 ≤ S ≤ I`, y compris `S eₙ = rₙ eₙ` avec `rₙ → 1`) et si la partie antisymétrique
+est dominée par la dissipation (`stateNormSq (A *ᵥ x) ≤ C_A * (stateNormSq x - stateNormSq (T *ᵥ x))`,
+`0 ≤ C_A`), alors pour tout `x ≠ 0` avec `T *ᵥ x ≠ 0` :
+`‖x‖² · ‖P(Tx) - P(x)‖_F² ≤ (4 + 6 * C_A) · (‖x‖² - ‖Tx‖²)`. -/
+theorem normal_antisymmetric_domination_reorganization_bound
+    {N : ℕ} (S A : Matrix (Fin N) (Fin N) ℝ) (x : Fin N → ℝ) {C_A : ℝ}
+    (hS : Sᵀ = S) (hA : Aᵀ = -A) (hSA : S * A = A * S)
+    (hCA : 0 ≤ C_A) (hx : x ≠ 0) (hy : (S + A) *ᵥ x ≠ 0)
+    (h_contr : stateNormSq ((S + A) *ᵥ x) ≤ stateNormSq x)
+    (hS_pos_contr : stateNormSq (S *ᵥ x) ≤ dotProduct (S *ᵥ x) x)
+    (hA_dom : stateNormSq (A *ᵥ x) ≤
+      C_A * (stateNormSq x - stateNormSq ((S + A) *ᵥ x))) :
+    let T := S + A
+    let y := T *ᵥ x
+    stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      (4 + 6 * C_A) * (stateNormSq x - stateNormSq y) := by
+  dsimp only
+  set T := S + A
+  set y := T *ᵥ x
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have hy_eq : y = S *ᵥ x + A *ᵥ x := by
+    unfold y T; rw [Matrix.add_mulVec]
+  have hSA_orth : dotProduct (S *ᵥ x) (A *ᵥ x) = 0 :=
+    normal_symm_skew_orthogonal S A hS hA hSA x
+  have hy_norm : stateNormSq y = stateNormSq (S *ᵥ x) + stateNormSq (A *ᵥ x) := by
+    rw [hy_eq]
+    unfold stateNormSq dotProduct
+    have hexp : ∀ k : Fin N, ((S *ᵥ x) k + (A *ᵥ x) k) * ((S *ᵥ x) k + (A *ᵥ x) k) =
+        (S *ᵥ x) k * (S *ᵥ x) k + 2 * ((S *ᵥ x) k * (A *ᵥ x) k) + (A *ᵥ x) k * (A *ᵥ x) k :=
+      fun k => by ring
+    simp_rw [Pi.add_apply, hexp, Finset.sum_add_distrib, ← Finset.mul_sum]
+    change stateNormSq (S *ᵥ x) + 2 * dotProduct (S *ᵥ x) (A *ᵥ x) + stateNormSq (A *ᵥ x) =
+      stateNormSq (S *ᵥ x) + stateNormSq (A *ᵥ x)
+    rw [hSA_orth]; ring
+  have hAx_orth : dotProduct (A *ᵥ x) x = 0 := by
+    have h1 : dotProduct (A *ᵥ x) x = dotProduct x (Aᵀ *ᵥ x) := by
+      unfold dotProduct
+      simp only [Matrix.mulVec, Matrix.transpose_apply, dotProduct]
+      simp_rw [Finset.sum_mul, Finset.mul_sum]
+      rw [Finset.sum_comm]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      refine Finset.sum_congr rfl fun j _ => ?_
+      ring
+    rw [hA, Matrix.neg_mulVec, dotProduct_neg] at h1
+    rw [dotProduct_comm x (A *ᵥ x)] at h1
+    linarith
+  have hdot_yx : dotProduct y x = dotProduct (S *ᵥ x) x := by
+    rw [hy_eq]
+    unfold dotProduct
+    simp_rw [Pi.add_apply, add_mul, Finset.sum_add_distrib]
+    change dotProduct (S *ᵥ x) x + dotProduct (A *ᵥ x) x = dotProduct (S *ᵥ x) x
+    rw [hAx_orth, add_zero]
+  have hD_nonneg : 0 ≤ stateNormSq x - stateNormSq y := by
+    exact sub_nonneg.mpr h_contr
+  by_cases h_half : stateNormSq y ≤ (1 / 2 : ℝ) * stateNormSq x
+  · have h_strict := strict_contraction_universal_reorganization_bound T x (q2 := (1 / 2 : ℝ))
+      (by norm_num) hx hy h_half
+    have h_const : (2 / (1 - (1 / 2 : ℝ))) = 4 := by norm_num
+    rw [h_const] at h_strict
+    have h_le : 4 * (stateNormSq x - stateNormSq y) ≤
+        (4 + 6 * C_A) * (stateNormSq x - stateNormSq y) := by
+      nlinarith [hD_nonneg, hCA]
+    exact le_trans h_strict h_le
+  · have h_gt : (1 / 2 : ℝ) * stateNormSq x < stateNormSq y := not_le.mp h_half
+    have hS_nonneg : 0 ≤ stateNormSq (S *ᵥ x) := stateNormSq_nonneg _
+    have hA_nonneg : 0 ≤ stateNormSq (A *ᵥ x) := stateNormSq_nonneg _
+    have hS_sq_le : stateNormSq (S *ᵥ x) ^ 2 ≤ (dotProduct (S *ᵥ x) x) ^ 2 := by
+      rw [sq, sq]
+      exact mul_self_le_mul_self hS_nonneg hS_pos_contr
+    have h_num_le : stateNormSq x * stateNormSq y - (dotProduct y x) ^ 2 ≤
+        stateNormSq (S *ᵥ x) * (stateNormSq x - stateNormSq (S *ᵥ x)) +
+          stateNormSq x * stateNormSq (A *ᵥ x) := by
+      rw [hy_norm, hdot_yx]
+      nlinarith [hS_sq_le]
+    have h_frob_le : stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+        2 * ((stateNormSq x - stateNormSq (S *ᵥ x)) + 2 * stateNormSq (A *ᵥ x)) := by
+      rw [dominantProjector_frobDistSq_eq hx hy]
+      have h_eq : stateNormSq x * (2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) =
+          2 * (stateNormSq x * stateNormSq y - (dotProduct y x) ^ 2) / stateNormSq y := by
+        field_simp [hx_pos.ne', hy_pos.ne']
+      rw [h_eq, div_le_iff₀ hy_pos]
+      have h1 : stateNormSq (S *ᵥ x) * (stateNormSq x - stateNormSq (S *ᵥ x)) ≤
+          stateNormSq y * (stateNormSq x - stateNormSq (S *ᵥ x)) := by
+        have hSy : stateNormSq (S *ᵥ x) ≤ stateNormSq y := by linarith
+        have hSx : 0 ≤ stateNormSq x - stateNormSq (S *ᵥ x) := by
+          have h_cs : stateNormSq (S *ᵥ x) ≤ stateNormSq x := by
+            have h_r : 0 ≤ stateNormSq (fun k => x k - (S *ᵥ x) k) := stateNormSq_nonneg _
+            -- ||Sx||^2 <= <Sx, x> <= ||Sx|| ||x|| => ||Sx|| <= ||x||
+            nlinarith [sq_nonneg (stateNormSq x - stateNormSq (S *ᵥ x)),
+              show (dotProduct (S *ᵥ x) x) ^ 2 ≤ stateNormSq (S *ᵥ x) * stateNormSq x by
+                by_cases hS0 : S *ᵥ x = 0
+                · rw [hS0]; unfold dotProduct stateNormSq; simp
+                · have hS_pos : 0 < stateNormSq (S *ᵥ x) := stateNormSq_pos_of_ne_zero hS0
+                  let α := dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x)
+                  have hr : 0 ≤ stateNormSq (fun k => x k - α * (S *ᵥ x) k) := stateNormSq_nonneg _
+                  have h_id : stateNormSq (fun k => x k - α * (S *ᵥ x) k) =
+                      stateNormSq x - (dotProduct (S *ᵥ x) x) ^ 2 / stateNormSq (S *ᵥ x) := by
+                    unfold stateNormSq dotProduct α
+                    have hexp : ∀ k : Fin N, (x k - dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x) * (S *ᵥ x) k) *
+                        (x k - dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x) * (S *ᵥ x) k) =
+                        x k * x k - 2 * (dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x)) * ((S *ᵥ x) k * x k) +
+                        (dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x)) ^ 2 * ((S *ᵥ x) k * (S *ᵥ x) k) :=
+                      fun k => by ring
+                    simp_rw [hexp, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum]
+                    change stateNormSq x -
+                        2 * (dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x)) * dotProduct (S *ᵥ x) x +
+                        (dotProduct (S *ᵥ x) x / stateNormSq (S *ᵥ x)) ^ 2 * stateNormSq (S *ᵥ x) =
+                      stateNormSq x - dotProduct (S *ᵥ x) x ^ 2 / stateNormSq (S *ᵥ x)
+                    field_simp [hS_pos.ne']
+                    ring
+                  rw [h_id] at hr
+                  have hdiv : (dotProduct (S *ᵥ x) x) ^ 2 / stateNormSq (S *ᵥ x) ≤ stateNormSq x := by linarith
+                  calc (dotProduct (S *ᵥ x) x) ^ 2
+                      = ((dotProduct (S *ᵥ x) x) ^ 2 / stateNormSq (S *ᵥ x)) * stateNormSq (S *ᵥ x) := by
+                        field_simp [hS_pos.ne']
+                    _ ≤ stateNormSq x * stateNormSq (S *ᵥ x) := mul_le_mul_of_nonneg_right hdiv hS_pos.le
+                    _ = stateNormSq (S *ᵥ x) * stateNormSq x := mul_comm _ _]
+          linarith
+        exact mul_le_mul_of_nonneg_right hSy hSx
+      have h2 : stateNormSq x * stateNormSq (A *ᵥ x) ≤ 2 * stateNormSq y * stateNormSq (A *ᵥ x) := by
+        nlinarith [h_gt, hA_nonneg]
+      linarith
+    have h_step2 : (stateNormSq x - stateNormSq (S *ᵥ x)) + 2 * stateNormSq (A *ᵥ x) =
+        (stateNormSq x - stateNormSq y) + 3 * stateNormSq (A *ᵥ x) := by
+      rw [hy_norm]; ring
+    rw [h_step2] at h_frob_le
+    have h_final : 2 * ((stateNormSq x - stateNormSq y) + 3 * stateNormSq (A *ᵥ x)) ≤
+        (4 + 6 * C_A) * (stateNormSq x - stateNormSq y) := by
+      linarith [hA_dom, hD_nonneg]
+    exact le_trans h_frob_le h_final
+
+#print axioms normal_symm_skew_orthogonal
+#print axioms normal_antisymmetric_domination_reorganization_bound
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
