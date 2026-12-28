@@ -1495,6 +1495,10 @@ end ExtensionPillarLXIV
 
 namespace AutonomousSpectralEmergence
 open MCDS.AutonomousSpectralEmergenceBridge
-export MCDS.AutonomousSpectralEmergenceBridge (mcds_autonomous_spectral_emergence_central_theorem)
+export MCDS.AutonomousSpectralEmergenceBridge (
+  mcds_autonomous_spectral_emergence_central_theorem
+  mcds_coupled_modal_autonomous_emergence_theorem
+  coupled_modal_unimodal_blocks_rotation)
 #print axioms mcds_autonomous_spectral_emergence_central_theorem
+#print axioms mcds_coupled_modal_autonomous_emergence_theorem
 end AutonomousSpectralEmergence

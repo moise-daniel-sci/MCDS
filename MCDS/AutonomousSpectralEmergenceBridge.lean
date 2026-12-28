@@ -5,6 +5,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
+import MCDS.CoupledModalGenerator
 
 /-!
 # Pont Central d'Émergence Spectrale Autonome (`AutonomousSpectralEmergenceBridge`)
@@ -294,5 +295,194 @@ theorem mcds_autonomous_spectral_emergence_central_theorem
 #print axioms dominant_direction_rotates_at_step_two
 #print axioms coupled_trace_energy_step_bound
 #print axioms mcds_autonomous_spectral_emergence_central_theorem
+
+-- ============================================================================
+-- G. RACCORD DIRECT AU GENERATEUR EFFECTIF DU PILIER XXXI (CoupledModalGenerator)
+-- ============================================================================
+
+section CoupledModalConnection
+
+open MCDS.GenerativeReduction
+open MCDS.CoupledModalGenerator
+
+/-- Coïncidence exacte entre `stateNormSq` et `CoupledModalGenerator.totalEnergy`. -/
+theorem stateNormSq_eq_totalEnergy {N : ℕ} (u : ModalState N) :
+    stateNormSq u = totalEnergy u := by
+  unfold stateNormSq dotProduct totalEnergy modalEnergy
+  refine Finset.sum_congr rfl fun k _ => ?_
+  ring
+
+/-- **G1. Positivité automatique de `⟨X₁, X₀⟩` sous la dynamique du Pilier XXXI** :
+Si `X₀ ≠ 0` et `X₁ = stepAmplitudes (stateDependentPhi Ψ γ κ dt N) X₀`, alors
+`0 < dotProduct X₁ X₀` (sans hypothèse externe). -/
+theorem coupled_modal_inner_product_pos
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (X₀ : ModalState N) (hX₀ : X₀ ≠ 0) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X₁ := stepAmplitudes phi X₀
+    0 < dotProduct X₁ X₀ := by
+  dsimp only
+  have hne : ∃ k0 : Fin (N + 1), X₀ k0 ≠ 0 := by
+    by_contra h
+    push Not at h
+    apply hX₀
+    ext k
+    exact h k
+  obtain ⟨k0, hk0⟩ := hne
+  unfold dotProduct stepAmplitudes
+  refine Finset.sum_pos' (fun k _ => ?_) ⟨k0, Finset.mem_univ k0, ?_⟩
+  · have hphi := (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt X₀ k).1
+    have hsq : 0 ≤ X₀ k * X₀ k := mul_self_nonneg (X₀ k)
+    calc 0 ≤ stateDependentPhi Psi gamma kappa dt N X₀ k * (X₀ k * X₀ k) :=
+          mul_nonneg hphi.le hsq
+      _ = stateDependentPhi Psi gamma kappa dt N X₀ k * X₀ k * X₀ k := by ring
+  · have hphi := (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt X₀ k0).1
+    have hsq : 0 < X₀ k0 * X₀ k0 := mul_self_pos.mpr hk0
+    calc 0 < stateDependentPhi Psi gamma kappa dt N X₀ k0 * (X₀ k0 * X₀ k0) :=
+          mul_pos hphi hsq
+      _ = stateDependentPhi Psi gamma kappa dt N X₀ k0 * X₀ k0 * X₀ k0 := by ring
+
+/-- **G2. Non-colinéarité automatique dès que deux modes actifs ont des taux distincts** :
+Si `X₀ i ≠ 0`, `X₀ j ≠ 0` et `coupledModalRate Ψ γ κ N X₀ i ≠ coupledModalRate Ψ γ κ N X₀ j`,
+alors `X₁ = stepAmplitudes (stateDependentPhi Ψ γ κ dt N) X₀` n'est pas colinéaire à `X₀`. -/
+theorem coupled_modal_noncollinear_of_distinct_rates
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (X₀ : ModalState N) (i j : Fin (N + 1))
+    (hi : X₀ i ≠ 0) (hj : X₀ j ≠ 0)
+    (hrate : coupledModalRate Psi gamma kappa N X₀ i ≠ coupledModalRate Psi gamma kappa N X₀ j) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X₁ := stepAmplitudes phi X₀
+    ∀ β : ℝ, X₁ ≠ β • X₀ := by
+  dsimp only
+  intro β hcol
+  have hi_eq := congrFun hcol i
+  have hj_eq := congrFun hcol j
+  simp only [stepAmplitudes, Pi.smul_apply, smul_eq_mul] at hi_eq hj_eq
+  have hphi_i : stateDependentPhi Psi gamma kappa dt N X₀ i = β :=
+    mul_right_cancel₀ hi hi_eq
+  have hphi_j : stateDependentPhi Psi gamma kappa dt N X₀ j = β :=
+    mul_right_cancel₀ hj hj_eq
+  have hphi_eq : stateDependentPhi Psi gamma kappa dt N X₀ i =
+      stateDependentPhi Psi gamma kappa dt N X₀ j := by
+    rw [hphi_i, hphi_j]
+  unfold stateDependentPhi at hphi_eq
+  have hri : 0 < 1 + dt * coupledModalRate Psi gamma kappa N X₀ i := by
+    have := coupled_modal_rate_pos Psi gamma kappa N hgamma hkappa X₀ i
+    positivity
+  have hrj : 0 < 1 + dt * coupledModalRate Psi gamma kappa N X₀ j := by
+    have := coupled_modal_rate_pos Psi gamma kappa N hgamma hkappa X₀ j
+    positivity
+  have hsqrt_eq : Real.sqrt (1 + dt * coupledModalRate Psi gamma kappa N X₀ i) =
+      Real.sqrt (1 + dt * coupledModalRate Psi gamma kappa N X₀ j) := by
+    exact inv_inj.mp (by simpa [one_div] using hphi_eq)
+  have hden_eq : 1 + dt * coupledModalRate Psi gamma kappa N X₀ i =
+      1 + dt * coupledModalRate Psi gamma kappa N X₀ j := by
+    have := congrArg (· ^ 2) hsqrt_eq
+    rwa [Real.sq_sqrt hri.le, Real.sq_sqrt hrj.le] at this
+  have h_rate_eq : coupledModalRate Psi gamma kappa N X₀ i =
+      coupledModalRate Psi gamma kappa N X₀ j :=
+    mul_left_cancel₀ hdt.ne' (by linarith)
+  exact hrate h_rate_eq
+
+/-- **G3. Impossibilité de rotation pour un état unimodal** :
+Si `X₀` n'active qu'un seul mode `k₀` (`∀ k ≠ k₀, X₀ k = 0`), alors `X₁` est
+colinéaire à `X₀`, donc `X₀` reste vecteur propre exact de `G₂` (aucune rotation). -/
+theorem coupled_modal_unimodal_blocks_rotation
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt c η : Real} (N : Nat)
+    (X₀ : ModalState N) (k₀ : Fin (N + 1))
+    (h_uni : ∀ k : Fin (N + 1), k ≠ k₀ → X₀ k = 0) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X₁ := stepAmplitudes phi X₀
+    let G₁ := hebbianCouplingStep η (c • (1 : Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)) X₀
+    let G₂ := hebbianCouplingStep η G₁ X₁
+    X₁ = (phi X₀ k₀) • X₀ ∧
+    ∃ μ' : ℝ, G₂ *ᵥ X₀ = μ' • X₀ := by
+  dsimp only
+  have hcol : stepAmplitudes (stateDependentPhi Psi gamma kappa dt N) X₀ =
+      (stateDependentPhi Psi gamma kappa dt N X₀ k₀) • X₀ := by
+    ext k
+    simp only [stepAmplitudes, Pi.smul_apply, smul_eq_mul]
+    by_cases hk : k = k₀
+    · rw [hk]
+    · rw [h_uni k hk, mul_zero, mul_zero]
+  refine ⟨hcol, ?_⟩
+  set G₁ := hebbianCouplingStep η (c • (1 : Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)) X₀
+  have hG₁ : G₁ *ᵥ X₀ = ((1 - η) * c + η * stateNormSq X₀) • X₀ := by
+    unfold G₁ hebbianCouplingStep
+    rw [Matrix.add_mulVec, Matrix.smul_mulVec, Matrix.smul_mulVec,
+      Matrix.smul_mulVec, Matrix.one_mulVec, rankOne_mulVec]
+    ext i
+    simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, stateNormSq]
+    ring
+  refine ⟨(1 - η) * ((1 - η) * c + η * stateNormSq X₀) +
+      η * dotProduct (stepAmplitudes (stateDependentPhi Psi gamma kappa dt N) X₀) X₀ *
+        stateDependentPhi Psi gamma kappa dt N X₀ k₀, ?_⟩
+  unfold hebbianCouplingStep
+  rw [Matrix.add_mulVec, Matrix.smul_mulVec, Matrix.smul_mulVec, hG₁, rankOne_mulVec, hcol]
+  ext i
+  simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+  ring
+
+/-- **G4. Théorème Central Raccordé au Pilier XXXI (Émergence Autonome sans Hypothèse Circulaire)** :
+Sous la dynamique effective réelle de `CoupledModalGenerator` (`X n = amplitudeTraj phi X₀ n`),
+pour tout champ `Psi`, `γ, κ, dt > 0`, `0 < η ≤ 1`, dès que `X₀` active deux modes
+distincts `i, j` de taux `coupledModalRate` distincts (et pour tout `v ⊥ X₀`) :
+1. `G₁` ouvre le gap spectral `η · totalEnergy X₀ > 0` avec projecteur intrinsèque `P₁`,
+2. **Nécessité dynamique de rotation** : `X₁` vérifie automatiquement `⟨X₁, X₀⟩ > 0`
+   et `X₁ ∉ ℝ X₀`, forçant `X₀` à cesser d'être vecteur propre de `G₂`,
+3. **Contrôle énergétique dissipatif** : il existe `0 < ρ < 1` issu de
+   `state_dependent_energy_geometric_rate` tel que `Tr(G_{n+1}) ≤ (1 - η) Tr(G_n) + η ρ^n totalEnergy X₀`. -/
+theorem mcds_coupled_modal_autonomous_emergence_theorem
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt c η : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (hη : 0 < η) (hη1 : η ≤ 1)
+    (X₀ v : ModalState N) (hv : dotProduct X₀ v = 0)
+    (i j : Fin (N + 1)) (hi : X₀ i ≠ 0) (hj : X₀ j ≠ 0)
+    (hrate : coupledModalRate Psi gamma kappa N X₀ i ≠ coupledModalRate Psi gamma kappa N X₀ j)
+    (G : ℕ → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)
+    (hG0 : G 0 = c • (1 : Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ))
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n)
+      (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n)) :
+    let X := amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀
+    let P₁ := dominantProjector X₀
+    (0 < ((1 - η) * c + η * totalEnergy X₀) - (1 - η) * c ∧
+     G 1 *ᵥ v = ((1 - η) * c) • v) ∧
+    (P₁ᵀ = P₁ ∧ P₁ * P₁ = P₁ ∧ P₁.trace = 1 ∧ P₁ *ᵥ X₀ = X₀) ∧
+    (0 < dotProduct (X 1) X₀ ∧ ¬ ∃ μ' : ℝ, G 2 *ᵥ X₀ = μ' • X₀) ∧
+    (∃ ρ : Real, 0 < ρ ∧ ρ < 1 ∧
+      ∀ n, (G (n + 1)).trace ≤ (1 - η) * (G n).trace + η * (ρ ^ n * totalEnergy X₀)) := by
+  dsimp only
+  have hX₀ : X₀ ≠ 0 := fun h0 => hi (congrFun h0 i)
+  have hdot : 0 < dotProduct (stepAmplitudes (stateDependentPhi Psi gamma kappa dt N) X₀) X₀ :=
+    coupled_modal_inner_product_pos Psi N hgamma hkappa hdt X₀ hX₀
+  have hnoncol : ∀ β : ℝ, stepAmplitudes (stateDependentPhi Psi gamma kappa dt N) X₀ ≠ β • X₀ :=
+    coupled_modal_noncollinear_of_distinct_rates Psi N hgamma hkappa hdt X₀ i j hi hj hrate
+  obtain ⟨ρ, hρ_pos, hρ_lt, hρ_bound⟩ :=
+    state_dependent_energy_geometric_rate Psi gamma kappa dt N hgamma hkappa hdt X₀
+  have h_diss : ∀ n, stateNormSq (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n) ≤
+      ρ ^ n * stateNormSq (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ 0) := by
+    intro n
+    rw [stateNormSq_eq_totalEnergy, stateNormSq_eq_totalEnergy]
+    exact hρ_bound n
+  have hmain := mcds_autonomous_spectral_emergence_central_theorem
+    hη hη1 hρ_pos.le X₀ (stepAmplitudes (stateDependentPhi Psi gamma kappa dt N) X₀) v
+    hX₀ hv hdot.ne' hnoncol G
+    (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀)
+    hG0 rfl rfl hG h_diss
+  refine ⟨?_, hmain.2.1, ⟨hdot, hmain.2.2.1⟩, ⟨ρ, hρ_pos, hρ_lt, ?_⟩⟩
+  · rw [← stateNormSq_eq_totalEnergy X₀]
+    exact hmain.1
+  · intro n
+    rw [← stateNormSq_eq_totalEnergy X₀]
+    exact hmain.2.2.2 n
+
+#print axioms coupled_modal_inner_product_pos
+#print axioms coupled_modal_noncollinear_of_distinct_rates
+#print axioms coupled_modal_unimodal_blocks_rotation
+#print axioms mcds_coupled_modal_autonomous_emergence_theorem
+
+end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
