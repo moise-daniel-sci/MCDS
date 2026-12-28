@@ -797,6 +797,251 @@ theorem unit_norm_contraction_necessary_condition
 #print axioms strict_contraction_universal_reorganization_bound
 #print axioms unit_norm_contraction_necessary_condition
 
+-- ============================================================================
+-- J. CLASSIFICATION A LA FRONTIERE DISSIPATIVE (||T|| = 1 : RECIPROQUE)
+-- ============================================================================
+
+/-- **J1. Orthogonalité induite par la contraction sur le sous-espace isométrique** :
+Si `T` est une contraction (`∀ z, ‖Tz‖² ≤ ‖z‖²`) et que `u` vérifie `T u = σ • u`
+avec `σ ^ 2 = 1` (donc `u ∈ ker(I - TᵀT)`), alors pour tout `w` orthogonal à `u`
+(`dotProduct u w = 0`), on a `dotProduct u (T *ᵥ w) = 0`.
+Preuve par le discriminant du trinôme quadratique `t ↦ ‖u + t w‖² - ‖T(u + t w)‖² ≥ 0`. -/
+theorem contraction_isometric_orth_preserve
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ)
+    (h_contr : ∀ z : Fin N → ℝ, stateNormSq (T *ᵥ z) ≤ stateNormSq z)
+    (u w : Fin N → ℝ) {σ : ℝ} (hσ : σ ^ 2 = 1)
+    (hTu : T *ᵥ u = σ • u) (huw : dotProduct u w = 0) :
+    dotProduct u (T *ᵥ w) = 0 := by
+  have h_quad : ∀ t : ℝ, 0 ≤ 2 * t * (-(σ * dotProduct u (T *ᵥ w))) +
+      t ^ 2 * (stateNormSq w - stateNormSq (T *ᵥ w)) := by
+    intro t
+    have hle := h_contr (u + t • w)
+    have hT_lin : T *ᵥ (u + t • w) = σ • u + t • (T *ᵥ w) := by
+      rw [Matrix.mulVec_add, Matrix.mulVec_smul, hTu]
+    have h_lhs : stateNormSq (u + t • w) =
+        stateNormSq u + 2 * t * dotProduct u w + t ^ 2 * stateNormSq w := by
+      unfold stateNormSq dotProduct
+      have hexp : ∀ k : Fin N, (u k + t * w k) * (u k + t * w k) =
+          u k * u k + 2 * t * (u k * w k) + t ^ 2 * (w k * w k) := fun k => by ring
+      simp_rw [Pi.add_apply, Pi.smul_apply, smul_eq_mul, hexp,
+        Finset.sum_add_distrib, ← Finset.mul_sum]
+    have h_rhs : stateNormSq (T *ᵥ (u + t • w)) =
+        σ ^ 2 * stateNormSq u + 2 * t * (σ * dotProduct u (T *ᵥ w)) +
+        t ^ 2 * stateNormSq (T *ᵥ w) := by
+      rw [hT_lin]
+      unfold stateNormSq dotProduct
+      have hexp : ∀ k : Fin N, (σ * u k + t * (T *ᵥ w) k) * (σ * u k + t * (T *ᵥ w) k) =
+          σ ^ 2 * (u k * u k) + 2 * t * (σ * (u k * (T *ᵥ w) k)) +
+          t ^ 2 * ((T *ᵥ w) k * (T *ᵥ w) k) := fun k => by ring
+      simp_rw [Pi.add_apply, Pi.smul_apply, smul_eq_mul, hexp,
+        Finset.sum_add_distrib, ← Finset.mul_sum]
+    rw [h_lhs, h_rhs, hσ, one_mul, huw, mul_zero, add_zero] at hle
+    linarith
+  set b : ℝ := -(σ * dotProduct u (T *ᵥ w))
+  set a : ℝ := stateNormSq w - stateNormSq (T *ᵥ w)
+  have ha : 0 ≤ a := by
+    have := h_contr w
+    unfold a; linarith
+  by_cases ha0 : a = 0
+  · have h_lin : ∀ t : ℝ, 0 ≤ 2 * t * b := by
+      intro t
+      have := h_quad t
+      rw [ha0, mul_zero, add_zero] at this
+      exact this
+    have h1 := h_lin 1
+    have h2 := h_lin (-1)
+    have hb0 : b = 0 := by linarith
+    have hσ_ne : σ ≠ 0 := by
+      intro h0; rw [h0] at hσ; norm_num at hσ
+    unfold b at hb0
+    exact (mul_eq_zero.mp (neg_eq_zero.mp hb0)).resolve_left hσ_ne
+  · have ha_pos : 0 < a := lt_of_le_of_ne ha (Ne.symm ha0)
+    have h_disc := h_quad (-b / a)
+    have h_calc : 2 * (-b / a) * b + (-b / a) ^ 2 * a = -(b ^ 2 / a) := by
+      field_simp [ha_pos.ne']
+      ring
+    rw [h_calc] at h_disc
+    have hb2_le : b ^ 2 / a ≤ 0 := by linarith
+    have hb2_nonneg : 0 ≤ b ^ 2 / a := div_nonneg (sq_nonneg b) ha_pos.le
+    have hb2_zero : b ^ 2 / a = 0 := le_antisymm hb2_le hb2_nonneg
+    have hb0 : b = 0 := sq_eq_zero_iff.mp ((div_eq_zero_iff.mp hb2_zero).resolve_right ha_pos.ne')
+    have hσ_ne : σ ≠ 0 := by
+      intro h0; rw [h0] at hσ; norm_num at hσ
+    unfold b at hb0
+    exact (mul_eq_zero.mp (neg_eq_zero.mp hb0)).resolve_left hσ_ne
+
+/-- **J2. Réciproque de classification à la frontière (`‖T‖ = 1`)** :
+Soit `T` une contraction agissant sur la décomposition orthogonale `x = u + w` (`u ⊥ w`)
+avec `T u = σ • u` (`σ ^ 2 = 1`) sur le sous-espace isométrique `K`, et une contraction
+stricte sur le complémentaire orthogonal `K⊥` (`‖Tw‖² ≤ q² ‖w‖²`, `q² < 1`).
+Alors **les termes croisés s'annulent** (`D(u + w) = D(w)`), et pour tout `x ≠ 0` (`Tx ≠ 0`) :
+`‖x‖² · ‖P(Tx) - P(x)‖_F² ≤ (10 / (1 - q²)) · (‖x‖² - ‖Tx‖²)`. -/
+theorem boundary_reorganization_bound_of_coercivity
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ)
+    (h_contr : ∀ z : Fin N → ℝ, stateNormSq (T *ᵥ z) ≤ stateNormSq z)
+    (u w : Fin N → ℝ) {σ q2 : ℝ} (hσ : σ ^ 2 = 1) (hq2 : q2 < 1)
+    (hTu : T *ᵥ u = σ • u) (huw : dotProduct u w = 0)
+    (hw_coerc : stateNormSq (T *ᵥ w) ≤ q2 * stateNormSq w)
+    (hx : u + w ≠ 0) (hy : T *ᵥ (u + w) ≠ 0) :
+    let x := u + w
+    let y := T *ᵥ x
+    stateNormSq x - stateNormSq y = stateNormSq w - stateNormSq (T *ᵥ w) ∧
+    stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      (10 / (1 - q2)) * (stateNormSq x - stateNormSq y) := by
+  dsimp only
+  set x := u + w
+  set y := T *ᵥ x
+  have huTw : dotProduct u (T *ᵥ w) = 0 :=
+    contraction_isometric_orth_preserve T h_contr u w hσ hTu huw
+  have hy_eq : y = σ • u + T *ᵥ w := by
+    unfold y x
+    rw [Matrix.mulVec_add, hTu]
+  have hx_norm : stateNormSq x = stateNormSq u + stateNormSq w := by
+    unfold x stateNormSq dotProduct
+    have hexp : ∀ k : Fin N, (u k + w k) * (u k + w k) =
+        u k * u k + 2 * (u k * w k) + w k * w k := fun k => by ring
+    simp_rw [Pi.add_apply, hexp, Finset.sum_add_distrib, ← Finset.mul_sum]
+    change stateNormSq u + 2 * dotProduct u w + stateNormSq w = stateNormSq u + stateNormSq w
+    rw [huw]; ring
+  have hy_norm : stateNormSq y = stateNormSq u + stateNormSq (T *ᵥ w) := by
+    rw [hy_eq]
+    unfold stateNormSq dotProduct
+    have hexp : ∀ k : Fin N, (σ * u k + (T *ᵥ w) k) * (σ * u k + (T *ᵥ w) k) =
+        σ ^ 2 * (u k * u k) + 2 * σ * (u k * (T *ᵥ w) k) + (T *ᵥ w) k * (T *ᵥ w) k :=
+      fun k => by ring
+    simp_rw [Pi.add_apply, Pi.smul_apply, smul_eq_mul, hexp,
+      Finset.sum_add_distrib, ← Finset.mul_sum]
+    change σ ^ 2 * stateNormSq u + 2 * σ * dotProduct u (T *ᵥ w) + stateNormSq (T *ᵥ w) =
+      stateNormSq u + stateNormSq (T *ᵥ w)
+    rw [hσ, huTw]; ring
+  have hD_eq : stateNormSq x - stateNormSq y = stateNormSq w - stateNormSq (T *ᵥ w) := by
+    linarith
+  refine ⟨hD_eq, ?_⟩
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have hu_nonneg : 0 ≤ stateNormSq u := stateNormSq_nonneg u
+  have hw_nonneg : 0 ≤ stateNormSq w := stateNormSq_nonneg w
+  have hTw_nonneg : 0 ≤ stateNormSq (T *ᵥ w) := stateNormSq_nonneg (T *ᵥ w)
+  have hdot_yx : dotProduct y x = σ * stateNormSq u + dotProduct (T *ᵥ w) w := by
+    rw [hy_eq]
+    unfold x dotProduct stateNormSq
+    have hexp : ∀ k : Fin N, (σ * u k + (T *ᵥ w) k) * (u k + w k) =
+        σ * (u k * u k) + σ * (u k * w k) + (T *ᵥ w) k * u k + (T *ᵥ w) k * w k :=
+      fun k => by ring
+    simp_rw [Pi.add_apply, Pi.smul_apply, smul_eq_mul, hexp,
+      Finset.sum_add_distrib, ← Finset.mul_sum]
+    have hTwu : dotProduct (T *ᵥ w) u = 0 := by
+      unfold dotProduct at huTw ⊢
+      calc ∑ k : Fin N, (T *ᵥ w) k * u k
+          = ∑ k : Fin N, u k * (T *ᵥ w) k := Finset.sum_congr rfl fun k _ => mul_comm _ _
+        _ = 0 := huTw
+    change σ * stateNormSq u + σ * dotProduct u w + dotProduct (T *ᵥ w) u +
+        dotProduct (T *ᵥ w) w = σ * stateNormSq u + dotProduct (T *ᵥ w) w
+    rw [huw, hTwu]; ring
+  -- Majoration clé : ‖x‖² ‖y‖² - ⟨y, x⟩² ≤ 5 ‖y‖² ‖w‖²
+  have h_cs_w : (dotProduct (T *ᵥ w) w) ^ 2 ≤ stateNormSq (T *ᵥ w) * stateNormSq w := by
+    by_cases hw0 : w = 0
+    · rw [hw0]; unfold dotProduct stateNormSq; simp
+    · have hw_pos : 0 < stateNormSq w := stateNormSq_pos_of_ne_zero hw0
+      let α := dotProduct (T *ᵥ w) w / stateNormSq w
+      have hr : 0 ≤ stateNormSq (fun k => (T *ᵥ w) k - α * w k) := stateNormSq_nonneg _
+      have h_id : stateNormSq (fun k => (T *ᵥ w) k - α * w k) =
+          stateNormSq (T *ᵥ w) - (dotProduct (T *ᵥ w) w) ^ 2 / stateNormSq w := by
+        unfold stateNormSq dotProduct α
+        have hexp : ∀ k : Fin N, ((T *ᵥ w) k - dotProduct (T *ᵥ w) w / stateNormSq w * w k) *
+            ((T *ᵥ w) k - dotProduct (T *ᵥ w) w / stateNormSq w * w k) =
+            (T *ᵥ w) k * (T *ᵥ w) k -
+            2 * (dotProduct (T *ᵥ w) w / stateNormSq w) * ((T *ᵥ w) k * w k) +
+            (dotProduct (T *ᵥ w) w / stateNormSq w) ^ 2 * (w k * w k) := fun k => by ring
+        simp_rw [hexp, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum]
+        change stateNormSq (T *ᵥ w) -
+            2 * (dotProduct (T *ᵥ w) w / stateNormSq w) * dotProduct (T *ᵥ w) w +
+            (dotProduct (T *ᵥ w) w / stateNormSq w) ^ 2 * stateNormSq w =
+          stateNormSq (T *ᵥ w) - dotProduct (T *ᵥ w) w ^ 2 / stateNormSq w
+        field_simp [hw_pos.ne']
+        ring
+      rw [h_id] at hr
+      have hdiv : (dotProduct (T *ᵥ w) w) ^ 2 / stateNormSq w ≤ stateNormSq (T *ᵥ w) := by linarith
+      calc (dotProduct (T *ᵥ w) w) ^ 2
+          = ((dotProduct (T *ᵥ w) w) ^ 2 / stateNormSq w) * stateNormSq w := by
+            field_simp [hw_pos.ne']
+        _ ≤ stateNormSq (T *ᵥ w) * stateNormSq w := mul_le_mul_of_nonneg_right hdiv hw_pos.le
+  have h_Tw_le_w : stateNormSq (T *ᵥ w) ≤ stateNormSq w := h_contr w
+  have h_cross_le : stateNormSq u * (stateNormSq w + stateNormSq (T *ᵥ w) -
+      2 * σ * dotProduct (T *ᵥ w) w) ≤ 4 * stateNormSq u * stateNormSq w := by
+    have h_sq_diff : 0 ≤ stateNormSq (fun k => w k - σ * (T *ᵥ w) k) := stateNormSq_nonneg _
+    have h_diff_id : stateNormSq (fun k => w k - σ * (T *ᵥ w) k) =
+        stateNormSq w - 2 * σ * dotProduct (T *ᵥ w) w + stateNormSq (T *ᵥ w) := by
+      unfold stateNormSq dotProduct
+      have hexp : ∀ k : Fin N, (w k - σ * (T *ᵥ w) k) * (w k - σ * (T *ᵥ w) k) =
+          w k * w k - 2 * σ * ((T *ᵥ w) k * w k) + σ ^ 2 * ((T *ᵥ w) k * (T *ᵥ w) k) :=
+        fun k => by ring
+      simp_rw [hexp, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum]
+      change stateNormSq w - 2 * σ * dotProduct (T *ᵥ w) w + σ ^ 2 * stateNormSq (T *ᵥ w) =
+        stateNormSq w - 2 * σ * dotProduct (T *ᵥ w) w + stateNormSq (T *ᵥ w)
+      rw [hσ, one_mul]
+    have h_bnd : stateNormSq w + stateNormSq (T *ᵥ w) - 2 * σ * dotProduct (T *ᵥ w) w ≤
+        4 * stateNormSq w := by
+      have h_abs : -2 * σ * dotProduct (T *ᵥ w) w ≤ 2 * stateNormSq w := by
+        have h_cauchy : (2 * σ * dotProduct (T *ᵥ w) w) ^ 2 ≤ (2 * stateNormSq w) ^ 2 := by
+          calc (2 * σ * dotProduct (T *ᵥ w) w) ^ 2
+              = 4 * σ ^ 2 * (dotProduct (T *ᵥ w) w) ^ 2 := by ring
+            _ = 4 * (dotProduct (T *ᵥ w) w) ^ 2 := by rw [hσ]; ring
+            _ ≤ 4 * (stateNormSq (T *ᵥ w) * stateNormSq w) := by linarith
+            _ ≤ 4 * (stateNormSq w * stateNormSq w) := by
+                nlinarith [h_Tw_le_w, hw_nonneg]
+            _ = (2 * stateNormSq w) ^ 2 := by ring
+        have h_le_abs := abs_le_of_sq_le_sq' h_cauchy (by positivity)
+        linarith [h_le_abs.1]
+      linarith
+    nlinarith [hu_nonneg]
+  have h_main_num : stateNormSq x * stateNormSq y - (dotProduct y x) ^ 2 ≤
+      5 * stateNormSq y * stateNormSq w := by
+    have h_alg : stateNormSq x * stateNormSq y - (dotProduct y x) ^ 2 =
+        stateNormSq u * (stateNormSq w + stateNormSq (T *ᵥ w) - 2 * σ * dotProduct (T *ᵥ w) w) +
+        (stateNormSq w * stateNormSq (T *ᵥ w) - (dotProduct (T *ᵥ w) w) ^ 2) := by
+      rw [hx_norm, hy_norm, hdot_yx]
+      calc (stateNormSq u + stateNormSq w) * (stateNormSq u + stateNormSq (T *ᵥ w)) -
+            (σ * stateNormSq u + dotProduct (T *ᵥ w) w) ^ 2
+          = stateNormSq u * stateNormSq u - σ ^ 2 * (stateNormSq u * stateNormSq u) +
+            stateNormSq u * (stateNormSq w + stateNormSq (T *ᵥ w) - 2 * σ * dotProduct (T *ᵥ w) w) +
+            (stateNormSq w * stateNormSq (T *ᵥ w) - (dotProduct (T *ᵥ w) w) ^ 2) := by ring
+        _ = stateNormSq u * (stateNormSq w + stateNormSq (T *ᵥ w) - 2 * σ * dotProduct (T *ᵥ w) w) +
+            (stateNormSq w * stateNormSq (T *ᵥ w) - (dotProduct (T *ᵥ w) w) ^ 2) := by
+            rw [hσ]; ring
+    have h_rem : stateNormSq w * stateNormSq (T *ᵥ w) - (dotProduct (T *ᵥ w) w) ^ 2 ≤
+        5 * stateNormSq (T *ᵥ w) * stateNormSq w := by
+      have hdot2 : 0 ≤ (dotProduct (T *ᵥ w) w) ^ 2 := sq_nonneg _
+      nlinarith [hw_nonneg, hTw_nonneg]
+    have h_u_le_y : 4 * stateNormSq u * stateNormSq w ≤ 5 * stateNormSq u * stateNormSq w := by
+      nlinarith [hu_nonneg, hw_nonneg]
+    rw [h_alg, hy_norm]
+    linarith
+  rw [dominantProjector_frobDistSq_eq hx hy]
+  have h_frob_le : stateNormSq x * (2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) ≤
+      10 * stateNormSq w := by
+    have h_eq : stateNormSq x * (2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) =
+        2 * (stateNormSq x * stateNormSq y - (dotProduct y x) ^ 2) / stateNormSq y := by
+      field_simp [hx_pos.ne', hy_pos.ne']
+    rw [h_eq, div_le_iff₀ hy_pos]
+    linarith
+  have h1q : 0 < 1 - q2 := by linarith
+  have hD_coerc : (1 - q2) * stateNormSq w ≤ stateNormSq w - stateNormSq (T *ᵥ w) := by
+    calc (1 - q2) * stateNormSq w
+        = stateNormSq w - q2 * stateNormSq w := by ring
+      _ ≤ stateNormSq w - stateNormSq (T *ᵥ w) := sub_le_sub_left hw_coerc (stateNormSq w)
+  have h_rhs : 10 * stateNormSq w ≤ (10 / (1 - q2)) * (stateNormSq w - stateNormSq (T *ᵥ w)) := by
+    calc 10 * stateNormSq w
+        = (10 / (1 - q2)) * ((1 - q2) * stateNormSq w) := by
+          rw [← mul_assoc, div_mul_cancel₀ (10 : ℝ) h1q.ne']
+      _ ≤ (10 / (1 - q2)) * (stateNormSq w - stateNormSq (T *ᵥ w)) :=
+          mul_le_mul_of_nonneg_left hD_coerc (div_nonneg (by norm_num) h1q.le)
+  rw [hD_eq]
+  exact le_trans h_frob_le h_rhs
+
+#print axioms contraction_isometric_orth_preserve
+#print axioms boundary_reorganization_bound_of_coercivity
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge

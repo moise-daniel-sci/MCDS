@@ -1503,7 +1503,8 @@ export MCDS.AutonomousSpectralEmergenceBridge (
   isometry_rotation_violates_dissipative_bound
   non_diagonal_acute_dissipative_reorganization_bound
   strict_contraction_universal_reorganization_bound
-  unit_norm_contraction_necessary_condition)
+  unit_norm_contraction_necessary_condition
+  boundary_reorganization_bound_of_coercivity)
 #print axioms mcds_autonomous_spectral_emergence_central_theorem
 #print axioms mcds_coupled_modal_autonomous_emergence_theorem
 #print axioms coupled_modal_reorganization_speed_limit
@@ -1511,4 +1512,5 @@ export MCDS.AutonomousSpectralEmergenceBridge (
 #print axioms non_diagonal_acute_dissipative_reorganization_bound
 #print axioms strict_contraction_universal_reorganization_bound
 #print axioms unit_norm_contraction_necessary_condition
+#print axioms boundary_reorganization_bound_of_coercivity
 end AutonomousSpectralEmergence
