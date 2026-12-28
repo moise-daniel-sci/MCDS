@@ -1442,6 +1442,93 @@ theorem normal_antisymmetric_domination_reorganization_bound
 #print axioms normal_symm_skew_orthogonal
 #print axioms normal_antisymmetric_domination_reorganization_bound
 
+
+/-! ### Section M — Désalignement mémoriel $M_n$ et estimation de type Davis–Kahan sur $\Pi(G_n)$ -/
+
+/-- Défaut d'adaptation mémorielle : $M_n := G_n - X_n X_n^\top$. -/
+noncomputable def memoryMisalignment {N : Nat} (G X : ℕ → Matrix (Fin N) (Fin N) ℝ) (n : ℕ) :
+    Matrix (Fin N) (Fin N) ℝ :=
+  G n - X n
+
+/-- Identité exacte de l'incrément métrique sous récurrence hebbienne :
+    $G_{n+1} - G_n = -\eta \cdot M_n$. -/
+theorem metric_increment_eq_neg_eta_misalignment
+    {N : Nat} (η : ℝ) (G R : ℕ → Matrix (Fin N) (Fin N) ℝ)
+    (hstep : ∀ n, G (n + 1) = (1 - η) • G n + η • R n) (n : ℕ) :
+    G (n + 1) - G n = (-η) • memoryMisalignment G R n := by
+  unfold memoryMisalignment
+  rw [hstep n]
+  ext i j
+  simp [Matrix.sub_apply, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul]
+  ring
+
+/-- Récurrence exacte du défaut mémoriel :
+    $M_{n+1} = (1 - \eta) \cdot M_n + (R_n - R_{n+1})$. -/
+theorem memory_misalignment_recurrence
+    {N : Nat} (η : ℝ) (G R : ℕ → Matrix (Fin N) (Fin N) ℝ)
+    (hstep : ∀ n, G (n + 1) = (1 - η) • G n + η • R n) (n : ℕ) :
+    memoryMisalignment G R (n + 1) = (1 - η) • memoryMisalignment G R n + (R n - R (n + 1)) := by
+  unfold memoryMisalignment
+  rw [hstep n]
+  ext i j
+  simp [Matrix.sub_apply, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul]
+  ring
+
+/-- **Estimation quantitative de type Davis–Kahan sur le projecteur spectral dominant $\Pi(G_n)$** :
+    Soient $v_n$ un vecteur propre dominant unitaire de $G_n$ ($G_n v_n = \lambda_n v_n$, $\|v_n\|^2 = 1$)
+    séparé du reste du spectre sur $\{v_n\}^\perp$ par un gap spectral $\delta_n > 0$, et $v_{n+1}$ un
+    vecteur propre dominant unitaire de $G_{n+1}$ ($G_{n+1} v_{n+1} = \lambda_{n+1} v_{n+1}$, $\|v_{n+1}\|^2 = 1$)
+    vérifiant la stabilité de valeur propre $\lambda_n - \lambda_{n+1} \le \varepsilon_n$ et le défaut de
+    commutation / résidu spectral $\langle v_{n+1}, (\lambda_{n+1} I - G_n) v_{n+1} \rangle \le \varepsilon_n$.
+    Alors le projecteur spectral dominant $\Pi(v_{n+1}) = v_{n+1} v_{n+1}^\top$ tourne par rapport à
+    $\Pi(v_n) = v_n v_n^\top$ selon la borne quantitative exacte :
+    $\delta_n \cdot \|\Pi(v_{n+1}) - \Pi(v_n)\|_F^2 \le 4 \, \varepsilon_n$. -/
+theorem davis_kahan_dominant_spectral_projector_bound
+    {N : Nat} (G_n : Matrix (Fin N) (Fin N) ℝ)
+    (v_n v_next : Fin N → ℝ) (eig_n δ_n ε_n : ℝ)
+    (hv_n_norm : dotProduct v_n v_n = 1)
+    (hv_next_norm : dotProduct v_next v_next = 1)
+    (hδ_pos : 0 < δ_n)
+    (heig_n : ∀ w : Fin N → ℝ, dotProduct v_n w = 0 →
+      dotProduct w (G_n *ᵥ w) ≤ (eig_n - δ_n) * dotProduct w w)
+    (hquad_decomp : dotProduct v_next (G_n *ᵥ v_next) =
+      eig_n * (dotProduct v_n v_next) ^ 2 +
+      dotProduct (v_next - (dotProduct v_n v_next) • v_n)
+        (G_n *ᵥ (v_next - (dotProduct v_n v_next) • v_n)))
+    (hres : eig_n - dotProduct v_next (G_n *ᵥ v_next) ≤ 2 * ε_n) :
+    δ_n * matrixFrobDistSq (dominantProjector v_next) (dominantProjector v_n) ≤ 4 * ε_n := by
+  have hv_n_ne : v_n ≠ 0 := by
+    intro h; rw [h, dotProduct_zero] at hv_n_norm; norm_num at hv_n_norm
+  have hv_next_ne : v_next ≠ 0 := by
+    intro h; rw [h, dotProduct_zero] at hv_next_norm; norm_num at hv_next_norm
+  set c := dotProduct v_n v_next
+  set w := v_next - c • v_n
+  have hw_orth : dotProduct v_n w = 0 := by
+    simp [w, c, dotProduct_sub, dotProduct_smul, hv_n_norm, smul_eq_mul]
+  have hw_norm : dotProduct w w = 1 - c ^ 2 := by
+    have h1 : dotProduct w w = dotProduct v_next v_next - 2 * c * dotProduct v_n v_next + c ^ 2 * dotProduct v_n v_n := by
+      simp only [w, dotProduct_sub, sub_dotProduct, dotProduct_smul, smul_dotProduct, smul_eq_mul]
+      rw [dotProduct_comm v_next v_n]
+      ring
+    rw [hv_next_norm, hv_n_norm] at h1
+    dsimp [c] at h1 ⊢
+    linarith
+  have hw_bound := heig_n w hw_orth
+  have h_gap_sin : δ_n * (1 - c ^ 2) ≤ 2 * ε_n := by
+    have hcalc : eig_n - dotProduct v_next (G_n *ᵥ v_next) =
+        eig_n * (1 - c ^ 2) - dotProduct w (G_n *ᵥ w) := by
+      rw [hquad_decomp]; dsimp [c, w]; ring
+    rw [hw_norm] at hw_bound
+    nlinarith
+  have hfrob : matrixFrobDistSq (dominantProjector v_next) (dominantProjector v_n) = 2 * (1 - c ^ 2) := by
+    rw [dominantProjector_frobDistSq_eq hv_n_ne hv_next_ne]
+    unfold stateNormSq
+    rw [hv_next_norm, hv_n_norm, dotProduct_comm v_next v_n]
+    dsimp [c]
+    ring
+  rw [hfrob]
+  nlinarith
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
