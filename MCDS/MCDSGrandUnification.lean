@@ -15,6 +15,7 @@ import MCDS.NonlinearSpectralClosurePillarL
 import MCDS.WassersteinSpeedLimitPillarLI
 import MCDS.HolographicCapacityBoundPillarLII
 import MCDS.CurvatureFluctuationTheoremPillarLIII
+import MCDS.ActiveVacuumCanonicalEquationPillarLV
 import MCDS.TopologicalBoundarySelfDetectionNHCE
 import MCDS.IntersubjectiveSpectralCoupling
 import MCDS.TimeFirstAdvenanceAudit
@@ -1421,3 +1422,9 @@ export MCDS.CurvatureFluctuationTheoremPillarLIII (mcds_pillar_liii_curvature_fl
 #print axioms mcds_pillar_lii_holographic_capacity_certificate
 #print axioms mcds_pillar_liii_curvature_fluctuation_certificate
 end ExtensionPillarsLItoLIII
+
+namespace ExtensionPillarLV
+open MCDS.ActiveVacuumCanonicalEquationPillarLV
+export MCDS.ActiveVacuumCanonicalEquationPillarLV (mcds_pillar_lv_active_vacuum_canonical_certificate)
+#print axioms mcds_pillar_lv_active_vacuum_canonical_certificate
+end ExtensionPillarLV

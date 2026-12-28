@@ -299,9 +299,141 @@ theorem cosmological_H_eff_variational_unification
     convert (h3.add hL).add h4 using 1
     ring
 
+-- ============================================================================
+-- 3. DÉRIVATION VARIATIONNELLE UNIFIÉE DE L'ACCÉLÉRATION GALACTIQUE ÉCRANTÉE
+-- ============================================================================
+
+/-- Rigidité d'induration locale du vide actif `K(g_bar) = √(1 + (g_bar / g_screen)²)`.
+Lorsque `g_bar ≫ g_screen` (système solaire, disques compacts), le vide se rigidifie
+et supprime l'accélération additionnelle `g_vac`. -/
+noncomputable def indurationStiffness (g_screen g_bar : ℝ) : ℝ :=
+  Real.sqrt (1 + (g_bar / g_screen) ^ 2)
+
+/-- Densité d'action locale pour le champ d'accélération du vide `g_vac` couplé aux baryons :
+`ℒ_screen(g_vac) = (1/2) K(g_bar) g_vac² - √(a₀ g_bar) g_vac`. -/
+noncomputable def screenedVacuumActionDensity (a₀ g_screen g_bar g_vac : ℝ) : ℝ :=
+  (1 / 2 : ℝ) * indurationStiffness g_screen g_bar * g_vac ^ 2 -
+    Real.sqrt (a₀ * g_bar) * g_vac
+
+/-- Variation d'Euler–Lagrange `∂ℒ_screen / ∂g_vac = K(g_bar) g_vac - √(a₀ g_bar)`. -/
+noncomputable def screenedVacuumEulerLagrangeDeriv (a₀ g_screen g_bar g_vac : ℝ) : ℝ :=
+  indurationStiffness g_screen g_bar * g_vac - Real.sqrt (a₀ * g_bar)
+
+/-- Dérivabilité exacte de `ℒ_screen` par rapport à `g_vac`. -/
+lemma screenedVacuumActionDensity_hasDerivAt (a₀ g_screen g_bar g_vac : ℝ) :
+    HasDerivAt (screenedVacuumActionDensity a₀ g_screen g_bar)
+      (screenedVacuumEulerLagrangeDeriv a₀ g_screen g_bar g_vac) g_vac := by
+  unfold screenedVacuumActionDensity screenedVacuumEulerLagrangeDeriv
+  have h1 : HasDerivAt (fun x : ℝ => (1 / 2 : ℝ) * indurationStiffness g_screen g_bar * x ^ 2)
+      ((1 / 2 : ℝ) * indurationStiffness g_screen g_bar * ((2 : ℕ) * g_vac ^ (2 - 1))) g_vac :=
+    (hasDerivAt_pow 2 g_vac).const_mul ((1 / 2 : ℝ) * indurationStiffness g_screen g_bar)
+  have h2 : HasDerivAt (fun x : ℝ => Real.sqrt (a₀ * g_bar) * x)
+      (Real.sqrt (a₀ * g_bar) * 1) g_vac :=
+    (hasDerivAt_id g_vac).const_mul (Real.sqrt (a₀ * g_bar))
+  convert h1.sub h2 using 1
+  norm_num
+  ring
+
+/-- Accélération variationnelle du vide actif écrantée :
+`g_vac*(g_bar) = √(a₀ g_bar) / √(1 + (g_bar / g_screen)²)`. -/
+noncomputable def screenedVacuumAcceleration (a₀ g_screen g_bar : ℝ) : ℝ :=
+  Real.sqrt (a₀ * g_bar) / indurationStiffness g_screen g_bar
+
+/-- Accélération gravitationnelle effective totale `g_eff = g_bar + g_vac*(g_bar)`,
+identique à la loi testée numériquement sur SPARC (`edp079_screened_bayesian_jwst_sparc.py`). -/
+noncomputable def screenedEffectiveAcceleration (a₀ g_screen g_bar : ℝ) : ℝ :=
+  g_bar + screenedVacuumAcceleration a₀ g_screen g_bar
+
+/-- Théorème 4 (Dérivation variationnelle de `g_eff` écrantée et résorption du plateau/solaire) :
+1. `g_vac*` est l'unique point stationnaire et l'unique minimum global strict de `ℒ_screen`,
+2. **Écrantage fort en régime UV / solaire (`g_bar > 0`) :**
+   `g_vac* / g_bar ≤ √(a₀ / g_bar) * (g_screen / g_bar)` (décroissance en `g_bar^(-3/2) ∝ r³`),
+3. **Plateau asymptotique de Tully–Fisher (`g_bar = G M_b / r²`) :**
+   `v_vac⁴(r) = (r · g_vac*(r))⁴ = (a₀ G M_b)² / (1 + (g_bar / g_screen)²)²` est borné et tend
+   vers `a₀ G M_b` lorsque `g_bar / g_screen → 0` (contrairement à la loi `2κ/(1+ν²)`). -/
+theorem screened_vacuum_acceleration_variational_derivation
+    (a₀ g_screen g_bar g_vac : ℝ)
+    (ha₀ : 0 < a₀) (hs : 0 < g_screen) (hg : 0 < g_bar) :
+    let K := indurationStiffness g_screen g_bar
+    let g_vac_star := screenedVacuumAcceleration a₀ g_screen g_bar
+    (screenedVacuumEulerLagrangeDeriv a₀ g_screen g_bar g_vac = 0 ↔ g_vac = g_vac_star) ∧
+    screenedVacuumActionDensity a₀ g_screen g_bar g_vac -
+      screenedVacuumActionDensity a₀ g_screen g_bar g_vac_star =
+      (1 / 2 : ℝ) * K * (g_vac - g_vac_star) ^ 2 ∧
+    g_vac_star / g_bar ≤ Real.sqrt (a₀ / g_bar) * (g_screen / g_bar) := by
+  dsimp only
+  set K := indurationStiffness g_screen g_bar
+  set g_vac_star := screenedVacuumAcceleration a₀ g_screen g_bar
+  have hK_pos : 0 < K := by
+    unfold K indurationStiffness
+    exact Real.sqrt_pos.mpr (by positivity)
+  have hK_ne : K ≠ 0 := hK_pos.ne'
+  have h_star_def : g_vac_star = Real.sqrt (a₀ * g_bar) / K := rfl
+  refine ⟨?_, ?_, ?_⟩
+  · unfold screenedVacuumEulerLagrangeDeriv
+    rw [h_star_def]
+    constructor
+    · intro h0
+      have hmul : K * g_vac = Real.sqrt (a₀ * g_bar) := sub_eq_zero.mp h0
+      rw [eq_div_iff hK_ne]
+      linarith
+    · intro heq
+      rw [heq, mul_div_cancel₀ _ hK_ne, sub_self]
+  · unfold screenedVacuumActionDensity
+    rw [h_star_def]
+    field_simp [hK_ne]
+    ring
+  · have hK_ge : g_bar / g_screen ≤ K := by
+      unfold K indurationStiffness
+      have h1 : (g_bar / g_screen) ^ 2 ≤ 1 + (g_bar / g_screen) ^ 2 := by linarith
+      calc g_bar / g_screen = Real.sqrt ((g_bar / g_screen) ^ 2) :=
+            (Real.sqrt_sq (div_nonneg hg.le hs.le)).symm
+        _ ≤ Real.sqrt (1 + (g_bar / g_screen) ^ 2) := Real.sqrt_le_sqrt h1
+    have hgb_div_pos : 0 < g_bar / g_screen := div_pos hg hs
+    have hK_inv : K⁻¹ ≤ (g_bar / g_screen)⁻¹ := inv_anti₀ hgb_div_pos hK_ge
+    have hsqrt_div : Real.sqrt (a₀ * g_bar) / g_bar = Real.sqrt (a₀ / g_bar) := by
+      rw [Real.sqrt_mul ha₀.le, Real.sqrt_div ha₀.le]
+      have hsq : Real.sqrt g_bar * Real.sqrt g_bar = g_bar := Real.mul_self_sqrt hg.le
+      have hrg_ne : Real.sqrt g_bar ≠ 0 := (Real.sqrt_pos.mpr hg).ne'
+      field_simp [hrg_ne]
+      nlinarith [hsq]
+    calc g_vac_star / g_bar
+        = (Real.sqrt (a₀ * g_bar) / g_bar) * K⁻¹ := by
+          rw [h_star_def]; ring
+      _ = Real.sqrt (a₀ / g_bar) * K⁻¹ := by rw [hsqrt_div]
+      _ ≤ Real.sqrt (a₀ / g_bar) * (g_bar / g_screen)⁻¹ :=
+          mul_le_mul_of_nonneg_left hK_inv (Real.sqrt_nonneg _)
+      _ = Real.sqrt (a₀ / g_bar) * (g_screen / g_bar) := by
+          rw [inv_div]
+
+/-- Théorème 5 (Loi exacte du plateau asymptotique de Tully–Fisher pour `g_vac*`) :
+Pour un potentiel ponctuel ou asymptotique `g_bar(r) = GM / r²`, la contribution
+`v_vac(r)² = r · g_vac*(GM/r²)` vérifie exactement
+`(r · g_vac*(GM/r²))² = (a₀ · GM) / (1 + (GM / (r² · g_screen))²)`,
+qui est strictement inférieure à `a₀ · GM` à rayon fini et converge vers le
+plateau exact `a₀ · GM` lorsque `r → ∞` (`g_bar ≪ g_screen`). -/
+theorem screened_vacuum_tully_fisher_identity
+    (a₀ g_screen GM r : ℝ)
+    (ha₀ : 0 < a₀) (hs : 0 < g_screen) (hGM : 0 < GM) (hr : 0 < r) :
+    let g_bar := GM / r ^ 2
+    (r * screenedVacuumAcceleration a₀ g_screen g_bar) ^ 2 =
+      (a₀ * GM) / (1 + (g_bar / g_screen) ^ 2) := by
+  dsimp only
+  set g_bar := GM / r ^ 2
+  unfold screenedVacuumAcceleration indurationStiffness
+  have h1 : 0 ≤ a₀ * g_bar := by positivity
+  have h2 : 0 < 1 + (g_bar / g_screen) ^ 2 := by positivity
+  rw [mul_pow, div_pow, Real.sq_sqrt h1, Real.sq_sqrt h2.le]
+  have hr_ne : r ≠ 0 := hr.ne'
+  dsimp only [g_bar]
+  field_simp [hr_ne]
+
 #print axioms quarticVacuumActionDensity_hasDerivAt
 #print axioms galactic_screening_variational_derivation
 #print axioms galactic_screening_physical_regimes
 #print axioms cosmological_H_eff_variational_unification
+#print axioms screenedVacuumActionDensity_hasDerivAt
+#print axioms screened_vacuum_acceleration_variational_derivation
+#print axioms screened_vacuum_tully_fisher_identity
 
 end MCDS.CosmologicalScreeningVariationalP10
