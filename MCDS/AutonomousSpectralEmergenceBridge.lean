@@ -1042,6 +1042,229 @@ theorem boundary_reorganization_bound_of_coercivity
 #print axioms contraction_isometric_orth_preserve
 #print axioms boundary_reorganization_bound_of_coercivity
 
+-- ============================================================================
+-- K. RIGIDITE SCALAIRE SUR K ET OBSTRUCTION EN DIMENSION INFINIE SANS GAP
+-- ============================================================================
+
+/-- **K1. Rigidité scalaire sur le sous-espace isométrique `K`** :
+Si `K` est un sous-espace vectoriel sur lequel tout vecteur `w ∈ K` est vecteur propre
+de `T` (`∃ β, T *ᵥ w = β • w`) et préserve sa norme (`stateNormSq (T *ᵥ w) = stateNormSq w`),
+alors il existe un signe uniforme `σ : ℝ` (`σ ^ 2 = 1`) tel que `T *ᵥ w = σ • w` pour tout `w ∈ K`. -/
+theorem isometric_eigenspace_scalar_pm_one
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ)
+    (K : Submodule ℝ (Fin N → ℝ))
+    (h_eig : ∀ w ∈ K, ∃ β : ℝ, T *ᵥ w = β • w)
+    (h_iso : ∀ w ∈ K, stateNormSq (T *ᵥ w) = stateNormSq w) :
+    ∃ σ : ℝ, σ ^ 2 = 1 ∧ ∀ w ∈ K, T *ᵥ w = σ • w := by
+  by_cases hK0 : ∀ w ∈ K, w = 0
+  · refine ⟨1, by norm_num, fun w hw => ?_⟩
+    rw [hK0 w hw, Matrix.mulVec_zero, smul_zero]
+  · push Not at hK0
+    obtain ⟨u, huK, hu_ne⟩ := hK0
+    obtain ⟨σ, hTu⟩ := h_eig u huK
+    have hu_pos : 0 < stateNormSq u := stateNormSq_pos_of_ne_zero hu_ne
+    have hσ : σ ^ 2 = 1 := by
+      have h1 := h_iso u huK
+      rw [hTu] at h1
+      have h_scale : stateNormSq (σ • u) = σ ^ 2 * stateNormSq u := by
+        unfold stateNormSq dotProduct
+        have hexp : ∀ k : Fin N, (σ * u k) * (σ * u k) = σ ^ 2 * (u k * u k) := fun k => by ring
+        simp_rw [Pi.smul_apply, smul_eq_mul, hexp, ← Finset.mul_sum]
+      rw [h_scale] at h1
+      nlinarith
+    refine ⟨σ, hσ, fun w hwK => ?_⟩
+    by_cases hcol : ∃ α : ℝ, w = α • u
+    · obtain ⟨α, rfl⟩ := hcol
+      rw [Matrix.mulVec_smul, hTu, smul_comm]
+    · obtain ⟨β, hTw⟩ := h_eig w hwK
+      obtain ⟨γ, hTuv⟩ := h_eig (u + w) (K.add_mem huK hwK)
+      have h_lin : T *ᵥ (u + w) = T *ᵥ u + T *ᵥ w := Matrix.mulVec_add T u w
+      rw [hTuv, hTu, hTw] at h_lin
+      -- γ • (u + w) = σ • u + β • w  ⇒  (σ - γ) • u = (γ - β) • w
+      have h_eq : (σ - γ) • u = (γ - β) • w := by
+        ext k
+        have hk := congrFun h_lin k
+        simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul] at hk ⊢
+        linarith
+      by_cases hγβ : γ - β = 0
+      · have h_su : (σ - γ) • u = 0 := by rw [h_eq, hγβ, zero_smul]
+        have hσγ : σ - γ = 0 := by
+          by_contra hne
+          apply hu_ne
+          ext k
+          have hk := congrFun h_su k
+          simp only [Pi.smul_apply, smul_eq_mul, Pi.zero_apply] at hk
+          exact (mul_eq_zero.mp hk).resolve_left hne
+        have hβσ : β = σ := by linarith
+        rw [hTw, hβσ]
+      · exfalso
+        apply hcol
+        refine ⟨(σ - γ) / (γ - β), ?_⟩
+        ext k
+        have hk := congrFun h_eq k
+        simp only [Pi.smul_apply, smul_eq_mul] at hk ⊢
+        field_simp [hγβ]
+        linarith
+
+/-- Paramètres rationnels du bloc `2 × 2` d'indice `n` pour le contre-exemple en dimension infinie :
+`c_n = ((n+2)² - 1)/((n+2)² + 1)`, `s_n = 2(n+2)/((n+2)² + 1)` (`c_n² + s_n² = 1`),
+et facteur contractif `r_n = 1 - 1/(n+2)³ ∈ (0, 1)`. -/
+noncomputable def infBlockCos (n : ℕ) : ℝ :=
+  (((n : ℝ) + 2) ^ 2 - 1) / (((n : ℝ) + 2) ^ 2 + 1)
+
+noncomputable def infBlockSin (n : ℕ) : ℝ :=
+  (2 * ((n : ℝ) + 2)) / (((n : ℝ) + 2) ^ 2 + 1)
+
+noncomputable def infBlockRadius (n : ℕ) : ℝ :=
+  1 - 1 / ((n : ℝ) + 2) ^ 3
+
+theorem infBlock_unit_circle (n : ℕ) :
+    (infBlockCos n) ^ 2 + (infBlockSin n) ^ 2 = 1 := by
+  unfold infBlockCos infBlockSin
+  have hd : ((n : ℝ) + 2) ^ 2 + 1 ≠ 0 := by positivity
+  field_simp [hd]
+  ring
+
+theorem infBlockRadius_bounds (n : ℕ) :
+    0 < infBlockRadius n ∧ infBlockRadius n < 1 := by
+  unfold infBlockRadius
+  have hm : (2 : ℝ) ≤ (n : ℝ) + 2 := by
+    have hn : (0 : ℝ) ≤ (n : ℝ) := Nat.cast_nonneg n
+    linarith
+  have hm2 : (4 : ℝ) ≤ ((n : ℝ) + 2) ^ 2 := by nlinarith
+  have hm3 : (8 : ℝ) ≤ ((n : ℝ) + 2) ^ 3 := by nlinarith
+  have h1 : 1 / ((n : ℝ) + 2) ^ 3 < 1 := by
+    rw [div_lt_one (by positivity)]
+    linarith
+  have h2 : 0 < 1 / ((n : ℝ) + 2) ^ 3 := by positivity
+  exact ⟨by linarith, by linarith⟩
+
+/-- Opérateur bloc-diagonal `T_n` sur `Fin 2 → ℝ` pour le bloc `n` :
+rotation rationnelle `(c_n, s_n)` suivie d'une contraction `r_n < 1`. -/
+noncomputable def infBlockOp (n : ℕ) (x : Fin 2 → ℝ) : Fin 2 → ℝ :=
+  ![infBlockRadius n * (infBlockCos n * x 0 - infBlockSin n * x 1),
+    infBlockRadius n * (infBlockSin n * x 0 + infBlockCos n * x 1)]
+
+/-- **K2. Contre-exemple en dimension infinie sans gap spectral (`K = {0}` ne suffit pas)** :
+1. Sur chaque bloc `n`, `T_n` est strictement contractif : pour tout `x ≠ 0`,
+   `‖T_n x‖² = r_n² ‖x‖² < ‖x‖²` (donc aucun vecteur isométrique non nul : `K = {0}`).
+2. Pourtant, sur le vecteur unitaire `e₀ = ![1, 0]` du bloc `n`, pour toute constante `C : ℝ`,
+   il existe un bloc `n` tel que :
+   `‖e₀‖² · ‖P(T_n e₀) - P(e₀)‖_F² > C · (‖e₀‖² - ‖T_n e₀‖²)`.
+Ainsi, en dimension infinie, sans trou spectral de `I - T*T` en `0`, aucune borne
+dissipative uniforme `C < ∞` n'existe même lorsque `K = {0}`. -/
+theorem infinite_dim_no_gap_counterexample :
+    (∀ (n : ℕ) (x : Fin 2 → ℝ), x ≠ 0 →
+      stateNormSq (infBlockOp n x) = (infBlockRadius n) ^ 2 * stateNormSq x ∧
+      stateNormSq (infBlockOp n x) < stateNormSq x) ∧
+    (∀ C : ℝ, ∃ n : ℕ,
+      let e₀ : Fin 2 → ℝ := ![1, 0]
+      let y := infBlockOp n e₀
+      C * (stateNormSq e₀ - stateNormSq y) <
+        stateNormSq e₀ * matrixFrobDistSq (dominantProjector y) (dominantProjector e₀)) := by
+  constructor
+  · intro n x hx
+    have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+    have h_norm : stateNormSq (infBlockOp n x) = (infBlockRadius n) ^ 2 * stateNormSq x := by
+      unfold stateNormSq dotProduct infBlockOp
+      simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+      have hcs := infBlock_unit_circle n
+      calc (infBlockRadius n * (infBlockCos n * x 0 - infBlockSin n * x 1)) *
+            (infBlockRadius n * (infBlockCos n * x 0 - infBlockSin n * x 1)) +
+            (infBlockRadius n * (infBlockSin n * x 0 + infBlockCos n * x 1)) *
+            (infBlockRadius n * (infBlockSin n * x 0 + infBlockCos n * x 1))
+          = (infBlockRadius n) ^ 2 * ((infBlockCos n) ^ 2 + (infBlockSin n) ^ 2) *
+            (x 0 * x 0 + x 1 * x 1) := by ring
+        _ = (infBlockRadius n) ^ 2 * (x 0 * x 0 + x 1 * x 1) := by rw [hcs, mul_one]
+    have hr := infBlockRadius_bounds n
+    have hr2 : (infBlockRadius n) ^ 2 < 1 := by nlinarith
+    refine ⟨h_norm, ?_⟩
+    rw [h_norm]
+    nlinarith
+  · intro C
+    obtain ⟨N, hN⟩ := exists_nat_gt C
+    use N
+    dsimp only
+    set e₀ : Fin 2 → ℝ := ![1, 0]
+    set y := infBlockOp N e₀
+    have he₀_norm : stateNormSq e₀ = 1 := by
+      unfold stateNormSq dotProduct e₀
+      simp [Fin.sum_univ_two]
+    have hy_norm : stateNormSq y = (infBlockRadius N) ^ 2 := by
+      have he₀_ne : e₀ ≠ 0 := by
+        intro h0
+        have := congrFun h0 0
+        simp [e₀] at this
+      unfold y
+      have h_eq : stateNormSq (infBlockOp N e₀) = (infBlockRadius N) ^ 2 * stateNormSq e₀ := by
+        unfold stateNormSq dotProduct infBlockOp
+        simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one, e₀]
+        have hcs := infBlock_unit_circle N
+        nlinarith
+      rw [h_eq, he₀_norm, mul_one]
+    have he₀_ne : e₀ ≠ 0 := by
+      intro h0; have := congrFun h0 0; simp [e₀] at this
+    have hy_ne : y ≠ 0 := by
+      intro h0
+      rw [h0] at hy_norm
+      have hz : stateNormSq (0 : Fin 2 → ℝ) = 0 := by unfold stateNormSq dotProduct; simp
+      have hr := (infBlockRadius_bounds N).1
+      nlinarith
+    have hdot_yx : dotProduct y e₀ = infBlockRadius N * infBlockCos N := by
+      unfold y dotProduct infBlockOp e₀
+      simp [Fin.sum_univ_two]
+    have h_frob : matrixFrobDistSq (dominantProjector y) (dominantProjector e₀) =
+        2 * (infBlockSin N) ^ 2 := by
+      rw [dominantProjector_frobDistSq_eq he₀_ne hy_ne, he₀_norm, hy_norm, hdot_yx]
+      have hr := (infBlockRadius_bounds N).1
+      have hcs := infBlock_unit_circle N
+      field_simp [hr.ne']
+      nlinarith
+    rw [he₀_norm, hy_norm, h_frob, one_mul]
+    set m : ℝ := (N : ℝ) + 2
+    have hm2 : 2 ≤ m := by
+      unfold m
+      have hN0 : (0 : ℝ) ≤ (N : ℝ) := Nat.cast_nonneg N
+      linarith
+    have hm_pos : 0 < m := by linarith
+    -- Dissipation D = 1 - r_N^2 ≤ 2 / m^3
+    have hD_le : 1 - (infBlockRadius N) ^ 2 ≤ 2 / m ^ 3 := by
+      unfold infBlockRadius
+      change 1 - (1 - 1 / m ^ 3) ^ 2 ≤ 2 / m ^ 3
+      have h_sq : 0 ≤ (1 / m ^ 3) ^ 2 := sq_nonneg _
+      linarith [show 1 - (1 - 1 / m ^ 3) ^ 2 = 2 / m ^ 3 - (1 / m ^ 3) ^ 2 by ring]
+    -- Variation projective 2 * s_N^2 = 8 m^2 / (m^2 + 1)^2 ≥ 2 / m^2
+    have hF_ge : 2 / m ^ 2 ≤ 2 * (infBlockSin N) ^ 2 := by
+      unfold infBlockSin
+      change 2 / m ^ 2 ≤ 2 * (2 * m / (m ^ 2 + 1)) ^ 2
+      have hd_pos : 0 < m ^ 2 + 1 := by positivity
+      rw [div_pow, mul_div_assoc', div_le_div_iff₀ (by positivity) (by positivity)]
+      -- 2 * (m^2 + 1)^2 ≤ 2 * (2*m)^2 * m^2  ↔  (m^2 + 1)^2 ≤ 4 m^4 (vrai pour m ≥ 2)
+      nlinarith [sq_nonneg (m ^ 2 - 1), show (4 : ℝ) ≤ m ^ 2 by nlinarith]
+    -- Comparaison finale : C * (2 / m^3) < 2 / m^2 car C < N < m
+    by_cases hC_le : C ≤ 0
+    · have hD_pos : 0 ≤ 1 - (infBlockRadius N) ^ 2 := by
+        have hr := infBlockRadius_bounds N
+        nlinarith
+      have h_lhs : C * (1 - (infBlockRadius N) ^ 2) ≤ 0 :=
+        mul_nonpos_of_nonpos_of_nonneg hC_le hD_pos
+      have h_rhs : 0 < 2 / m ^ 2 := by positivity
+      linarith
+    · have hC_pos : 0 < C := not_le.mp hC_le
+      have hCm : C < m := by unfold m; linarith
+      have h_lhs : C * (1 - (infBlockRadius N) ^ 2) ≤ C * (2 / m ^ 3) :=
+        mul_le_mul_of_nonneg_left hD_le hC_pos.le
+      have h_strict : C * (2 / m ^ 3) < 2 / m ^ 2 := by
+        have h1 : C * (2 / m ^ 3) = (2 * C) / m ^ 3 := by ring
+        have h2 : 2 / m ^ 2 = (2 * m) / m ^ 3 := by
+          field_simp [hm_pos.ne']
+        rw [h1, h2]
+        exact div_lt_div_of_pos_right (by linarith) (by positivity)
+      linarith
+
+#print axioms isometric_eigenspace_scalar_pm_one
+#print axioms infinite_dim_no_gap_counterexample
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge

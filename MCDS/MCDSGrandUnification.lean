@@ -1504,7 +1504,9 @@ export MCDS.AutonomousSpectralEmergenceBridge (
   non_diagonal_acute_dissipative_reorganization_bound
   strict_contraction_universal_reorganization_bound
   unit_norm_contraction_necessary_condition
-  boundary_reorganization_bound_of_coercivity)
+  boundary_reorganization_bound_of_coercivity
+  isometric_eigenspace_scalar_pm_one
+  infinite_dim_no_gap_counterexample)
 #print axioms mcds_autonomous_spectral_emergence_central_theorem
 #print axioms mcds_coupled_modal_autonomous_emergence_theorem
 #print axioms coupled_modal_reorganization_speed_limit
@@ -1513,4 +1515,6 @@ export MCDS.AutonomousSpectralEmergenceBridge (
 #print axioms strict_contraction_universal_reorganization_bound
 #print axioms unit_norm_contraction_necessary_condition
 #print axioms boundary_reorganization_bound_of_coercivity
+#print axioms isometric_eigenspace_scalar_pm_one
+#print axioms infinite_dim_no_gap_counterexample
 end AutonomousSpectralEmergence
