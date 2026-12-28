@@ -626,6 +626,108 @@ theorem coupled_modal_reorganization_speed_limit
 #print axioms universal_dissipative_reorganization_bound
 #print axioms coupled_modal_reorganization_speed_limit
 
+-- ============================================================================
+-- I. CLASSIFICATION DES OPERATEURS NON-DIAGONAUX & THEOREME D'IMPOSSIBILITE
+-- ============================================================================
+
+/-- **I1. Théorème d'impossibilité pour les isométries / rotations non triviales** :
+Si `y` préserve la norme (`stateNormSq y = stateNormSq x`, donc dissipation nulle `D = 0`)
+mais n'est pas colinéaire à `x` (`∀ β, y ≠ β • x`), alors `‖P(y) - P(x)‖_F² > 0`.
+Par conséquent, aucune borne `‖x‖² ‖P(y) - P(x)‖_F² ≤ C · (‖x‖² - ‖y‖²)` ne peut
+valoir pour toutes les contractions linéaires générales (telles que les rotations). -/
+theorem isometry_rotation_violates_dissipative_bound
+    {N : ℕ} (x y : Fin N → ℝ) (hx : x ≠ 0)
+    (h_iso : stateNormSq y = stateNormSq x)
+    (h_nocol : ∀ β : ℝ, y ≠ β • x) :
+    stateNormSq x - stateNormSq y = 0 ∧
+    0 < matrixFrobDistSq (dominantProjector y) (dominantProjector x) := by
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := by linarith
+  have hy : y ≠ 0 := by
+    intro h0
+    rw [h0] at hy_pos
+    have hz : stateNormSq (0 : Fin N → ℝ) = 0 := by
+      unfold stateNormSq dotProduct; simp
+    linarith
+  refine ⟨by linarith, ?_⟩
+  rw [dominantProjector_frobDistSq_eq hx hy]
+  -- Par Cauchy-Schwarz strict (y non colinéaire à x), ⟨y, x⟩² < ‖y‖² ‖x‖²
+  have hcs_strict : (dotProduct y x) ^ 2 < stateNormSq y * stateNormSq x := by
+    let α := dotProduct y x / stateNormSq x
+    let r : Fin N → ℝ := fun k => y k - α * x k
+    have hr_ne : r ≠ 0 := by
+      intro hr0
+      apply h_nocol α
+      ext k
+      have hk := congrFun hr0 k
+      simp only [r, Pi.zero_apply, Pi.smul_apply, smul_eq_mul] at hk ⊢
+      linarith
+    have hr_pos : 0 < stateNormSq r := stateNormSq_pos_of_ne_zero hr_ne
+    have h_ident : stateNormSq r =
+        stateNormSq y - (dotProduct y x) ^ 2 / stateNormSq x := by
+      unfold stateNormSq dotProduct r α
+      have hexp : ∀ k : Fin N, (y k - dotProduct y x / stateNormSq x * x k) *
+          (y k - dotProduct y x / stateNormSq x * x k) =
+          y k * y k - 2 * (dotProduct y x / stateNormSq x) * (y k * x k) +
+          (dotProduct y x / stateNormSq x) ^ 2 * (x k * x k) := fun k => by ring
+      simp_rw [hexp, Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum]
+      change stateNormSq y - 2 * (dotProduct y x / stateNormSq x) * dotProduct y x +
+          (dotProduct y x / stateNormSq x) ^ 2 * stateNormSq x =
+        stateNormSq y - dotProduct y x ^ 2 / stateNormSq x
+      field_simp [hx_pos.ne']
+      ring
+    rw [h_ident] at hr_pos
+    have hdiv_lt : (dotProduct y x) ^ 2 / stateNormSq x < stateNormSq y := by linarith
+    calc (dotProduct y x) ^ 2
+        = ((dotProduct y x) ^ 2 / stateNormSq x) * stateNormSq x := by
+          field_simp [hx_pos.ne']
+      _ < stateNormSq y * stateNormSq x :=
+          mul_lt_mul_of_pos_right hdiv_lt hx_pos
+  have h_ratio_lt : (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x) < 1 :=
+    (div_lt_one (mul_pos hy_pos hx_pos)).mpr hcs_strict
+  have h_assoc : 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x) =
+      2 * ((dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) := by ring
+  linarith
+
+/-- **I2. Condition générale pour tout opérateur linéaire (même non diagonal et non symétrique)** :
+Soit `T` un opérateur linéaire quelconque sur `Fin N → ℝ` (non nécessairement diagonal)
+et `y = T *ᵥ x ≠ 0` (`x ≠ 0`). Dès que le déplacement dissipatif `x - y` fait un angle
+aigu avec `y` (`0 ≤ dotProduct (x - y) y`, i.e. `‖y‖² ≤ ⟨y, x⟩`, ce qui vaut pour tout
+opérateur positif contractif `0 ≤ T ≤ I` sans diagonalité requise),
+l'inégalité exacte `‖x‖² · ‖P(y) - P(x)‖_F² ≤ 2 · (‖x‖² - ‖y‖²)` reste vraie. -/
+theorem non_diagonal_acute_dissipative_reorganization_bound
+    {N : ℕ} (T : Matrix (Fin N) (Fin N) ℝ) (x : Fin N → ℝ)
+    (hx : x ≠ 0) (hy : T *ᵥ x ≠ 0)
+    (h_acute : 0 ≤ dotProduct (x - T *ᵥ x) (T *ᵥ x)) :
+    let y := T *ᵥ x
+    stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      2 * (stateNormSq x - stateNormSq y) := by
+  dsimp only
+  set y : Fin N → ℝ := T *ᵥ x
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have hy_le_dot : stateNormSq y ≤ dotProduct y x := by
+    have h_split : dotProduct (x - y) y = dotProduct y x - stateNormSq y := by
+      unfold dotProduct stateNormSq
+      have hsub : ∀ k : Fin N, (x k - y k) * y k = y k * x k - y k * y k := fun k => by ring
+      simp_rw [Pi.sub_apply, hsub, Finset.sum_sub_distrib]
+      rfl
+    linarith
+  have hsq_le : stateNormSq y * stateNormSq y ≤ (dotProduct y x) ^ 2 := by
+    rw [sq]
+    exact mul_self_le_mul_self hy_pos.le hy_le_dot
+  have hdiv_le : stateNormSq y ≤ (dotProduct y x) ^ 2 / stateNormSq y :=
+    (le_div_iff₀ hy_pos).mpr hsq_le
+  rw [dominantProjector_frobDistSq_eq hx hy]
+  have h_eq : stateNormSq x * (2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) =
+      2 * (stateNormSq x - (dotProduct y x) ^ 2 / stateNormSq y) := by
+    field_simp [hx_pos.ne', hy_pos.ne']
+  rw [h_eq]
+  linarith
+
+#print axioms isometry_rotation_violates_dissipative_bound
+#print axioms non_diagonal_acute_dissipative_reorganization_bound
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
