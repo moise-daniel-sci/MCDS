@@ -483,6 +483,149 @@ theorem mcds_coupled_modal_autonomous_emergence_theorem
 #print axioms coupled_modal_unimodal_blocks_rotation
 #print axioms mcds_coupled_modal_autonomous_emergence_theorem
 
+-- ============================================================================
+-- H. LOI QUANTITATIVE UNIVERSELLE DE REORGANISATION SPECTRALE DISSIPATIVE
+-- ============================================================================
+
+/-- Distance de Frobenius au carré entre deux matrices `N × N` :
+`‖P - Q‖_F² = ∑ i j, (P i j - Q i j)²`. -/
+def matrixFrobDistSq {N : ℕ} (P Q : Matrix (Fin N) (Fin N) ℝ) : ℝ :=
+  ∑ i : Fin N, ∑ j : Fin N, (P i j - Q i j) ^ 2
+
+theorem matrixFrobDistSq_nonneg {N : ℕ} (P Q : Matrix (Fin N) (Fin N) ℝ) :
+    0 ≤ matrixFrobDistSq P Q := by
+  unfold matrixFrobDistSq
+  exact Finset.sum_nonneg fun _ _ => Finset.sum_nonneg fun _ _ => sq_nonneg _
+
+/-- Identité géométrique exacte pour deux projecteurs de rang 1 (`x ≠ 0`, `y ≠ 0`) :
+`‖P(y) - P(x)‖_F² = 2 - 2 · ⟨y, x⟩² / (‖y‖² · ‖x‖²)`. -/
+theorem dominantProjector_frobDistSq_eq
+    {N : ℕ} {x y : Fin N → ℝ} (hx : x ≠ 0) (hy : y ≠ 0) :
+    matrixFrobDistSq (dominantProjector y) (dominantProjector x) =
+      2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x) := by
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have hx_ne : stateNormSq x ≠ 0 := hx_pos.ne'
+  have hy_ne : stateNormSq y ≠ 0 := hy_pos.ne'
+  unfold matrixFrobDistSq dominantProjector rankOne
+  simp only [Matrix.smul_apply, Matrix.of_apply, smul_eq_mul]
+  have hexpand : ∀ i j : Fin N,
+      ((stateNormSq y)⁻¹ * (y i * y j) - (stateNormSq x)⁻¹ * (x i * x j)) ^ 2 =
+        (stateNormSq y)⁻¹ ^ 2 * ((y i * y i) * (y j * y j)) +
+        (stateNormSq x)⁻¹ ^ 2 * ((x i * x i) * (x j * x j)) -
+        2 * ((stateNormSq y)⁻¹ * (stateNormSq x)⁻¹) * ((y i * x i) * (y j * x j)) := by
+    intro i j
+    ring
+  simp_rw [hexpand, Finset.sum_sub_distrib, Finset.sum_add_distrib]
+  have hterm : ∀ (a b : Fin N → ℝ) (c : ℝ),
+      (∑ i : Fin N, ∑ j : Fin N, c * ((a i * b i) * (a j * b j))) =
+        c * (dotProduct a b * dotProduct a b) := by
+    intro a b c
+    simp_rw [← Finset.mul_sum]
+    unfold dotProduct
+    rw [← Finset.sum_mul]
+  rw [hterm y y ((stateNormSq y)⁻¹ ^ 2),
+      hterm x x ((stateNormSq x)⁻¹ ^ 2),
+      hterm y x (2 * ((stateNormSq y)⁻¹ * (stateNormSq x)⁻¹))]
+  change (stateNormSq y)⁻¹ ^ 2 * (stateNormSq y * stateNormSq y) +
+      (stateNormSq x)⁻¹ ^ 2 * (stateNormSq x * stateNormSq x) -
+      2 * ((stateNormSq y)⁻¹ * (stateNormSq x)⁻¹) * (dotProduct y x * dotProduct y x) =
+    2 - 2 * dotProduct y x ^ 2 / (stateNormSq y * stateNormSq x)
+  field_simp [hx_ne, hy_ne]
+  ring
+
+/-- **Loi Quantitative Universelle (forme sans paramètre libre)** :
+Pour tout état `x ≠ 0` évoluant par contraction modale `y k = φ k * x k` avec
+`0 ≤ φ k ≤ 1` et `y ≠ 0`, on a l'inégalité exacte universelle :
+`‖x‖² · ‖P(y) - P(x)‖_F² ≤ 2 · (‖x‖² - ‖y‖²)`. -/
+theorem universal_dissipative_reorganization_bound
+    {N : ℕ} (x φ : Fin N → ℝ) (hx : x ≠ 0)
+    (hφ0 : ∀ k, 0 ≤ φ k) (hφ1 : ∀ k, φ k ≤ 1)
+    (hy : (fun k => φ k * x k) ≠ 0) :
+    let y := fun k => φ k * x k
+    stateNormSq x * matrixFrobDistSq (dominantProjector y) (dominantProjector x) ≤
+      2 * (stateNormSq x - stateNormSq y) := by
+  dsimp only
+  set y : Fin N → ℝ := fun k => φ k * x k
+  have hx_pos : 0 < stateNormSq x := stateNormSq_pos_of_ne_zero hx
+  have hy_pos : 0 < stateNormSq y := stateNormSq_pos_of_ne_zero hy
+  have hy_le_dot : stateNormSq y ≤ dotProduct y x := by
+    unfold stateNormSq dotProduct y
+    refine Finset.sum_le_sum fun k _ => ?_
+    have hsq : φ k * φ k ≤ φ k := by nlinarith [hφ0 k, hφ1 k]
+    have hxx : 0 ≤ x k * x k := mul_self_nonneg (x k)
+    calc (φ k * x k) * (φ k * x k)
+        = (φ k * φ k) * (x k * x k) := by ring
+      _ ≤ φ k * (x k * x k) := mul_le_mul_of_nonneg_right hsq hxx
+      _ = φ k * x k * x k := by ring
+  have hsq_le : stateNormSq y * stateNormSq y ≤ (dotProduct y x) ^ 2 := by
+    rw [sq]
+    exact mul_self_le_mul_self hy_pos.le hy_le_dot
+  have hdiv_le : stateNormSq y ≤ (dotProduct y x) ^ 2 / stateNormSq y :=
+    (le_div_iff₀ hy_pos).mpr hsq_le
+  rw [dominantProjector_frobDistSq_eq hx hy]
+  have h_eq : stateNormSq x * (2 - 2 * (dotProduct y x) ^ 2 / (stateNormSq y * stateNormSq x)) =
+      2 * (stateNormSq x - (dotProduct y x) ^ 2 / stateNormSq y) := by
+    field_simp [hx_pos.ne', hy_pos.ne']
+  rw [h_eq]
+  linarith
+
+/-- **Loi Quantitative Universelle Raccordée au Pilier XXXI** :
+Sous la dynamique effective de `CoupledModalGenerator` (`X n = amplitudeTraj phi X₀ n`),
+avec gap spectral `Δₙ = η · totalEnergy (X n)` (`η > 0`) et dissipation exacte
+`Dₙ = totalDissipation phi (X n)` :
+`Δₙ · ‖P(X_{n+1}) - P(X_n)‖_F² ≤ (2 η) · Dₙ` pour tout `n : ℕ` (avec `C = 2η` universel). -/
+theorem coupled_modal_reorganization_speed_limit
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt η : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt) (hη : 0 ≤ η)
+    (X₀ : ModalState N) (hX₀ : X₀ ≠ 0) (n : Nat) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X := amplitudeTraj phi X₀
+    let Δn := η * totalEnergy (X n)
+    let Dn := totalDissipation phi (X n)
+    Δn * matrixFrobDistSq (dominantProjector (X (n + 1))) (dominantProjector (X n)) ≤
+      (2 * η) * Dn := by
+  dsimp only
+  set phi := stateDependentPhi Psi gamma kappa dt N
+  set X := amplitudeTraj phi X₀
+  have hX₀_nz : ∃ k0 : Fin (N + 1), X₀ k0 ≠ 0 := by
+    by_contra h
+    push Not at h
+    apply hX₀
+    ext k
+    exact h k
+  obtain ⟨k0, hk0⟩ := hX₀_nz
+  have hXn_ne : X n ≠ 0 := by
+    intro h0
+    have hk := congrFun h0 k0
+    exact state_dependent_mode_nonzero Psi gamma kappa dt N hgamma hkappa hdt X₀ k0 hk0 n hk
+  have hXn1_ne : X (n + 1) ≠ 0 := by
+    intro h0
+    have hk := congrFun h0 k0
+    exact state_dependent_mode_nonzero Psi gamma kappa dt N hgamma hkappa hdt X₀ k0 hk0 (n + 1) hk
+  have hφ0 : ∀ k, 0 ≤ phi (X n) k := fun k =>
+    (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt (X n) k).1.le
+  have hφ1 : ∀ k, phi (X n) k ≤ 1 := fun k =>
+    (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt (X n) k).2.1.le
+  have h_univ := universal_dissipative_reorganization_bound (X n) (phi (X n)) hXn_ne hφ0 hφ1 hXn1_ne
+  have h_bal := coupled_energy_balance_step phi X₀ n
+  have h_Dn_eq : totalDissipation phi (X n) = stateNormSq (X n) - stateNormSq (X (n + 1)) := by
+    rw [stateNormSq_eq_totalEnergy, stateNormSq_eq_totalEnergy]
+    linarith
+  rw [← stateNormSq_eq_totalEnergy (X n), h_Dn_eq]
+  have hmul := mul_le_mul_of_nonneg_left h_univ hη
+  calc (η * stateNormSq (X n)) *
+        matrixFrobDistSq (dominantProjector (X (n + 1))) (dominantProjector (X n))
+      = η * (stateNormSq (X n) *
+          matrixFrobDistSq (dominantProjector (X (n + 1))) (dominantProjector (X n))) := by ring
+    _ ≤ η * (2 * (stateNormSq (X n) - stateNormSq (X (n + 1)))) := hmul
+    _ = (2 * η) * (stateNormSq (X n) - stateNormSq (X (n + 1))) := by ring
+
+#print axioms matrixFrobDistSq_nonneg
+#print axioms dominantProjector_frobDistSq_eq
+#print axioms universal_dissipative_reorganization_bound
+#print axioms coupled_modal_reorganization_speed_limit
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
