@@ -1,0 +1,34 @@
+MCDS v4.0 — packaging validation / audit de conditionnement
+Date: 2026-12-29
+Input archive SHA256: 2c2178c4fcdfb24b252587d56d9706f6c67cddb77e35893372a75b24a78ca223
+Original entries: 467
+Lean sources: 314; Python files: 87
+
+Static checks
+- Corrected two malformed imports and removed three blank import lines in MCDS.lean.
+- Matched 872 internal import references to archived source paths (static text scan, not Lean elaboration).
+- Preserved every other Lean source and every Python file byte for byte.
+- Aligned Lake package name and removed one obsolete local dependency (vendor/leancert); other Git revisions unchanged.
+- No Lean or Lake executable available in the independent audit environment; no new Lean compilation or axiom audit was performed. Recompile from a fresh extraction before claiming reproducibility.
+- Existing local successful build/standard-axiom claims are reported by the project, not independently reproduced here.
+- No separately named Pillar LIV was identified. The milestone designation LXV is preserved without asserting a verified contiguous count of 65 pillars.
+
+P12 scope (signature review)
+- simplex_LA_eq_id_and_orthogonal_decomposition assumes strict positivity and unit sum, and establishes the algebraic decomposition including the vanishing transverse projector differential.
+- fullNormalizedJacobianOp defines an operator with a supplied scalar coupling c_u. fullNormalizedJacobian_block_stability_and_local_asymptotic_stability assumes c_u 0 dH = 0 for all dH, establishes transverse decay and reduced-block identities, and bounds real roots of the characteristic polynomial. These signatures do not establish the full actual Frechet derivative or nonlinear local asymptotic convergence. A real-root bound alone is not a complete complex-spectrum check. No proof was changed.
+
+Numerical checks (direct calls, not pytest)
+Python: 3.12.16
+NumPy: 2.3.5
+PASS test_p1_p2_p3_p5_bounds_hold_on_coupled_modal_generator
+PASS test_p4_alternating_contraction_oscillates
+PASS test_p2_unimodal_and_reduced_support
+PASS test_p7_3_projector_feedback_complete_dynamics_bounds
+PASS test_p7_3_projector_feedback_perturbative_selection
+PASS test_p7_3_projector_feedback_strong_competition
+PASS test_p8_normalized_simplex_and_markov_hebbian_identities
+PASS test_p9_isodissipation_equilibrium_and_schur_cohn_stability
+PASS test_p10_eta_one_global_critical_threshold_and_n_modes
+PASS test_p11_delayed_eta_one_non_monotone_and_n_mode_covariance
+PASS test_p12_complete_differential_bridge_and_full_jacobian
+Result: 11/11 test functions passed.

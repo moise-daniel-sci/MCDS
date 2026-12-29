@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite this specific version."
+title: "MCDS v4.0 — Lean 4 Formalization through Pillar LXV: Dissipative Dynamics, Spectral Geometry and Autonomous Spectral Stability"
+version: "4.0"
+date-released: "2026-12-29"
+type: software
+license: "CC-BY-4.0"
+authors:
+  - family-names: "DANIEL"
+    given-names: "Moïse"
+    affiliation: "Independent Researcher"
+doi: "10.5281/zenodo.25735896"
+url: "https://github.com/moise-daniel-sci/MCDS"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "Formal Verification"
+  - "Dynamical Systems"
+  - "Spectral Theory"
+  - "Dissipation"
+  - "Hebbian Memory"
+  - "Spectral Projectors"
+  - "Autonomous Spectral Emergence"
+  - "Adaptive Coupling"
+  - "Isodissipation"
+  - "MCDS"

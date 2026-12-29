@@ -1,6 +1,6 @@
 import MCDS.CoupledModalGenerator
 import MCDS.HiddenModeEntropyBounce
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 noncomputable section

@@ -1,0 +1,9 @@
+MCDS v4.0 — Existing license notice
+
+The supplied original root CITATION.cff and .zenodo.json declare Creative Commons Attribution 4.0 International (CC BY 4.0). The preceding Zenodo record likewise declares CC BY 4.0. This archive retains that existing declaration for the author’s material; it does not apply a new license or relicense third-party material.
+
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Attribution: Moïse DANIEL; cite the version-specific DOI and identify any changes.
+
+Third-party material, including externally fetched Lean/Mathlib dependencies and data from external sources, remains subject to the applicable original licenses and attribution requirements. Check those rights before redistribution. This notice does not grant rights held by others.

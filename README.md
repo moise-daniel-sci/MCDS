@@ -1,51 +1,62 @@
-# MCDS — Modèle de Cohérence Dynamique et Spectrale (Lean 4 / Mathlib)
+# MCDS v4.0 — Lean 4 Formalization through Pillar LXV: Dissipative Dynamics, Spectral Geometry and Autonomous Spectral Stability
 
-**Formalisation certifiée par machine dans Lean 4 (`0 sorry`, axiomes standards uniquement : `propext`, `Classical.choice`, `Quot.sound`) des systèmes d'évolution spectrale, de la géométrie de l'obstruction de phase, de l'instabilité du flutter réentrant et de la thermodynamique de l'Advenance collective.**
+**Author / Auteur :** Moïse DANIEL — Independent Researcher / Chercheur indépendant
 
-* **Dépôt officiel :** `moise-daniel-sci/MCDS`
-* **Archive scientifique (DOI) :** `10.5281/zenodo.25355187`
-* **Architecture globale :** 37 piliers formels unifiés dans `MCDS/MCDSGrandUnification.lean`
+**Version logicielle :** 4.0 · Nouvelle version du dépôt Zenodo précédent (v2).
 
----
+- DOI réservé pour cette version, activé à la publication : https://doi.org/10.5281/zenodo.25735896
+- Version précédente : https://doi.org/10.5281/zenodo.25700775
+- DOI de l’ensemble des versions : https://doi.org/10.5281/zenodo.25700774
+- Dépôt source : https://github.com/moise-daniel-sci/MCDS
+- Outils : Lean 4.36.0-rc2, Mathlib verrouillée dans `lake-manifest.json`.
+- Cible principale : `MCDS.MCDSGrandUnification`.
 
-## Nouveaux Piliers Certifiés (XXXIV – XXXVII)
+## Contenu scientifique / Scientific scope
 
-L'extension récente du cadre MCDS établit quatre théorèmes structurels reliant la géométrie des opérateurs spectraux, la théorie de l'information non-close et la limite thermodynamique des grands réseaux couplés :
+MCDS v4.0 archives the research project through the milestone designated Pillar LXV, extending the previously deposited Pillars I–LIII. The formal development uses Lean 4.36.0-rc2 and Mathlib, with MCDS/MCDSGrandUnification.lean as the principal build target. The archive includes Lean sources, pinned dependency information, numerical scripts and data, and reproduction instructions.
 
-### Pilier XXXIV — Frontière Spectrale Non-Close & Réflexivité Informationnelle
-* **Fichier :** `MCDS/SpectralInformationReflexivity.lean`
-* **Résultat principal :** Un sous-système fini couplé à un champ spectral global ne peut pas être informationnellement clos. Dès qu'un couplage actif opère à la frontière entre modes observables et modes cachés, le flux informationnel traversant cette membrane est strictement positif.
+Selected developments include higher-order variational screening and numerical cosmological comparisons (Pillar LVI), dissipative and geometric bounds investigated using open quantum dynamics (Pillar LX), and autonomous spectral emergence and stability (Pillar LXV, P1–P12). The latter connects modal dissipation, Hebbian memory, dominant-projector rotation, projective feedback and isodissipative equilibria in normalized dynamics. The formalized results include conditional identities and bounds, algebraic decomposition of a specified linearized operator, and componentwise stability conditions. Nonlinear local asymptotic stability and global convergence of the actual delayed feedback dynamics are not claimed as mechanically established here.
 
-### Pilier XXXV — Plafonnement Cohomologique & Obstruction de Phase
-* **Fichier :** `MCDS/HiddenModeEntropyBounce.lean`
-* **Résultat principal :** La capacité réflexive et l'entropie accessible des modes cachés d'un sous-système local sont structurellement bornées par l'invariant d'obstruction de phase différentiable $H_{C^1}(G)$ du milieu global (`hidden_entropy_bounded_by_phase_obstruction`).
+The local project reported successful Lean builds using the standard axioms propext, Classical.choice and Quot.sound. The packaging audit independently checked archive integrity, internal import references, and executed eleven numerical test functions of Pillar LXV successfully. It did not recompile Lean. The milestone numbering is preserved; no separately identified Pillar LIV was found during the archive review. The mathematical statements are subject to their explicit hypotheses. Numerical experiments are not empirical confirmation of physical interpretations, and originality remains subject to literature review and independent assessment.
 
-### Pilier XXXVI — Couplage Intersubjectif par Réservoir Spectral Caché
-* **Fichier :** `MCDS/IntersubjectiveSpectralCoupling.lean` & `MCDS/MultiResonatorStarNetwork.lean`
-* **Résultat principal :** Deux sous-systèmes finis disjoints n'ont besoin d'aucun canal d'interaction direct pour entrer en résonance. En se couplant tous deux à un même réservoir spectral caché, ils échangent une signature informationnelle cohérente et conservée.
+MCDS v4.0 archive le projet de recherche jusqu’au jalon désigné Pilier LXV, en prolongement du dépôt précédent consacré aux piliers I à LIII. La formalisation utilise Lean 4.36.0-rc2 et Mathlib, avec MCDS/MCDSGrandUnification.lean comme cible principale de compilation. L’archive réunit les sources Lean, les références verrouillées des dépendances, les scripts et données numériques et les instructions de reproduction.
 
-### Pilier XXXVII — Limite Thermodynamique $M \to \infty$ & Advenance Collective
-* **Fichier :** `MCDS/MeanFieldStarThermodynamicLimit.lean`
-* **Certificat maître :** `mcds_pillar_xxxvii_thermodynamic_limit_certificate`
-* **Résultats principaux :**
-  1. **Formule rationnelle fermée (`uniformBusIter_closed_form`) :** Expression analytique exacte de l'amplitude du bus spectral caché pour tout nombre fini $M$ de résonateurs locaux.
-  2. **Convergence asymptotique (`mean_field_star_bus_energy_tendsto`) :** Démonstration formelle via `Filter.Tendsto` que, sous la loi d'échelle critique $\sin(\theta_M) = \alpha / \sqrt{M}$, l'énergie capturée par le mode cohérent partagé converge lorsque $M \to \infty$ vers :
-     $$\lim_{M \to \infty} E_{\text{bus}}(M) = E_0 \cdot \frac{4}{\alpha^2}\left(1 - e^{-\alpha^2 / 2}\right)^2$$
-     atteignant un maximum universel de **$\approx 81,45\%$** au régime critique $\alpha^* \approx 1,585$.
-  3. **Invariance topologique :** Conservation du plafonnement entropique par l'invariant $H_{C^1}(G)$ à la limite thermodynamique.
+Les développements sélectionnés comprennent l’écrantage variationnel d’ordre supérieur et les comparaisons numériques cosmologiques (Pilier LVI), les bornes dissipatives et géométriques explorées par dynamique quantique ouverte (Pilier LX), ainsi que l’émergence spectrale autonome et la stabilité spectrale (Pilier LXV, P1–P12). Ce dernier raccorde dissipation modale, mémoire hebbienne, rotation du projecteur dominant, rétroaction projective et équilibres d’isodissipation dans la dynamique normalisée. Les résultats formalisés comportent des identités et bornes conditionnelles, la décomposition algébrique d’un opérateur linéarisé spécifié et des conditions de stabilité de ses composantes. La stabilité asymptotique locale non linéaire et la convergence globale de la dynamique effective avec retard ne sont pas revendiquées ici comme démontrées mécaniquement.
 
----
+Le projet local a rapporté des compilations Lean réussies sous les axiomes standards propext, Classical.choice et Quot.sound. L’audit de conditionnement a contrôlé indépendamment l’intégrité du ZIP, les références d’imports internes et l’exécution réussie de onze fonctions de test numérique du Pilier LXV. Il n’a pas recompilé Lean. La numérotation des jalons est conservée ; aucun Pilier LIV distinct n’a été identifié durant l’examen de l’archive. Les énoncés mathématiques s’entendent sous leurs hypothèses explicites. Les expériences numériques ne constituent pas une confirmation empirique des interprétations physiques, et l’originalité scientifique reste soumise à l’étude bibliographique et à une évaluation indépendante.
 
-## Vérification Locale
+## Reproduction Lean
 
-Pour recompiler et vérifier l'absence totale d'axiomes non standards (`sorryAx`) sur l'ensemble des 37 piliers :
+Install Elan and use the exact toolchain in `lean-toolchain`. From the extracted archive root, with network access for the pinned external dependencies:
 
-```bash
-lake build MCDS.MCDSGrandUnification
+```sh
+lean --version
+lake --version
+lake exe cache get
+lake build MCDS.AutonomousSpectralStabilityPillarLXV MCDS.MCDSGrandUnification
 ```
 
----
+The cache download is optional. If the manifest must be regenerated by Lake, record and compare the resolved revisions against the archived manifest before making a reproducibility claim. No successful fresh Lean build is claimed for this corrected ZIP; please run the commands above before publication. A separate `lake build MCDS` may be used to check the convenience import module.
 
-## Citation
+## Reproduction numérique / Numerical reproduction
 
-Si vous utilisez cette formalisation dans vos travaux de recherche, veuillez citer l'archive Zenodo associée (`DOI: 10.5281/zenodo.25355187`) ainsi que le fichier `MCDS/CITATION.cff`.
+```sh
+python -m pip install -r requirements-lxv.txt
+python -m pytest MCDS/test_edp079_pillar_lxv_spectral_stability_probe.py -q
+```
+
+The dependency list targets the LXV tests, not every exploratory Python script in the archive. See `VALIDATION_REPORT.txt` for the actual execution record. The original source files of all proofs and numerical tests are unchanged; only the convenience import file, stale dependency metadata and publication documentation have been corrected.
+
+## Navigation
+
+- `MCDS/AutonomousSpectralEmergenceBridge.lean`
+- `MCDS/AutonomousSpectralStabilityPillarLXV.lean`
+- `MCDS/CoupledModalGenerator.lean`
+- `MCDS/MCDSGrandUnification.lean`
+- `MCDS/edp079_pillar_lxv_spectral_stability_probe.py`
+- `MCDS/test_edp079_pillar_lxv_spectral_stability_probe.py`
+- `CITATION.cff`, `LICENSE`, `CHANGELOG.md`, `ZENODO_METADATA.md`, `VALIDATION_REPORT.txt`
+
+## Licensing and citation
+
+See `LICENSE` for the existing declared CC BY 4.0 license and third-party rights notice. Cite the specific version using `CITATION.cff` once the DOI is registered.

@@ -1,0 +1,38 @@
+{
+  "experiment": "trajectories",
+  "modes": 8,
+  "quadrature": 100,
+  "kappa": 6500.0,
+  "duration": 120.0,
+  "requested_sample_step": 0.0001,
+  "rtol": 1e-06,
+  "amplitude": 0.005,
+  "probe_x": 0.37,
+  "tail_fraction": 0.25,
+  "runs": [
+    {
+      "nu": 0.01,
+      "initial_condition": "eigenmode",
+      "nfev": 287533,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 409.37739869800214
+    },
+    {
+      "nu": 0.2,
+      "initial_condition": "eigenmode",
+      "nfev": 2447283,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 409.23591423905515
+    },
+    {
+      "nu": 3.0,
+      "initial_condition": "eigenmode",
+      "nfev": 106527,
+      "actual_sample_step": 0.0001,
+      "nyquist": 4999.999999834017,
+      "max_linear_frequency": 376.51666334614134
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Dependencies for LXV numerical tests only.
+# NumPy version used in the independent direct-function check.
+numpy==2.3.5
+# pytest is recommended for standard local test execution; not used in the independent direct-function check.
+pytest>=8,<10

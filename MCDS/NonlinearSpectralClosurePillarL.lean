@@ -34,7 +34,7 @@ open MCDS.EmergentSpectralRicciCurvature
 theorem thermodynamic_virial_smallness_from_budget
     (c ε T_eff κ_Ric κ_mode P_max : ℝ) (d_phase : ℕ)
     (hc : 0 < c) (hT : 0 < T_eff) (hκR : 0 < κ_Ric)
-    (h_net : (d_phase : ℝ) * κ_mode ≤ P_max)
+    (_h_net : (d_phase : ℝ) * κ_mode ≤ P_max)
     (h_budget_crit :
       3 * c * (P_max - (d_phase : ℝ) * κ_mode) ^ 2 < ε * (T_eff * κ_Ric) ^ 2) :
     let M_cap := availableGeometricAmplitudeCap T_eff κ_Ric κ_mode P_max d_phase

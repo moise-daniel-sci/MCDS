@@ -1529,6 +1529,462 @@ theorem davis_kahan_dominant_spectral_projector_bound
   rw [hfrob]
   nlinarith
 
+/-! ### Section N — Raccord dynamique du défaut mémoriel $M_n$ à la trajectoire effective `CoupledModalGenerator` -/
+
+/-- Norme de Frobenius d'une matrice `N × N` : `‖M‖_F = √(∑ i j, (M i j)²)`. -/
+noncomputable def matrixFrobNorm {N : ℕ} (M : Matrix (Fin N) (Fin N) ℝ) : ℝ :=
+  Real.sqrt (matrixFrobDistSq M 0)
+
+theorem matrixFrobNorm_nonneg {N : ℕ} (M : Matrix (Fin N) (Fin N) ℝ) :
+    0 ≤ matrixFrobNorm M :=
+  Real.sqrt_nonneg _
+
+theorem matrixFrobDistSq_zero_eq {N : ℕ} (M : Matrix (Fin N) (Fin N) ℝ) :
+    matrixFrobDistSq M 0 = ∑ i : Fin N, ∑ j : Fin N, (M i j) ^ 2 := by
+  unfold matrixFrobDistSq
+  refine Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => ?_
+  simp
+
+theorem matrixFrobNorm_smul_nonneg {N : ℕ} {c : ℝ} (hc : 0 ≤ c)
+    (M : Matrix (Fin N) (Fin N) ℝ) :
+    matrixFrobNorm (c • M) = c * matrixFrobNorm M := by
+  unfold matrixFrobNorm
+  rw [matrixFrobDistSq_zero_eq, matrixFrobDistSq_zero_eq]
+  have hsum : (∑ i : Fin N, ∑ j : Fin N, ((c • M) i j) ^ 2) =
+      c ^ 2 * ∑ i : Fin N, ∑ j : Fin N, (M i j) ^ 2 := by
+    simp only [Matrix.smul_apply, smul_eq_mul, mul_pow, ← Finset.mul_sum]
+  rw [hsum, Real.sqrt_mul (sq_nonneg c), Real.sqrt_sq hc]
+
+theorem matrixFrobNorm_add_le {N : ℕ} (A B : Matrix (Fin N) (Fin N) ℝ) :
+    matrixFrobNorm (A + B) ≤ matrixFrobNorm A + matrixFrobNorm B := by
+  unfold matrixFrobNorm
+  rw [← Real.sqrt_sq (by positivity : 0 ≤ Real.sqrt (matrixFrobDistSq A 0) +
+    Real.sqrt (matrixFrobDistSq B 0))]
+  apply Real.sqrt_le_sqrt
+  have hA0 : 0 ≤ matrixFrobDistSq A 0 := matrixFrobDistSq_nonneg A 0
+  have hB0 : 0 ≤ matrixFrobDistSq B 0 := matrixFrobDistSq_nonneg B 0
+  have h_cs : (∑ i : Fin N, ∑ j : Fin N, A i j * B i j) ^ 2 ≤
+      matrixFrobDistSq A 0 * matrixFrobDistSq B 0 := by
+    rw [matrixFrobDistSq_zero_eq, matrixFrobDistSq_zero_eq]
+    have h_flat := Finset.sum_mul_sq_le_sq_mul_sq
+      (Finset.univ : Finset (Fin N × Fin N))
+      (fun p => A p.1 p.2) (fun p => B p.1 p.2)
+    simpa only [Fintype.sum_prod_type] using h_flat
+  have h_dot_le : ∑ i : Fin N, ∑ j : Fin N, A i j * B i j ≤
+      Real.sqrt (matrixFrobDistSq A 0) * Real.sqrt (matrixFrobDistSq B 0) := by
+    rw [← Real.sqrt_mul hA0]
+    exact Real.le_sqrt_of_sq_le h_cs
+  rw [matrixFrobDistSq_zero_eq (A + B)]
+  have hexp : (∑ i : Fin N, ∑ j : Fin N, ((A + B) i j) ^ 2) =
+      matrixFrobDistSq A 0 +
+      2 * (∑ i : Fin N, ∑ j : Fin N, A i j * B i j) +
+      matrixFrobDistSq B 0 := by
+    rw [matrixFrobDistSq_zero_eq A, matrixFrobDistSq_zero_eq B]
+    have hpt : ∀ i j : Fin N, ((A + B) i j) ^ 2 = (A i j) ^ 2 + 2 * (A i j * B i j) + (B i j) ^ 2 :=
+      fun i j => by simp [Matrix.add_apply]; ring
+    simp_rw [hpt, Finset.sum_add_distrib, ← Finset.mul_sum]
+  rw [hexp, add_sq, Real.sq_sqrt hA0, Real.sq_sqrt hB0]
+  linarith
+
+/-- **N1. Identités exactes du défaut mémoriel sur la trajectoire effective du Pilier XXXI** :
+Pour `X n = amplitudeTraj (stateDependentPhi Ψ γ κ dt N) X₀ n` et
+`G (n + 1) = hebbianCouplingStep η (G n) (X n)`, en posant `M n = memoryMisalignment G (fun k => rankOne (X k)) n`,
+on a exactement pour tout `n` :
+1. `G (n + 1) - G n = (-η) • M n`,
+2. `M (n + 1) = (1 - η) • M n + (rankOne (X n) - rankOne (X (n + 1)))`. -/
+theorem coupled_modal_memory_identities
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt η : Real} (N : Nat)
+    (X₀ : ModalState N)
+    (G : ℕ → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n)
+      (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n))
+    (n : ℕ) :
+    let X := amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀
+    let R := fun k => rankOne (X k)
+    G (n + 1) - G n = (-η) • memoryMisalignment G R n ∧
+    memoryMisalignment G R (n + 1) =
+      (1 - η) • memoryMisalignment G R n + (R n - R (n + 1)) := by
+  have hstep : ∀ k, G (k + 1) =
+      (1 - η) • G k + η • rankOne (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ k) := by
+    intro k
+    simpa [hebbianCouplingStep] using hG k
+  exact ⟨metric_increment_eq_neg_eta_misalignment η G _ hstep n,
+         memory_misalignment_recurrence η G _ hstep n⟩
+
+/-- **N2. Contrôle de l'injection mémorielle par la dissipation à un pas** :
+Pour `x` évoluant vers `y = stepAmplitudes phi x` sous contraction modale `0 ≤ phi x k ≤ 1`
+et `D = totalEnergy x - totalEnergy y`, on a :
+`‖rankOne x - rankOne y‖_F² ≤ 2 * D² + 4 * totalEnergy x * D`. -/
+theorem rankOne_diff_frobNormSq_le
+    {N : ℕ} (x : ModalState N) (phi : ModalState N → Fin (N + 1) → ℝ)
+    (hφ0 : ∀ k, 0 ≤ phi x k) (hφ1 : ∀ k, phi x k ≤ 1) :
+    let y := stepAmplitudes phi x
+    let D := totalEnergy x - totalEnergy y
+    matrixFrobDistSq (rankOne x - rankOne y) 0 ≤ 2 * D ^ 2 + 4 * totalEnergy x * D := by
+  dsimp only
+  set y := stepAmplitudes phi x
+  set D := totalEnergy x - totalEnergy y
+  have hx_nonneg : 0 ≤ stateNormSq x := stateNormSq_nonneg x
+  have hy_nonneg : 0 ≤ stateNormSq y := stateNormSq_nonneg y
+  have hy_le_dot : stateNormSq y ≤ dotProduct y x := by
+    unfold stateNormSq dotProduct y stepAmplitudes
+    refine Finset.sum_le_sum fun k _ => ?_
+    have hsq : phi x k * phi x k ≤ phi x k := by nlinarith [hφ0 k, hφ1 k]
+    have hxx : 0 ≤ x k * x k := mul_self_nonneg (x k)
+    calc (phi x k * x k) * (phi x k * x k)
+        = (phi x k * phi x k) * (x k * x k) := by ring
+      _ ≤ phi x k * (x k * x k) := mul_le_mul_of_nonneg_right hsq hxx
+      _ = phi x k * x k * x k := by ring
+  have hdot_le_x : dotProduct y x ≤ stateNormSq x := by
+    unfold stateNormSq dotProduct y stepAmplitudes
+    refine Finset.sum_le_sum fun k _ => ?_
+    have hxx : 0 ≤ x k * x k := mul_self_nonneg (x k)
+    calc phi x k * x k * x k = phi x k * (x k * x k) := by ring
+      _ ≤ 1 * (x k * x k) := mul_le_mul_of_nonneg_right (hφ1 k) hxx
+      _ = x k * x k := one_mul _
+  have hy_le_x : stateNormSq y ≤ stateNormSq x := le_trans hy_le_dot hdot_le_x
+  have h_id : matrixFrobDistSq (rankOne x - rankOne y) 0 =
+      stateNormSq x ^ 2 + stateNormSq y ^ 2 - 2 * (dotProduct y x) ^ 2 := by
+    rw [matrixFrobDistSq_zero_eq]
+    have hexp : ∀ i j : Fin (N + 1), ((rankOne x - rankOne y) i j) ^ 2 =
+        (x i * x i) * (x j * x j) + (y i * y i) * (y j * y j) -
+        2 * ((y i * x i) * (y j * x j)) := by
+      intro i j
+      simp [Matrix.sub_apply, rankOne]
+      ring
+    simp_rw [hexp, Finset.sum_sub_distrib, Finset.sum_add_distrib, ← Finset.mul_sum]
+    simp only [stateNormSq, dotProduct, sq, Finset.sum_mul]
+  have hy2_le_dot2 : stateNormSq y ^ 2 ≤ (dotProduct y x) ^ 2 := by
+    rw [sq, sq]
+    exact mul_self_le_mul_self hy_nonneg hy_le_dot
+  rw [h_id, ← stateNormSq_eq_totalEnergy x]
+  have hD_eq : D = stateNormSq x - stateNormSq y := by
+    rw [stateNormSq_eq_totalEnergy x, stateNormSq_eq_totalEnergy y]
+  have hD_nonneg : 0 ≤ D := by linarith
+  have h1 : stateNormSq x ^ 2 + stateNormSq y ^ 2 - 2 * (dotProduct y x) ^ 2 ≤
+      stateNormSq x ^ 2 - stateNormSq y ^ 2 := by linarith
+  have h2 : stateNormSq x ^ 2 - stateNormSq y ^ 2 ≤ 2 * stateNormSq x * D := by
+    rw [hD_eq]
+    nlinarith [hy_nonneg, hy_le_x]
+  nlinarith [sq_nonneg D]
+
+/-- **N3. Borne à un pas du défaut mémoriel `‖M_{n+1}‖_F`** :
+Sous `0 ≤ η ≤ 1`, pour la trajectoire effective `X` de `CoupledModalGenerator` et la mémoire
+hebbienne `G`, le défaut mémoriel `M_n = G_n - rankOne (X n)` satisfait :
+`‖M_{n+1}‖_F ≤ (1 - η) * ‖M_n‖_F + √(2 D_n² + 4 totalEnergy (X n) D_n)`. -/
+theorem coupled_modal_memory_misalignment_step_bound
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt η : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (_hη0 : 0 ≤ η) (hη1 : η ≤ 1)
+    (X₀ : ModalState N)
+    (G : ℕ → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n)
+      (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n))
+    (n : ℕ) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X := amplitudeTraj phi X₀
+    let M := memoryMisalignment G (fun k => rankOne (X k))
+    let Dn := totalDissipation phi (X n)
+    matrixFrobNorm (M (n + 1)) ≤
+      (1 - η) * matrixFrobNorm (M n) + Real.sqrt (2 * Dn ^ 2 + 4 * totalEnergy (X n) * Dn) := by
+  dsimp only
+  set phi := stateDependentPhi Psi gamma kappa dt N
+  set X := amplitudeTraj phi X₀
+  set M := memoryMisalignment G (fun k => rankOne (X k))
+  set Dn := totalDissipation phi (X n)
+  have h_id := (coupled_modal_memory_identities Psi N X₀ G hG n).2
+  have h1η : 0 ≤ 1 - η := sub_nonneg.mpr hη1
+  have h_tri : matrixFrobNorm (M (n + 1)) ≤
+      matrixFrobNorm ((1 - η) • M n) + matrixFrobNorm (rankOne (X n) - rankOne (X (n + 1))) := by
+    dsimp [M]
+    rw [h_id]
+    exact matrixFrobNorm_add_le _ _
+  rw [matrixFrobNorm_smul_nonneg h1η] at h_tri
+  have hφ0 : ∀ k, 0 ≤ phi (X n) k := fun k =>
+    (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt (X n) k).1.le
+  have hφ1 : ∀ k, phi (X n) k ≤ 1 := fun k =>
+    (state_dependent_phi_contractive Psi gamma kappa dt N hgamma hkappa hdt (X n) k).2.1.le
+  have h_bal := coupled_energy_balance_step phi X₀ n
+  have hDn_eq : Dn = totalEnergy (X n) - totalEnergy (X (n + 1)) := by
+    dsimp [Dn, X]
+    linarith
+  have h_inj_sq : matrixFrobDistSq (rankOne (X n) - rankOne (X (n + 1))) 0 ≤
+      2 * Dn ^ 2 + 4 * totalEnergy (X n) * Dn := by
+    have h0 := rankOne_diff_frobNormSq_le (X n) phi hφ0 hφ1
+    dsimp only at h0
+    change matrixFrobDistSq (rankOne (X n) - rankOne (X (n + 1))) 0 ≤
+      2 * (totalEnergy (X n) - totalEnergy (X (n + 1))) ^ 2 +
+      4 * totalEnergy (X n) * (totalEnergy (X n) - totalEnergy (X (n + 1))) at h0
+    rwa [← hDn_eq] at h0
+  have h_inj : matrixFrobNorm (rankOne (X n) - rankOne (X (n + 1))) ≤
+      Real.sqrt (2 * Dn ^ 2 + 4 * totalEnergy (X n) * Dn) := by
+    unfold matrixFrobNorm
+    exact Real.sqrt_le_sqrt h_inj_sq
+  linarith
+
+/-- **N4. Borne cumulative du défaut mémoriel `‖M_n‖_F` (Relaxation + Injection dissipative)** :
+Pour tout `n : ℕ`, sous `0 ≤ η ≤ 1` et la dynamique de `CoupledModalGenerator` :
+`‖M_n‖_F ≤ (1 - η)^n * ‖M_0‖_F + ∑ k ∈ Finset.range n, (1 - η)^(n - 1 - k) * √(2 D_k² + 4 totalEnergy (X k) D_k)`. -/
+theorem coupled_modal_memory_misalignment_cumulative_bound
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt η : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (hη0 : 0 ≤ η) (hη1 : η ≤ 1)
+    (X₀ : ModalState N)
+    (G : ℕ → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n)
+      (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n))
+    (n : ℕ) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X := amplitudeTraj phi X₀
+    let M := memoryMisalignment G (fun k => rankOne (X k))
+    let g := fun k => Real.sqrt (2 * totalDissipation phi (X k) ^ 2 +
+      4 * totalEnergy (X k) * totalDissipation phi (X k))
+    matrixFrobNorm (M n) ≤
+      (1 - η) ^ n * matrixFrobNorm (M 0) +
+      ∑ k ∈ Finset.range n, (1 - η) ^ (n - 1 - k) * g k := by
+  dsimp only
+  set phi := stateDependentPhi Psi gamma kappa dt N
+  set X := amplitudeTraj phi X₀
+  set M := memoryMisalignment G (fun k => rankOne (X k))
+  set g := fun k => Real.sqrt (2 * totalDissipation phi (X k) ^ 2 +
+    4 * totalEnergy (X k) * totalDissipation phi (X k))
+  have h1η : 0 ≤ 1 - η := sub_nonneg.mpr hη1
+  induction n with
+  | zero =>
+    simp
+  | succ m ih =>
+    have hstep := coupled_modal_memory_misalignment_step_bound Psi N hgamma hkappa hdt hη0 hη1 X₀ G hG m
+    have hmul : (1 - η) * matrixFrobNorm (M m) ≤
+        (1 - η) ^ (m + 1) * matrixFrobNorm (M 0) +
+        ∑ k ∈ Finset.range m, (1 - η) ^ (m - k) * g k := by
+      calc (1 - η) * matrixFrobNorm (M m)
+          ≤ (1 - η) * ((1 - η) ^ m * matrixFrobNorm (M 0) +
+              ∑ k ∈ Finset.range m, (1 - η) ^ (m - 1 - k) * g k) :=
+            mul_le_mul_of_nonneg_left ih h1η
+        _ = (1 - η) ^ (m + 1) * matrixFrobNorm (M 0) +
+            ∑ k ∈ Finset.range m, (1 - η) * ((1 - η) ^ (m - 1 - k) * g k) := by
+            rw [mul_add, Finset.mul_sum]; ring_nf
+        _ = (1 - η) ^ (m + 1) * matrixFrobNorm (M 0) +
+            ∑ k ∈ Finset.range m, (1 - η) ^ (m - k) * g k := by
+            congr 1
+            refine Finset.sum_congr rfl fun k hk => ?_
+            have hk_lt : k < m := Finset.mem_range.mp hk
+            have hexp : m - k = (m - 1 - k) + 1 := by omega
+            rw [hexp, pow_succ']
+            ring
+    have hsum_succ : ∑ k ∈ Finset.range (m + 1), (1 - η) ^ (m - k) * g k =
+        (∑ k ∈ Finset.range m, (1 - η) ^ (m - k) * g k) + g m := by
+      rw [Finset.sum_range_succ, Nat.sub_self, pow_zero, one_mul]
+    simp only [Nat.add_sub_cancel]
+    linarith
+
+#print axioms matrixFrobNorm_nonneg
+#print axioms matrixFrobNorm_add_le
+#print axioms coupled_modal_memory_identities
+#print axioms rankOne_diff_frobNormSq_le
+#print axioms coupled_modal_memory_misalignment_step_bound
+#print axioms coupled_modal_memory_misalignment_cumulative_bound
+
+/-! ### Section O — Raccord spectral dominant $\Pi(G_n)$ de la géométrie hebbienne -/
+
+/-- **O1. Borne de Cauchy–Schwarz pour une forme quadratique matricielle** :
+`|dotProduct u (A *ᵥ u)| ≤ dotProduct u u * matrixFrobNorm A`. -/
+theorem abs_quadForm_le_normSq_mul_frobNorm
+    {N : ℕ} (A : Matrix (Fin N) (Fin N) ℝ) (u : Fin N → ℝ) :
+    |dotProduct u (A *ᵥ u)| ≤ dotProduct u u * matrixFrobNorm A := by
+  have hu_nonneg : 0 ≤ dotProduct u u := stateNormSq_nonneg u
+  have hA_nonneg : 0 ≤ matrixFrobDistSq A 0 := matrixFrobDistSq_nonneg A 0
+  have h_id : dotProduct u (A *ᵥ u) =
+      ∑ p : Fin N × Fin N, (u p.1 * u p.2) * A p.1 p.2 := by
+    rw [Fintype.sum_prod_type]
+    unfold dotProduct
+    simp only [Matrix.mulVec, dotProduct, Finset.mul_sum]
+    refine Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => ?_
+    ring
+  have h_u2 : (∑ p : Fin N × Fin N, (u p.1 * u p.2) ^ 2) = (dotProduct u u) ^ 2 := by
+    rw [Fintype.sum_prod_type]
+    unfold dotProduct
+    have hpt : ∀ i j : Fin N, (u i * u j) ^ 2 = (u i * u i) * (u j * u j) := fun i j => by ring
+    simp_rw [hpt, ← Finset.mul_sum, ← Finset.sum_mul, sq]
+  have h_cs := Finset.sum_mul_sq_le_sq_mul_sq
+    (Finset.univ : Finset (Fin N × Fin N))
+    (fun p => u p.1 * u p.2) (fun p => A p.1 p.2)
+  rw [← h_id, h_u2] at h_cs
+  have hA_eq : (∑ p : Fin N × Fin N, (A p.1 p.2) ^ 2) = matrixFrobDistSq A 0 := by
+    rw [Fintype.sum_prod_type, matrixFrobDistSq_zero_eq]
+  rw [hA_eq] at h_cs
+  have h_sq : (dotProduct u (A *ᵥ u)) ^ 2 ≤ (dotProduct u u * matrixFrobNorm A) ^ 2 := by
+    rw [mul_pow]
+    unfold matrixFrobNorm
+    rw [Real.sq_sqrt hA_nonneg]
+    exact h_cs
+  exact abs_le.mpr (abs_le_of_sq_le_sq' h_sq (mul_nonneg hu_nonneg (matrixFrobNorm_nonneg A)))
+
+/-- **O2. Préservation de la symétrie de `G_n` le long de la dynamique hebbienne** :
+Si `G₀ᵀ = G₀`, alors `(G n)ᵀ = G n` pour tout `n`. -/
+theorem hebbian_symm_preserved
+    {N : ℕ} (η : ℝ) (G : ℕ → Matrix (Fin N) (Fin N) ℝ) (X : ℕ → Fin N → ℝ)
+    (hG0 : (G 0)ᵀ = G 0)
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n) (X n)) :
+    ∀ n, (G n)ᵀ = G n := by
+  intro n
+  induction n with
+  | zero => exact hG0
+  | succ k ih =>
+    rw [hG k]
+    unfold hebbianCouplingStep
+    rw [Matrix.transpose_add, Matrix.transpose_smul, Matrix.transpose_smul, ih, rankOne_transpose]
+
+/-- **O3. Décomposition quadratique automatique pour une matrice symétrique** :
+Si `Gᵀ = G` et `G *ᵥ v = eig • v` (`dotProduct v v = 1`), alors pour tout `u` :
+`⟨u, G u⟩ = eig · ⟨v, u⟩² + ⟨u - ⟨v, u⟩ v, G (u - ⟨v, u⟩ v)⟩`. -/
+theorem symm_eigenvector_quad_decomp
+    {N : ℕ} (G : Matrix (Fin N) (Fin N) ℝ) (v u : Fin N → ℝ) (eig : ℝ)
+    (hG : Gᵀ = G) (hv_norm : dotProduct v v = 1) (hGv : G *ᵥ v = eig • v) :
+    dotProduct u (G *ᵥ u) =
+      eig * (dotProduct v u) ^ 2 +
+      dotProduct (u - (dotProduct v u) • v)
+        (G *ᵥ (u - (dotProduct v u) • v)) := by
+  set c := dotProduct v u
+  set w := u - c • v
+  have hu_eq : u = c • v + w := by
+    ext i; simp [w]
+  have hw_orth : dotProduct v w = 0 := by
+    simp [w, c, dotProduct_sub, dotProduct_smul, hv_norm, smul_eq_mul]
+  have hGw_orth : dotProduct v (G *ᵥ w) = 0 := by
+    have h_adj : dotProduct v (G *ᵥ w) = dotProduct (Gᵀ *ᵥ v) w := by
+      unfold dotProduct
+      simp only [Matrix.mulVec, Matrix.transpose_apply, dotProduct, Finset.mul_sum, Finset.sum_mul]
+      rw [Finset.sum_comm]
+      refine Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun i _ => ?_
+      ring
+    rw [h_adj, hG, hGv, smul_dotProduct, smul_eq_mul, hw_orth, mul_zero]
+  have hwGv : dotProduct w (G *ᵥ v) = 0 := by
+    rw [hGv, dotProduct_smul, smul_eq_mul, dotProduct_comm w v, hw_orth, mul_zero]
+  have hvGv : dotProduct v (G *ᵥ v) = eig := by
+    rw [hGv, dotProduct_smul, smul_eq_mul, hv_norm, mul_one]
+  conv_lhs => rw [hu_eq]
+  rw [Matrix.mulVec_add, Matrix.mulVec_smul, add_dotProduct, dotProduct_add,
+      dotProduct_add, smul_dotProduct, dotProduct_smul, dotProduct_smul, smul_dotProduct,
+      hvGv, hGw_orth, hwGv]
+  simp only [smul_eq_mul, mul_zero, add_zero, zero_add]
+  ring
+
+/-- **O4. Borne quantitative de rotation du projecteur spectral dominant `Π(G_n)` par `‖M_n‖_F`** :
+Sous `0 ≤ η`, si `G_n` est symétrique (`(G n)ᵀ = G n`), `v_n` est un vecteur propre unitaire
+dominant de `G_n` (`G_n v_n = λ_n v_n`, gap `δ_n > 0` sur `{v_n}⊥`), et `v_{n+1}` est un
+vecteur unitaire maximisant le quotient de Rayleigh de `G_{n+1}` (`⟨v_n, G_{n+1} v_n⟩ ≤ ⟨v_{n+1}, G_{n+1} v_{n+1}⟩`),
+alors la rotation du projecteur spectral dominant vérifie :
+`δ_n · ‖Π(v_{n+1}) - Π(v_n)‖_F² ≤ 4 · η · ‖M_n‖_F`. -/
+theorem hebbian_dominant_projector_rotation_of_misalignment
+    {N : ℕ} (η : ℝ) (hη : 0 ≤ η)
+    (G : ℕ → Matrix (Fin N) (Fin N) ℝ) (R : ℕ → Matrix (Fin N) (Fin N) ℝ)
+    (hstep : ∀ n, G (n + 1) = (1 - η) • G n + η • R n)
+    (n : ℕ) (hGn_symm : (G n)ᵀ = G n)
+    (v_n v_next : Fin N → ℝ) (eig_n δ_n : ℝ)
+    (hv_n_norm : dotProduct v_n v_n = 1)
+    (hv_next_norm : dotProduct v_next v_next = 1)
+    (hδ_pos : 0 < δ_n)
+    (hGv_n : G n *ᵥ v_n = eig_n • v_n)
+    (hgap_n : ∀ w : Fin N → ℝ, dotProduct v_n w = 0 →
+      dotProduct w (G n *ᵥ w) ≤ (eig_n - δ_n) * dotProduct w w)
+    (hmax_next : dotProduct v_n (G (n + 1) *ᵥ v_n) ≤
+      dotProduct v_next (G (n + 1) *ᵥ v_next)) :
+    δ_n * matrixFrobDistSq (dominantProjector v_next) (dominantProjector v_n) ≤
+      4 * η * matrixFrobNorm (memoryMisalignment G R n) := by
+  have hinc := metric_increment_eq_neg_eta_misalignment η G R hstep n
+  have h_inc_norm : matrixFrobNorm (G (n + 1) - G n) =
+      η * matrixFrobNorm (memoryMisalignment G R n) := by
+    rw [hinc]
+    unfold matrixFrobNorm
+    rw [matrixFrobDistSq_zero_eq, matrixFrobDistSq_zero_eq]
+    have hsum : (∑ i : Fin N, ∑ j : Fin N, (((-η) • memoryMisalignment G R n) i j) ^ 2) =
+        η ^ 2 * ∑ i : Fin N, ∑ j : Fin N, (memoryMisalignment G R n i j) ^ 2 := by
+      have hpt : ∀ i j : Fin N, (((-η) • memoryMisalignment G R n) i j) ^ 2 =
+          η ^ 2 * (memoryMisalignment G R n i j) ^ 2 := fun i j => by
+        simp [Matrix.smul_apply, smul_eq_mul]; ring
+      simp_rw [hpt, ← Finset.mul_sum]
+    rw [hsum, Real.sqrt_mul (sq_nonneg η), Real.sqrt_sq hη]
+  have h1 : eig_n - dotProduct v_n (G (n + 1) *ᵥ v_n) ≤
+      η * matrixFrobNorm (memoryMisalignment G R n) := by
+    have heig_eq : eig_n = dotProduct v_n (G n *ᵥ v_n) := by
+      rw [hGv_n, dotProduct_smul, smul_eq_mul, hv_n_norm, mul_one]
+    have h_diff : dotProduct v_n (G n *ᵥ v_n) - dotProduct v_n (G (n + 1) *ᵥ v_n) =
+        -dotProduct v_n ((G (n + 1) - G n) *ᵥ v_n) := by
+      rw [Matrix.sub_mulVec, dotProduct_sub]; ring
+    have h_cs := abs_quadForm_le_normSq_mul_frobNorm (G (n + 1) - G n) v_n
+    rw [hv_n_norm, one_mul, h_inc_norm] at h_cs
+    have h_abs := (abs_le.mp h_cs).1
+    linarith
+  have h2 : dotProduct v_next (G (n + 1) *ᵥ v_next) - dotProduct v_next (G n *ᵥ v_next) ≤
+      η * matrixFrobNorm (memoryMisalignment G R n) := by
+    have h_diff : dotProduct v_next (G (n + 1) *ᵥ v_next) - dotProduct v_next (G n *ᵥ v_next) =
+        dotProduct v_next ((G (n + 1) - G n) *ᵥ v_next) := by
+      rw [Matrix.sub_mulVec, dotProduct_sub]
+    have h_cs := abs_quadForm_le_normSq_mul_frobNorm (G (n + 1) - G n) v_next
+    rw [hv_next_norm, one_mul, h_inc_norm] at h_cs
+    have h_abs := (abs_le.mp h_cs).2
+    linarith
+  have hres : eig_n - dotProduct v_next (G n *ᵥ v_next) ≤
+      2 * (η * matrixFrobNorm (memoryMisalignment G R n)) := by
+    linarith
+  have hquad := symm_eigenvector_quad_decomp (G n) v_n v_next eig_n hGn_symm hv_n_norm hGv_n
+  have hdk := davis_kahan_dominant_spectral_projector_bound (G n) v_n v_next eig_n δ_n
+    (η * matrixFrobNorm (memoryMisalignment G R n))
+    hv_n_norm hv_next_norm hδ_pos hgap_n hquad hres
+  linarith
+
+/-- **O5. Loi Quantitative Complète de Rotation de la Géométrie Hebbienne (Raccord Final)** :
+En combinant la borne Davis–Kahan sur `Π(G_n)` (Théorème O4) et la borne cumulative du
+défaut mémoriel `‖M_n‖_F` sur la trajectoire effective `X` de `CoupledModalGenerator` (Théorème N4),
+pour `0 ≤ η ≤ 1`, `γ, κ, dt > 0` et `G₀ᵀ = G₀` :
+`δ_n · ‖Π(v_{n+1}) - Π(v_n)‖_F² ≤ 4η · ((1 - η)^n ‖M₀‖_F + ∑_{k<n} (1 - η)^{n-1-k} √(2 D_k² + 4 ‖X_k‖² D_k))`. -/
+theorem coupled_modal_dominant_projector_rotation_law
+    (Psi : PrimitiveSpinorWaveField) {gamma kappa dt η : Real} (N : Nat)
+    (hgamma : 0 < gamma) (hkappa : 0 < kappa) (hdt : 0 < dt)
+    (hη0 : 0 ≤ η) (hη1 : η ≤ 1)
+    (X₀ : ModalState N)
+    (G : ℕ → Matrix (Fin (N + 1)) (Fin (N + 1)) ℝ)
+    (hG0 : (G 0)ᵀ = G 0)
+    (hG : ∀ n, G (n + 1) = hebbianCouplingStep η (G n)
+      (amplitudeTraj (stateDependentPhi Psi gamma kappa dt N) X₀ n))
+    (n : ℕ) (v_n v_next : Fin (N + 1) → ℝ) (eig_n δ_n : ℝ)
+    (hv_n_norm : dotProduct v_n v_n = 1)
+    (hv_next_norm : dotProduct v_next v_next = 1)
+    (hδ_pos : 0 < δ_n)
+    (hGv_n : G n *ᵥ v_n = eig_n • v_n)
+    (hgap_n : ∀ w : Fin (N + 1) → ℝ, dotProduct v_n w = 0 →
+      dotProduct w (G n *ᵥ w) ≤ (eig_n - δ_n) * dotProduct w w)
+    (hmax_next : dotProduct v_n (G (n + 1) *ᵥ v_n) ≤
+      dotProduct v_next (G (n + 1) *ᵥ v_next)) :
+    let phi := stateDependentPhi Psi gamma kappa dt N
+    let X := amplitudeTraj phi X₀
+    let M := memoryMisalignment G (fun k => rankOne (X k))
+    let g := fun k => Real.sqrt (2 * totalDissipation phi (X k) ^ 2 +
+      4 * totalEnergy (X k) * totalDissipation phi (X k))
+    δ_n * matrixFrobDistSq (dominantProjector v_next) (dominantProjector v_n) ≤
+      4 * η * ((1 - η) ^ n * matrixFrobNorm (M 0) +
+        ∑ k ∈ Finset.range n, (1 - η) ^ (n - 1 - k) * g k) := by
+  dsimp only
+  set phi := stateDependentPhi Psi gamma kappa dt N
+  set X := amplitudeTraj phi X₀
+  have hstep : ∀ k, G (k + 1) = (1 - η) • G k + η • rankOne (X k) := fun k => by
+    simpa [hebbianCouplingStep] using hG k
+  have hGn_symm : (G n)ᵀ = G n := hebbian_symm_preserved η G X hG0 hG n
+  have hrot := hebbian_dominant_projector_rotation_of_misalignment η hη0 G (fun k => rankOne (X k))
+    hstep n hGn_symm v_n v_next eig_n δ_n hv_n_norm hv_next_norm hδ_pos hGv_n hgap_n hmax_next
+  have hcum := coupled_modal_memory_misalignment_cumulative_bound Psi N
+    hgamma hkappa hdt hη0 hη1 X₀ G hG n
+  have h4η : 0 ≤ 4 * η := by linarith
+  have hmul := mul_le_mul_of_nonneg_left hcum h4η
+  linarith
+
+#print axioms abs_quadForm_le_normSq_mul_frobNorm
+#print axioms hebbian_symm_preserved
+#print axioms symm_eigenvector_quad_decomp
+#print axioms hebbian_dominant_projector_rotation_of_misalignment
+#print axioms coupled_modal_dominant_projector_rotation_law
+
 end CoupledModalConnection
 
 end MCDS.AutonomousSpectralEmergenceBridge
